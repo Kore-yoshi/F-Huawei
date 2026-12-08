@@ -1,0 +1,30 @@
+{
+  "stage": "bridge",
+  "timestamp": "2026-09-27T02:20:37.959821+08:00",
+  "seed": 20260923,
+  "bootstrap_reps": 300,
+  "python": "3.12.4",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.4.2",
+    "matplotlib": "3.8.4",
+    "pyarrow": "14.0.2",
+    "pypdf": null
+  },
+  "command": [
+    "scripts/04_build_bridge.py",
+    "--q1-dir",
+    "imports/Q1-current",
+    "--output-dir",
+    "runs/q1_current_61_62",
+    "--allow-q1-version-change"
+  ],
+  "data_dir": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\real_attachments\\B_scaling_laws",
+  "q1_dir": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current",
+  "output_dir": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62",
+  "allow_q1_version_change": true,
+  "note": "仅记录当前阶段与环境；不把缓存导入或单独写报告称为原始数据完整复现。"
+}

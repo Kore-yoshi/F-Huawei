@@ -1,0 +1,42 @@
+[
+  {
+    "path": "Q1-answer/outputs_q1_v2_1/models/q2_named_interface.json",
+    "bytes": 128477,
+    "sha256": "71cf814032cab3621367d6b7d1440d8d367e53f19c8f9b27b95c7deaaf81b0bc"
+  },
+  {
+    "path": "Q1-answer/outputs_q1_v2_1/models/fixed_hyperparameter_model_bootstrap300.npz",
+    "bytes": 5265655,
+    "sha256": "017dd8e49893aeb4880c1f242a310174338a2e43c61d8e43df8115958b415c88"
+  },
+  {
+    "path": "Q1-answer/outputs_q1_v2_1/tables/quality_domains.csv",
+    "bytes": 6685,
+    "sha256": "235e72fac782e0b339990aa807698c2823e1acad6181aea6126f149fe68c6840"
+  },
+  {
+    "path": "Q1-answer/outputs_q1_v2_1/tables/mapping_assumptions.csv",
+    "bytes": 2029,
+    "sha256": "5682e278c301eb4e24b0327c76482c5cafcfe45c32d748e534e54f2a87b74b32"
+  },
+  {
+    "path": "Q1-answer/outputs_q1_v2_1/tables/quality_reference_refit_resample20.csv",
+    "bytes": 21044,
+    "sha256": "4518df5320d1a71ac7e56943ea256c89f9845d2145ecabb845b3c39a989a3484"
+  },
+  {
+    "path": "Q1-answer/outputs_q1_v2_1/intermediate/paired_train_1m.parquet",
+    "bytes": 145390,
+    "sha256": "929bd250fbdbd2b1c1f1cdb41df418c642185a3d0766ba44b0e5157a7c7870aa"
+  },
+  {
+    "path": "Q1-answer/outputs_q1_v2_1/final_report.md",
+    "bytes": 14379,
+    "sha256": "65d21fc9184cc64c1cb7e1f1c42ccb3f55a37e47528e0f1aae8775c217bd61f6"
+  },
+  {
+    "path": "Q1-answer/outputs_q1_v2_1/audit/q2_interface_inventory.md",
+    "bytes": 2508,
+    "sha256": "df263dae283d8e41510272f036acea5ef35356bf39f69d79bea572f52c3bd3ff"
+  }
+]

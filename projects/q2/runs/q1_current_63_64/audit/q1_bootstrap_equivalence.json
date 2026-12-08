@@ -1,0 +1,34 @@
+{
+  "purpose": "Strong per-replicate equivalence check for archived coefficient draws against the frozen current-Q1 snapshot embedded in Q2",
+  "status": "verified_current_equivalent",
+  "draw_provenance": "archived Q1-v2.1 path; not relabelled as an original Q1-current export",
+  "q1_validation_source": "frozen Q1-current snapshot in Q2 imports, copied byte-for-byte from the local freeze-time Q1 output",
+  "current_interface_version": "Q1-current",
+  "current_interface_source_model_sha256": "bbcff85a24a6a7b95fd50829fbc9875fff7060c0956c73bb0c6d3b2f2be46859",
+  "draw_seed": 20260923,
+  "draw_training_recipe_count": 512,
+  "test_recipe_count": 256,
+  "input_domain_count": 17,
+  "target_domain_count": 13,
+  "replicate_count": 300,
+  "matching_replicates_at_absolute_tolerance_1e_minus_10": 300,
+  "max_abs_RMSE_difference": 6.661338147750939e-16,
+  "max_abs_Spearman_difference": 1.1102230246251565e-16,
+  "per_domain_reference_refit_columns": [],
+  "current_reference_refit_replicates": 20,
+  "per_domain_reference_refit_available": false,
+  "inputs_sha256": {
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\models\\q2_named_interface.json": "aab4929c7bde9fbe152ebad7975ef4285c666f039060d2bc81e3ddb3bffef57d",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-v2.1\\models\\fixed_hyperparameter_model_bootstrap300.npz": "63443c766e205c8c5a9e9fc0bccb7aab7bb012c652fcca7bc67e3574a1df1ad7",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\intermediate\\paired_test_1m.parquet": "00f3562b6846fbf6a21ade832ace4e0b75377968108428f7749c0d2d3695cb29",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\tables\\mixture_model_bootstrap300_replicates.csv": "5d778ba8d4ca62bb53600596f6a9136cfd04d6063ab0370c4917193a83888cbe",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\tables\\quality_reference_refit_resample20.csv": "723f3adb9f3f396155cf38d84e159619050564ca6e4e803a3edc895819b9536e"
+  },
+  "inputs_sha256_relative": {
+    "imports/Q1-current/models/q2_named_interface.json": "aab4929c7bde9fbe152ebad7975ef4285c666f039060d2bc81e3ddb3bffef57d",
+    "imports/Q1-v2.1/models/fixed_hyperparameter_model_bootstrap300.npz": "63443c766e205c8c5a9e9fc0bccb7aab7bb012c652fcca7bc67e3574a1df1ad7",
+    "imports/Q1-current/intermediate/paired_test_1m.parquet": "00f3562b6846fbf6a21ade832ace4e0b75377968108428f7749c0d2d3695cb29",
+    "imports/Q1-current/tables/mixture_model_bootstrap300_replicates.csv": "5d778ba8d4ca62bb53600596f6a9136cfd04d6063ab0370c4917193a83888cbe",
+    "imports/Q1-current/tables/quality_reference_refit_resample20.csv": "723f3adb9f3f396155cf38d84e159619050564ca6e4e803a3edc895819b9536e"
+  }
+}

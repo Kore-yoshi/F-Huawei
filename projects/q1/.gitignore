@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+real_attachments/A_data_value/*.xz
+real_attachments/A_data_value/slimpajama_quality_extended/

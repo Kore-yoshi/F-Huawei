@@ -1,0 +1,11 @@
+{
+  "workspace_root": "inputs",
+  "data_dir": null,
+  "reference_dir": null,
+  "q1_dir": null,
+  "q2_dir": null,
+  "q3_dir": null,
+  "output_dir": "runs/reproduction",
+  "cache_dir": "reference_outputs",
+  "seed": 20260923
+}

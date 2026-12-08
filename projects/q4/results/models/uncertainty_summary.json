@@ -1,0 +1,12 @@
+{
+  "n_requested": 500,
+  "n_success": 500,
+  "n_failed": 0,
+  "paired_Q2_Q3_replicates": true,
+  "paired_Q2_family_C4_contribution_forecast_draws": true,
+  "w_calibration_resamples_mature_3m_windows": true,
+  "grouped_family_and_organization": true,
+  "high_paired_resampling": true,
+  "fully_joint_observational_bootstrap": false,
+  "limitation": "w resamples fixed origin forecasts; cross-module organization-family covariance not identified"
+}

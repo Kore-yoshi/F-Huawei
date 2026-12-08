@@ -1,0 +1,78 @@
+{
+  "primary": {
+    "cost": "exp",
+    "Lctx": 2048,
+    "xi": 1,
+    "transport_lambda": 1,
+    "mapping": "neutral",
+    "estimated": false
+  },
+  "cost_comparison": [
+    "exp",
+    "power",
+    "log"
+  ],
+  "contexts": [
+    2048,
+    4096,
+    8192,
+    32768,
+    131072
+  ],
+  "anchor_budgets": [
+    1e+19,
+    1e+22,
+    1e+24
+  ],
+  "main_log10C": {
+    "from": 19,
+    "to": 24,
+    "step": 0.05,
+    "n": 101
+  },
+  "diagnostic_log10C": {
+    "from": 17,
+    "to": 25,
+    "step": 0.1,
+    "n": 81
+  },
+  "eta": [
+    0,
+    0.0001,
+    0.0002,
+    0.0004
+  ],
+  "cost_multipliers": [
+    0.1,
+    1,
+    10
+  ],
+  "xi": [
+    0.5,
+    1,
+    2
+  ],
+  "transport_lambda": [
+    0,
+    0.5,
+    1
+  ],
+  "lambda_reversal_pressure": -1,
+  "mapping": [
+    "neutral",
+    "unknown_zero",
+    "unknown_one",
+    "unknown_domain_min",
+    "unknown_domain_max",
+    "bias_direct_minus_05",
+    "bias_direct_plus_05",
+    "bias_near_minus_05",
+    "bias_near_plus_05",
+    "bias_near_minus_10",
+    "bias_near_plus_10"
+  ],
+  "joint_observational_validation": false,
+  "quality_bridge_identified": false,
+  "transport_lambda_identified": false,
+  "human_validation": "pending"
+}

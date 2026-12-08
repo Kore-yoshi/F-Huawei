@@ -1,0 +1,34 @@
+{
+  "cohort_2023": {
+    "year": 2023,
+    "n": 17,
+    "n_groups": 7,
+    "actual_group_equal_mean": 10.259482531040259,
+    "mean_x": 0.9902137547302656,
+    "mean_t": 0.5385743619829861
+  },
+  "cohort_2024": {
+    "year": 2024,
+    "n": 23,
+    "n_groups": 7,
+    "actual_group_equal_mean": 14.443933950802817,
+    "mean_x": 1.2056469305530912,
+    "mean_t": 1.3503601577523545
+  },
+  "f00": 9.293275762974275,
+  "f10": 12.923427592834479,
+  "f01": 10.98664307950105,
+  "f11": 15.279001719971156,
+  "scale_points": 3.9612552351651544,
+  "non_scale_time_association_points": 2.024470721831726,
+  "modeled_change_points": 5.98572595699688,
+  "actual_change_points": 4.184451419762558,
+  "observed_change_points": 4.184451419762558,
+  "observed_minus_modeled_residual": -1.8012745372343222,
+  "scale_fraction": 0.6617835937735729,
+  "time_fraction": 0.33821640622642707,
+  "small_denominator": false,
+  "denominator_threshold_points": 0.5,
+  "method": "full_population_pairwise_family_weighted_shapley",
+  "causal_technology_effect_identified": false
+}

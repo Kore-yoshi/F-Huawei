@@ -1,0 +1,12 @@
+{
+  "seed": 20260923,
+  "python": "3.12.4",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "numpy": "1.26.4",
+  "pandas": "2.2.2",
+  "scipy": "1.13.1",
+  "sklearn": "1.4.2",
+  "pyarrow": "14.0.2",
+  "matplotlib": "3.8.4",
+  "command": "python -s Q2-answer/run_q2.py --stage all"
+}

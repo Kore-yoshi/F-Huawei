@@ -1,0 +1,45 @@
+{
+  "quality_kappa": 0.459381883023532,
+  "fit_source": "B6_only",
+  "estimation": "ND_centered_Huber_delta_0.05",
+  "bounds": [
+    0,
+    10
+  ],
+  "initial": 0.2,
+  "controls": {
+    "none": {
+      "mode": "none",
+      "success": true,
+      "cost": 5.8642107137499995
+    },
+    "data_only": {
+      "mode": "data_only",
+      "success": true,
+      "cost": 0.5965509710923522,
+      "theta": [
+        0.8527482737039637
+      ],
+      "boundary_hit": false
+    },
+    "shared": {
+      "mode": "shared",
+      "success": true,
+      "cost": 0.3661190108667498,
+      "theta": [
+        0.459381883023532
+      ],
+      "boundary_hit": false
+    },
+    "dual": {
+      "mode": "dual",
+      "success": true,
+      "cost": 0.3606914437442441,
+      "theta": [
+        0.5287629010601596,
+        0.37725206377921333
+      ],
+      "boundary_hit": false
+    }
+  }
+}

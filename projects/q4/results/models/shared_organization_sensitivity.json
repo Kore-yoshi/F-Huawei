@@ -1,0 +1,11 @@
+{
+  "overlap_organizations": 15,
+  "training_rows_with_shared_org": 45,
+  "status": "fixed_correlated_weight_sensitivity",
+  "fully_joint_bootstrap": false,
+  "a": -4.463663008542627,
+  "b": 1.9707178075940108,
+  "gamma": 0.18761295134930928,
+  "gC": 0.8813947087994888,
+  "C0": 2.4218233368418967e+24
+}

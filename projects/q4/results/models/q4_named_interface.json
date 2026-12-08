@@ -1,0 +1,65 @@
+{
+  "version": "Q4-v1.2",
+  "seed": 20260923,
+  "data_cutoff": "2025-03-13",
+  "result_origin": "raw",
+  "files": {
+    "training": "tables/evolution_training45.csv",
+    "lofo": "tables/evolution_LOFO_summary.csv",
+    "shapley": "models/shapley_decomposition.json",
+    "shapley_intervals": "tables/shapley_conditional_intervals.csv",
+    "bridge": "models/C6_empirical_high_bridge.json",
+    "compute": "models/C4_compute_trend.json",
+    "frontier": "tables/frontier_target_dates.csv",
+    "hindcast": "tables/frontier_pseudo_hindcast_v1_1.csv",
+    "q3": "tables/Q3_main_anchor_bridge.csv",
+    "c8": "tables/C8_BBH24_cohort_contrast.csv",
+    "c3": "audit/C3_historical_quarantine.csv",
+    "final_report": "final_report.md",
+    "analysis_report": "现有结果分析报告.md",
+    "integrated_report": "F_integrated_results.md",
+    "c3_compatibility": "audit/C3_historical_compatibility.csv",
+    "c3_task_comparison": "audit/C3_C1_historical_task_comparison.csv",
+    "c3_leaderboard_overlap": "audit/C3_C1_leaderboard_overlap.csv",
+    "posttrained_model": "models/evolution_posttrained.json",
+    "parameter_intervals": "tables/forecast_parameter_intervals_v1_2.csv",
+    "record_error_bands": "tables/forecast_record_error_bands.csv",
+    "structural_envelopes": "tables/structural_same_metric_envelopes_v1_2.csv",
+    "bootstrap_draws": "tables/shapley_bootstrap_draws.csv",
+    "q3_details": "tables/Q3_loss_to_score.csv",
+    "c8_standardized": "tables/C8_BBH24_standardized_year.csv"
+  },
+  "main_evolution": {
+    "n": 45,
+    "groups": 15,
+    "a": -4.465348981624487,
+    "b": 1.9158653176639118,
+    "gamma": 0.2443997696148576,
+    "LOFO_RMSE": 4.695322887686902,
+    "scale_points": 3.9612552351651544,
+    "non_scale_time_association_points": 2.024470721831726,
+    "observed_minus_modeled_residual": -1.8012745372343222
+  },
+  "main_compute": {
+    "q": 0.9,
+    "alpha": 0.001,
+    "n": 240,
+    "organizations": 108,
+    "origin": "2025-03-13",
+    "weight": "org_date",
+    "aC": 3.706017632315277,
+    "gC": 0.9364108912990214,
+    "C0": 4.069143517388465e+24
+  },
+  "prediction_meanings": {
+    "empirical_high_bridge": "C6 High 同源范围内的局部检验",
+    "q3_conditional": "固定类型、时间和参考配置下的模型情景增分",
+    "frontier_calibrated": "历史成熟窗口校准的纪录点预测",
+    "frontier_structural": "w=1 的条件潜力，不是正式点预测"
+  },
+  "known_limits": {
+    "causal_technology_effect_identified": false,
+    "quality_mix_loss_to_benchmark_transfer_empirically_identified": false,
+    "future_record_accuracy_guaranteed": false
+  }
+}

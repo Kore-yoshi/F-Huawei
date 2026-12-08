@@ -1,0 +1,11 @@
+{
+  "n": 45,
+  "groups": 15,
+  "a": -4.465348981624487,
+  "b": 1.9158653176639118,
+  "gamma": 0.2443997696148576,
+  "LOFO_RMSE": 4.695322887686902,
+  "scale_points": 3.9612552351651544,
+  "non_scale_time_association_points": 2.024470721831726,
+  "observed_minus_modeled_residual": -1.8012745372343222
+}

@@ -1,0 +1,7 @@
+{
+  "frozen_scenario_grid_max_recalculation_error": 8.881784197001252e-16,
+  "quality_bridge_identified": false,
+  "transport_lambda_identified": false,
+  "joint_observational_validation": false,
+  "interval_type": "unidentified_scenario_envelope_not_CI"
+}

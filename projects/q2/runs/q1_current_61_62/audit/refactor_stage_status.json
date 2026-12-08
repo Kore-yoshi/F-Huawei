@@ -1,0 +1,407 @@
+{
+  "implementation": "Q2-refactored-1.1",
+  "completed": {
+    "audit": {
+      "stage": "audit",
+      "started": "2026-09-27T02:20:06.623478+08:00",
+      "finished": "2026-09-27T02:20:07.495335+08:00",
+      "status": "complete",
+      "seed": 20260923,
+      "inputs": [
+        {
+          "path": "imports/Q1-current/models/q2_named_interface.json",
+          "bytes": 128560,
+          "sha256": "aab4929c7bde9fbe152ebad7975ef4285c666f039060d2bc81e3ddb3bffef57d"
+        },
+        {
+          "path": "imports/Q1-current/tables/quality_domains.csv",
+          "bytes": 6693,
+          "sha256": "7fa0261d68437439d228f064aa5b3f4c4024073ee2e7b902b194cf30ff22465f"
+        },
+        {
+          "path": "imports/Q1-current/tables/mapping_assumptions.csv",
+          "bytes": 2030,
+          "sha256": "b48699ebf2a2b2b60bfaadcef0e9337a3975d502663cf97495e15df86ecd8629"
+        },
+        {
+          "path": "imports/Q1-current/intermediate/paired_train_1m.parquet",
+          "bytes": 141919,
+          "sha256": "ca8e2d88288c339384bf88daddbe0bac12e87e2b7b08ffec3df6025bf008cf2c"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/pythia_training_log_existing.csv",
+          "bytes": 111459,
+          "sha256": "529a59644b0f57bf3a76037838b614bfedc35e58bb26b93052e34ffc63e454c2"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/cerebras_training_log.csv",
+          "bytes": 89643,
+          "sha256": "178f878cad2cb31e4ec104c670553de23818197876d824a113fdb911125951a6"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/scaling_baseline.csv",
+          "bytes": 1421,
+          "sha256": "2272983ded93de35e05f9acbf95ebceedf43f283345e4be72b54fee94080391e"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/published_scaling_data.csv",
+          "bytes": 1967,
+          "sha256": "dd858c5e48610e28589340d5db023d6abfb31df597506789ccdfc6a546731bbd"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/supplementary_NQ_experiment.csv",
+          "bytes": 13670,
+          "sha256": "c7450ce0d67d8692535fef4709e60e2da60b2c184738bf96df160a4be0a33a7f"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/supplementary_NQ_experiment_expanded.csv",
+          "bytes": 17154,
+          "sha256": "880fd265ca3e1d9bc93b4559af7ed7c18f89040634266c50bae03d88486e0f3a"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/supplementary_NQ_experiment_large.csv",
+          "bytes": 81268,
+          "sha256": "bda0d449f75c73bbd04141e5cffbf4bea7002073e34b7fa95a638570fa095ffe"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/supplementary_large_models.csv",
+          "bytes": 13400,
+          "sha256": "ee794c1c586ed33c485a9eb9a2a3d993790402b63297e9b2765a1387930e940e"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/supplementary_large_baseline.csv",
+          "bytes": 4744,
+          "sha256": "a240e210c5b37444356c28eea96c6cc36be79c29baae1621c2e08aff727ccfeb"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/open_model_family_metadata.csv",
+          "bytes": 1975,
+          "sha256": "641682f0ea6c46f25a0188ac723af44e0bc2e27c760e744743a15e97e29ee064"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/pythia_checkpoint_index.csv",
+          "bytes": 117698,
+          "sha256": "0f7f63535cbc1bbef5165776562e71401af9f762cfe02aaea30c824f45fbc9ed"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_0.070542B_trajectory.csv",
+          "bytes": 14040,
+          "sha256": "19663f2f14d62af377377962ec8f794148450bfb278fdbeb2452f4641fe6a440"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_0.162405B_trajectory.csv",
+          "bytes": 14040,
+          "sha256": "8e2b78cde966b0a3e8b6272935c3f3dcccc5a54e94bb7db79ded2fd8fdf5a124"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_0.409009B_trajectory.csv",
+          "bytes": 14040,
+          "sha256": "8c803195d475d8ff320afd90887ae48cec6463f4d01a2264c6680611ed9db170"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_1.040867B_trajectory.csv",
+          "bytes": 14040,
+          "sha256": "bb73b2852db183bee3d76c76f55e2bdcc292d7ed0881cb27966525b56afcafc0"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_1.416184B_trajectory.csv",
+          "bytes": 14040,
+          "sha256": "cd0d718747fb6048cb474066dbf35f64ef852f59cba2886484cbdf14bc68a02f"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_11.965825B_trajectory.csv",
+          "bytes": 14540,
+          "sha256": "e223b3d48bc4fef3cbc03fd583ff7aef87e474903d829f6c417310cb99fa7b5e"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_2.782831B_trajectory.csv",
+          "bytes": 14040,
+          "sha256": "552f03249b69234009eb028b3296d6bd1b1cb3a52c0d3a84a669baa0e3179482"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_6.86104B_trajectory.csv",
+          "bytes": 13540,
+          "sha256": "8814c8414fddc914444c74e6cf8da02e3e156a0d7fb8acea6c5da05e438bf054"
+        }
+      ]
+    },
+    "baseline": {
+      "stage": "baseline",
+      "started": "2026-09-27T02:20:28.072153+08:00",
+      "finished": "2026-09-27T02:20:28.914497+08:00",
+      "status": "complete",
+      "seed": 20260923,
+      "inputs": [
+        {
+          "path": "runs/q1_current_61_62/intermediate/B1_clean.parquet",
+          "bytes": 73563,
+          "sha256": "7fbbea7e4b0d66323bf5015087223af2a6846f6dc3b0742c2b3678a2055ca025"
+        }
+      ]
+    },
+    "quality": {
+      "stage": "quality",
+      "started": "2026-09-27T02:20:32.716125+08:00",
+      "finished": "2026-09-27T02:20:33.903443+08:00",
+      "status": "complete",
+      "seed": 20260923,
+      "inputs": [
+        {
+          "path": "runs/q1_current_61_62/intermediate/B6_fit.parquet",
+          "bytes": 15769,
+          "sha256": "22cdc498e7562fe2aed95a61501dc0296406d696581f6f159c6a3c1a0e929f65"
+        },
+        {
+          "path": "runs/q1_current_61_62/models/baseline_parameters.json",
+          "bytes": 3066,
+          "sha256": "5e88b38fb49e5250631a9f1c4b67f7ba754a91755ae9c1d8440598f3234b7c61"
+        }
+      ]
+    },
+    "bridge": {
+      "stage": "bridge",
+      "started": "2026-09-27T02:20:37.906820+08:00",
+      "finished": "2026-09-27T02:20:38.286242+08:00",
+      "status": "complete",
+      "seed": 20260923,
+      "inputs": [
+        {
+          "path": "runs/q1_current_61_62/models/baseline_parameters.json",
+          "bytes": 3066,
+          "sha256": "5e88b38fb49e5250631a9f1c4b67f7ba754a91755ae9c1d8440598f3234b7c61"
+        },
+        {
+          "path": "runs/q1_current_61_62/models/quality_parameters.json",
+          "bytes": 916,
+          "sha256": "93d6cc0933eb7e6a378da12adb9c633c055c1f3d0d14ba07e0ae1bc45d7587d4"
+        },
+        {
+          "path": "imports/Q1-current/models/q2_named_interface.json",
+          "bytes": 128560,
+          "sha256": "aab4929c7bde9fbe152ebad7975ef4285c666f039060d2bc81e3ddb3bffef57d"
+        },
+        {
+          "path": "imports/Q1-current/tables/quality_domains.csv",
+          "bytes": 6693,
+          "sha256": "7fa0261d68437439d228f064aa5b3f4c4024073ee2e7b902b194cf30ff22465f"
+        },
+        {
+          "path": "imports/Q1-current/tables/mapping_assumptions.csv",
+          "bytes": 2030,
+          "sha256": "b48699ebf2a2b2b60bfaadcef0e9337a3975d502663cf97495e15df86ecd8629"
+        },
+        {
+          "path": "imports/Q1-current/intermediate/paired_train_1m.parquet",
+          "bytes": 141919,
+          "sha256": "ca8e2d88288c339384bf88daddbe0bac12e87e2b7b08ffec3df6025bf008cf2c"
+        }
+      ]
+    }
+  },
+  "stale": {
+    "effects": "上游 bridge 已开始重跑；旧文件尚未删除，不代表当前结果。",
+    "validate": "上游 quality 已开始重跑；旧文件尚未删除，不代表当前结果。",
+    "uncertainty": "上游 bridge 已开始重跑；旧文件尚未删除，不代表当前结果。",
+    "figures": "上游 bridge 已开始重跑；旧文件尚未删除，不代表当前结果。",
+    "handoff": "上游 bridge 已开始重跑；旧文件尚未删除，不代表当前结果。",
+    "report": "上游 bridge 已开始重跑；旧文件尚未删除，不代表当前结果。"
+  },
+  "history": [
+    {
+      "stage": "audit",
+      "started": "2026-09-27T02:20:06.623478+08:00",
+      "finished": "2026-09-27T02:20:07.495335+08:00",
+      "status": "complete",
+      "seed": 20260923,
+      "inputs": [
+        {
+          "path": "imports/Q1-current/models/q2_named_interface.json",
+          "bytes": 128560,
+          "sha256": "aab4929c7bde9fbe152ebad7975ef4285c666f039060d2bc81e3ddb3bffef57d"
+        },
+        {
+          "path": "imports/Q1-current/tables/quality_domains.csv",
+          "bytes": 6693,
+          "sha256": "7fa0261d68437439d228f064aa5b3f4c4024073ee2e7b902b194cf30ff22465f"
+        },
+        {
+          "path": "imports/Q1-current/tables/mapping_assumptions.csv",
+          "bytes": 2030,
+          "sha256": "b48699ebf2a2b2b60bfaadcef0e9337a3975d502663cf97495e15df86ecd8629"
+        },
+        {
+          "path": "imports/Q1-current/intermediate/paired_train_1m.parquet",
+          "bytes": 141919,
+          "sha256": "ca8e2d88288c339384bf88daddbe0bac12e87e2b7b08ffec3df6025bf008cf2c"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/pythia_training_log_existing.csv",
+          "bytes": 111459,
+          "sha256": "529a59644b0f57bf3a76037838b614bfedc35e58bb26b93052e34ffc63e454c2"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/cerebras_training_log.csv",
+          "bytes": 89643,
+          "sha256": "178f878cad2cb31e4ec104c670553de23818197876d824a113fdb911125951a6"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/scaling_baseline.csv",
+          "bytes": 1421,
+          "sha256": "2272983ded93de35e05f9acbf95ebceedf43f283345e4be72b54fee94080391e"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/published_scaling_data.csv",
+          "bytes": 1967,
+          "sha256": "dd858c5e48610e28589340d5db023d6abfb31df597506789ccdfc6a546731bbd"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/supplementary_NQ_experiment.csv",
+          "bytes": 13670,
+          "sha256": "c7450ce0d67d8692535fef4709e60e2da60b2c184738bf96df160a4be0a33a7f"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/supplementary_NQ_experiment_expanded.csv",
+          "bytes": 17154,
+          "sha256": "880fd265ca3e1d9bc93b4559af7ed7c18f89040634266c50bae03d88486e0f3a"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/supplementary_NQ_experiment_large.csv",
+          "bytes": 81268,
+          "sha256": "bda0d449f75c73bbd04141e5cffbf4bea7002073e34b7fa95a638570fa095ffe"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/supplementary_large_models.csv",
+          "bytes": 13400,
+          "sha256": "ee794c1c586ed33c485a9eb9a2a3d993790402b63297e9b2765a1387930e940e"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/supplementary_large_baseline.csv",
+          "bytes": 4744,
+          "sha256": "a240e210c5b37444356c28eea96c6cc36be79c29baae1621c2e08aff727ccfeb"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/open_model_family_metadata.csv",
+          "bytes": 1975,
+          "sha256": "641682f0ea6c46f25a0188ac723af44e0bc2e27c760e744743a15e97e29ee064"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/pythia_checkpoint_index.csv",
+          "bytes": 117698,
+          "sha256": "0f7f63535cbc1bbef5165776562e71401af9f762cfe02aaea30c824f45fbc9ed"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_0.070542B_trajectory.csv",
+          "bytes": 14040,
+          "sha256": "19663f2f14d62af377377962ec8f794148450bfb278fdbeb2452f4641fe6a440"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_0.162405B_trajectory.csv",
+          "bytes": 14040,
+          "sha256": "8e2b78cde966b0a3e8b6272935c3f3dcccc5a54e94bb7db79ded2fd8fdf5a124"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_0.409009B_trajectory.csv",
+          "bytes": 14040,
+          "sha256": "8c803195d475d8ff320afd90887ae48cec6463f4d01a2264c6680611ed9db170"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_1.040867B_trajectory.csv",
+          "bytes": 14040,
+          "sha256": "bb73b2852db183bee3d76c76f55e2bdcc292d7ed0881cb27966525b56afcafc0"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_1.416184B_trajectory.csv",
+          "bytes": 14040,
+          "sha256": "cd0d718747fb6048cb474066dbf35f64ef852f59cba2886484cbdf14bc68a02f"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_11.965825B_trajectory.csv",
+          "bytes": 14540,
+          "sha256": "e223b3d48bc4fef3cbc03fd583ff7aef87e474903d829f6c417310cb99fa7b5e"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_2.782831B_trajectory.csv",
+          "bytes": 14040,
+          "sha256": "552f03249b69234009eb028b3296d6bd1b1cb3a52c0d3a84a669baa0e3179482"
+        },
+        {
+          "path": "real_attachments/B_scaling_laws/training_trajectories/pythia_6.86104B_trajectory.csv",
+          "bytes": 13540,
+          "sha256": "8814c8414fddc914444c74e6cf8da02e3e156a0d7fb8acea6c5da05e438bf054"
+        }
+      ]
+    },
+    {
+      "stage": "baseline",
+      "started": "2026-09-27T02:20:28.072153+08:00",
+      "finished": "2026-09-27T02:20:28.914497+08:00",
+      "status": "complete",
+      "seed": 20260923,
+      "inputs": [
+        {
+          "path": "runs/q1_current_61_62/intermediate/B1_clean.parquet",
+          "bytes": 73563,
+          "sha256": "7fbbea7e4b0d66323bf5015087223af2a6846f6dc3b0742c2b3678a2055ca025"
+        }
+      ]
+    },
+    {
+      "stage": "quality",
+      "started": "2026-09-27T02:20:32.716125+08:00",
+      "finished": "2026-09-27T02:20:33.903443+08:00",
+      "status": "complete",
+      "seed": 20260923,
+      "inputs": [
+        {
+          "path": "runs/q1_current_61_62/intermediate/B6_fit.parquet",
+          "bytes": 15769,
+          "sha256": "22cdc498e7562fe2aed95a61501dc0296406d696581f6f159c6a3c1a0e929f65"
+        },
+        {
+          "path": "runs/q1_current_61_62/models/baseline_parameters.json",
+          "bytes": 3066,
+          "sha256": "5e88b38fb49e5250631a9f1c4b67f7ba754a91755ae9c1d8440598f3234b7c61"
+        }
+      ]
+    },
+    {
+      "stage": "bridge",
+      "started": "2026-09-27T02:20:37.906820+08:00",
+      "finished": "2026-09-27T02:20:38.286242+08:00",
+      "status": "complete",
+      "seed": 20260923,
+      "inputs": [
+        {
+          "path": "runs/q1_current_61_62/models/baseline_parameters.json",
+          "bytes": 3066,
+          "sha256": "5e88b38fb49e5250631a9f1c4b67f7ba754a91755ae9c1d8440598f3234b7c61"
+        },
+        {
+          "path": "runs/q1_current_61_62/models/quality_parameters.json",
+          "bytes": 916,
+          "sha256": "93d6cc0933eb7e6a378da12adb9c633c055c1f3d0d14ba07e0ae1bc45d7587d4"
+        },
+        {
+          "path": "imports/Q1-current/models/q2_named_interface.json",
+          "bytes": 128560,
+          "sha256": "aab4929c7bde9fbe152ebad7975ef4285c666f039060d2bc81e3ddb3bffef57d"
+        },
+        {
+          "path": "imports/Q1-current/tables/quality_domains.csv",
+          "bytes": 6693,
+          "sha256": "7fa0261d68437439d228f064aa5b3f4c4024073ee2e7b902b194cf30ff22465f"
+        },
+        {
+          "path": "imports/Q1-current/tables/mapping_assumptions.csv",
+          "bytes": 2030,
+          "sha256": "b48699ebf2a2b2b60bfaadcef0e9337a3975d502663cf97495e15df86ecd8629"
+        },
+        {
+          "path": "imports/Q1-current/intermediate/paired_train_1m.parquet",
+          "bytes": 141919,
+          "sha256": "ca8e2d88288c339384bf88daddbe0bac12e87e2b7b08ffec3df6025bf008cf2c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+accessibility,n_models,N_min_B,N_max_B
+API access,21,100.0,3000.0
+Hosted access (no API),8,100.0,718.0
+Open weights (non-commercial),7,120.0,1100.0
+Open weights (restricted use),22,102.6,1000.0
+Open weights (unrestricted),37,100.0,1571.0
+Unreleased,35,100.0,10000.0
+,2,100.0,300.0

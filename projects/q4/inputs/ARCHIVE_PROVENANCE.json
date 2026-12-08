@@ -1,0 +1,6 @@
+{
+  "omitted_archive": "F_Q4_Audit_and_Pilot.zip",
+  "bytes": 1803853,
+  "sha256": "f34ba20e8512273f0d263338288cfa129e8242a71a39b1f1478afd13a5d61a4d",
+  "reason": "Original delivery evidence archive; numerical pipeline uses the supplied Q4-reference tables and documents directly. Archive was only checked for presence in the old input inventory."
+}

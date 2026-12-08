@@ -1,0 +1,113 @@
+{
+  "specification": {
+    "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\Q2_6.3_6.4_资源效应与模型检验实施说明.md",
+    "sha256": "a0a3176380d50e43499e144d263222eaa24b7a5f5be5fef5e96eb231ce107b41"
+  },
+  "frozen_61_62_source": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62",
+  "frozen_stages": [
+    "audit",
+    "baseline",
+    "quality",
+    "bridge"
+  ],
+  "frozen_files": [
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\models\\baseline_parameters.json",
+      "bytes": 3066,
+      "sha256": "5e88b38fb49e5250631a9f1c4b67f7ba754a91755ae9c1d8440598f3234b7c61"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\models\\quality_parameters.json",
+      "bytes": 916,
+      "sha256": "93d6cc0933eb7e6a378da12adb9c633c055c1f3d0d14ba07e0ae1bc45d7587d4"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\intermediate\\B1_clean.parquet",
+      "bytes": 73563,
+      "sha256": "7fbbea7e4b0d66323bf5015087223af2a6846f6dc3b0742c2b3678a2055ca025"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\intermediate\\B6_fit.parquet",
+      "bytes": 15769,
+      "sha256": "22cdc498e7562fe2aed95a61501dc0296406d696581f6f159c6a3c1a0e929f65"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\tables\\baseline_internal_validation.csv",
+      "bytes": 1512,
+      "sha256": "6656a5a09d8dfff389c6bff8884672ebc0e6241fc00b9753a555e67d1aa78441"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\tables\\quality_model_comparison.csv",
+      "bytes": 4451,
+      "sha256": "032ed17a14c43fbdc3dd440358ffd73c5f66f5a0f77fc3b4d42ee08142ff40bb"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\tables\\bridge_mapping_scenarios.csv",
+      "bytes": 1141,
+      "sha256": "0027fb072c8942e25e510790c3fe0fb142e3f975d68ef9bfdea0340a01b97aa7"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\tables\\bridge_scenario_grid.csv",
+      "bytes": 7709,
+      "sha256": "086ff78f7744cbd5187470317bc65cb31c091e212b8d6a5193ea43fe3b873cc5"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\audit\\input_manifest.json",
+      "bytes": 3852,
+      "sha256": "729427842ce671bdbc6eaad1fe284205d810ff1536b9c8538b53af592ed99ccf"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\audit\\q1_import_manifest.json",
+      "bytes": 725,
+      "sha256": "78ae6b1c31a9585ad56ce0299fcdac22eb93586fd34b8cbd89c23dd84b44a97f"
+    }
+  ],
+  "q1_interface_version": "Q1-current",
+  "q1_interface_sha256": "aab4929c7bde9fbe152ebad7975ef4285c666f039060d2bc81e3ddb3bffef57d",
+  "q1_output_path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current",
+  "q1_frozen_model_sha256": "bbcff85a24a6a7b95fd50829fbc9875fff7060c0956c73bb0c6d3b2f2be46859",
+  "q1_final_report_sha256": "342f50c84c812a4bc6679f2560154dd3e6528c84da03bc5c58123fdb1f3bdbb7",
+  "q1_formal_conflict_reference_sha256": "439a8223f27cb3249fd532778005d6b1f2ecf8bbab13dc3b53ed4f82c70cf348",
+  "q1_conflict_source_coverage": 0.8,
+  "quality_used_by_frozen_6_2": "base Q_mean, joint_unique (not Q_star)",
+  "q1_core_source_export_manifest": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\audit\\q1_current_export_manifest.json",
+  "joint_formula_code_sha256": "7c35af17fbfb45d273c232cfd0b7bb92d0a443e1b5a08cf06edfe3e20810da16",
+  "bridge_code_sha256": "feea764373212c66170dd4825bd5aaab7315a5180a0f86ad18a4e1c4225ce8a6",
+  "q1_formal_conflict_reference_copy": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\models\\quality_conflict_reference.json",
+  "q1_output_kind": "frozen_q1_snapshot_within_q2",
+  "q1_validation_snapshot_files": [
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\models\\frozen_main_model.json",
+      "bytes": 198949,
+      "sha256": "bbcff85a24a6a7b95fd50829fbc9875fff7060c0956c73bb0c6d3b2f2be46859"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\models\\quality_conflict_reference.json",
+      "bytes": 94947,
+      "sha256": "439a8223f27cb3249fd532778005d6b1f2ecf8bbab13dc3b53ed4f82c70cf348"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\final_report.md",
+      "bytes": 15986,
+      "sha256": "342f50c84c812a4bc6679f2560154dd3e6528c84da03bc5c58123fdb1f3bdbb7"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\intermediate\\paired_test_1m.parquet",
+      "bytes": 83951,
+      "sha256": "00f3562b6846fbf6a21ade832ace4e0b75377968108428f7749c0d2d3695cb29"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\tables\\mixture_model_bootstrap300_replicates.csv",
+      "bytes": 187441,
+      "sha256": "5d778ba8d4ca62bb53600596f6a9136cfd04d6063ab0370c4917193a83888cbe"
+    },
+    {
+      "path": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\tables\\quality_reference_refit_resample20.csv",
+      "bytes": 1490,
+      "sha256": "723f3adb9f3f396155cf38d84e159619050564ca6e4e803a3edc895819b9536e"
+    }
+  ],
+  "audit_mode": "published_q2_snapshot",
+  "q1_source_byte_identity_checked": false,
+  "q1_source_hashes_note": "Q1 model/report source hashes are carried from the published freeze contract; this portable check validates Q2 copies only, not current Q1 source bytes."
+}

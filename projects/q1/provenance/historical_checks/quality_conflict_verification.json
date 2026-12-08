@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "documents": 261086,
+  "A1_documents": 51230,
+  "high_conflict": 13312,
+  "class_counts": {
+    "A": 49,
+    "B": 82,
+    "C": 1455,
+    "D": 11726
+  },
+  "J_A1_domain_p95": {
+    "arxiv": 0.410829608601797,
+    "book": 0.32091313297555774,
+    "c4": 0.4134343532049314,
+    "commoncrawl": 0.2485469666706029,
+    "github": 0.6590033658203541,
+    "stackexchange": 0.3709079398695374,
+    "wikipedia": 0.3906585550995529
+  },
+  "max_abs_J_error": 1.3322676295501878e-15,
+  "max_abs_main_source_error": 6.661338147750939e-16,
+  "max_abs_Q_star_error": 4.440892098500626e-16,
+  "long_source_rows_checked": 134448,
+  "Q_star_range": [
+    0.056974494569472,
+    0.9215640315927256
+  ],
+  "C_increase_count": 209,
+  "D_increase_count": 4852,
+  "C_D_upper_clamp_applied": false
+}

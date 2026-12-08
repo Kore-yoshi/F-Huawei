@@ -1,0 +1,13 @@
+source,rows,role,source_type,independently_verified
+B1,1176,main_baseline_fit,reported_real,False
+B2,1029,external_pressure,semi_synthetic,False
+B3,4000,trajectory_shape,interpolated,False
+B4,57,cross_family_validation,reported_real,False
+B5,44,published_validation,reported_real,False
+B6,360,quality_fit,semi_synthetic,False
+B7,450,new_quality_validation,semi_synthetic,False
+B8,1704,quarantined_stress,semi_synthetic,False
+B9,132,scale_metadata,reported_real,False
+B10,128,estimate_consistency,estimated,False
+B11,18,metadata_only,reported_real,False
+B12,1386,metadata_only,reported_real,False

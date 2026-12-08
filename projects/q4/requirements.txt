@@ -1,0 +1,8 @@
+# Five versions recorded by the original Q4 run (Python 3.12.4).
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.4.2
+matplotlib==3.8.4
+# Original scripts used to_markdown but did not record tabulate's version.
+# The new report writer does not require tabulate.

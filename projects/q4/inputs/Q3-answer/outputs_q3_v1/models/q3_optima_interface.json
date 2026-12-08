@@ -1,0 +1,305 @@
+{
+  "version": "Q3-v1.0",
+  "numerical_claim": "best_found_conditional_nonconvex_no_global_certificate",
+  "objective": "minimize E+H(Q^xi)/H(Q0_z(p)^xi)*[A*(N/1e9)^(-alpha)+B*(D/1e11)^(-beta)*(F_A(p)/F_A(pref))^transport_lambda]",
+  "cost": "Ctotal=D*[(6+eta*Lctx)*N+g(Q)-g(Q0)]",
+  "units": {
+    "N": "original parameter count",
+    "D": "original token count",
+    "budget": "FLOPs",
+    "Q": "unitless [0,1]",
+    "N_scale": 1000000000.0,
+    "D_scale": 100000000000.0
+  },
+  "parameters": {
+    "E": 1.6897975950732524,
+    "A": 0.35398030679273607,
+    "B": 0.34180028089932174,
+    "alpha": 0.3399765916741789,
+    "beta": 0.27987813936591316,
+    "quality_kappa": 0.459381883023532
+  },
+  "quality_kappa": 0.459381883023532,
+  "input_domains": [
+    "arxiv",
+    "freelaw",
+    "nih_exporter",
+    "pubmed_central",
+    "wikipedia_en",
+    "dm_mathematics",
+    "github",
+    "philpapers",
+    "stackexchange",
+    "enron_emails",
+    "gutenberg_pg_19",
+    "pile_cc",
+    "ubuntu_irc",
+    "europarl",
+    "hackernews",
+    "pubmed_abstracts",
+    "uspto_backgrounds"
+  ],
+  "target_domains": [
+    "arxiv",
+    "freelaw",
+    "pubmed_central",
+    "wikipedia_en",
+    "dm_mathematics",
+    "github",
+    "stackexchange",
+    "gutenberg_pg_19",
+    "pile_cc",
+    "ubuntu_irc",
+    "hackernews",
+    "pubmed_abstracts",
+    "uspto_backgrounds"
+  ],
+  "p_ref": [
+    0.11302252583269279,
+    0.0968248321520278,
+    0.00588968021709595,
+    0.11375419105058357,
+    0.07507775607983627,
+    0.0254628540970504,
+    0.11070066007050916,
+    0.005487697351193036,
+    0.09943242344413017,
+    0.002211033043406226,
+    0.04691494424753537,
+    0.11948759779188561,
+    0.019599998284005892,
+    0.012737064754031531,
+    0.011650822378108678,
+    0.06618116611257162,
+    0.07556475309333588
+  ],
+  "Q1_interface_sha256": "71cf814032cab3621367d6b7d1440d8d367e53f19c8f9b27b95c7deaaf81b0bc",
+  "Q2_interface_sha256": "2de57a34f104ef5278dc9bc7ea3d42d90b67cab41f22f73c3502076088bcf866",
+  "Q1_training_recipes_sha256": "929bd250fbdbd2b1c1f1cdb41df418c642185a3d0766ba44b0e5157a7c7870aa",
+  "Q1_mapping_sha256": "5682e278c301eb4e24b0327c76482c5cafcfe45c32d748e534e54f2a87b74b32",
+  "Q1_quality_sha256": "235e72fac782e0b339990aa807698c2823e1acad6181aea6126f149fe68c6840",
+  "Q1_version": "Q1-v2.1",
+  "Q2_version": "Q2-v1.0",
+  "main_scenario": {
+    "xi": 1,
+    "transport_lambda": 1,
+    "mapping": "neutral",
+    "cost": "exp",
+    "Lctx": 2048,
+    "eta": 0.0002,
+    "status": "structural_assumption_not_estimated"
+  },
+  "mapping_unknown_count": 11,
+  "quality_mapping": [
+    {
+      "input_domain": "arxiv",
+      "mapping_type": "direct",
+      "quality_domain": "arxiv",
+      "Q_point_assumed": 0.6728622946102182,
+      "unknown_quality": false
+    },
+    {
+      "input_domain": "freelaw",
+      "mapping_type": "inferred",
+      "quality_domain": "(none)",
+      "Q_point_assumed": null,
+      "unknown_quality": true
+    },
+    {
+      "input_domain": "nih_exporter",
+      "mapping_type": "inferred",
+      "quality_domain": "(none)",
+      "Q_point_assumed": null,
+      "unknown_quality": true
+    },
+    {
+      "input_domain": "pubmed_central",
+      "mapping_type": "inferred",
+      "quality_domain": "(none)",
+      "Q_point_assumed": null,
+      "unknown_quality": true
+    },
+    {
+      "input_domain": "wikipedia_en",
+      "mapping_type": "near_direct",
+      "quality_domain": "wikipedia",
+      "Q_point_assumed": 0.5149683478469724,
+      "unknown_quality": false
+    },
+    {
+      "input_domain": "dm_mathematics",
+      "mapping_type": "inferred",
+      "quality_domain": "(none)",
+      "Q_point_assumed": null,
+      "unknown_quality": true
+    },
+    {
+      "input_domain": "github",
+      "mapping_type": "direct",
+      "quality_domain": "github",
+      "Q_point_assumed": 0.3676853362146133,
+      "unknown_quality": false
+    },
+    {
+      "input_domain": "philpapers",
+      "mapping_type": "inferred",
+      "quality_domain": "(none)",
+      "Q_point_assumed": null,
+      "unknown_quality": true
+    },
+    {
+      "input_domain": "stackexchange",
+      "mapping_type": "direct",
+      "quality_domain": "stackexchange",
+      "Q_point_assumed": 0.5266630312288153,
+      "unknown_quality": false
+    },
+    {
+      "input_domain": "enron_emails",
+      "mapping_type": "inferred",
+      "quality_domain": "(none)",
+      "Q_point_assumed": null,
+      "unknown_quality": true
+    },
+    {
+      "input_domain": "gutenberg_pg_19",
+      "mapping_type": "near_direct",
+      "quality_domain": "book",
+      "Q_point_assumed": 0.6171650298269902,
+      "unknown_quality": false
+    },
+    {
+      "input_domain": "pile_cc",
+      "mapping_type": "near_direct",
+      "quality_domain": "commoncrawl",
+      "Q_point_assumed": 0.6184146760299765,
+      "unknown_quality": false
+    },
+    {
+      "input_domain": "ubuntu_irc",
+      "mapping_type": "inferred",
+      "quality_domain": "(none)",
+      "Q_point_assumed": null,
+      "unknown_quality": true
+    },
+    {
+      "input_domain": "europarl",
+      "mapping_type": "inferred",
+      "quality_domain": "(none)",
+      "Q_point_assumed": null,
+      "unknown_quality": true
+    },
+    {
+      "input_domain": "hackernews",
+      "mapping_type": "inferred",
+      "quality_domain": "(none)",
+      "Q_point_assumed": null,
+      "unknown_quality": true
+    },
+    {
+      "input_domain": "pubmed_abstracts",
+      "mapping_type": "inferred",
+      "quality_domain": "(none)",
+      "Q_point_assumed": null,
+      "unknown_quality": true
+    },
+    {
+      "input_domain": "uspto_backgrounds",
+      "mapping_type": "inferred",
+      "quality_domain": "(none)",
+      "Q_point_assumed": null,
+      "unknown_quality": true
+    }
+  ],
+  "neutral_unknown_quality_assumption": 0.5541862004245176,
+  "hull": "convex hull of saved Q1 512 original training recipes",
+  "optima_table": "tables/optimal_allocations.csv",
+  "recipes_table": "tables/optimal_recipes_long.csv",
+  "convex_certificate": "models/recipe_hull_witness.npz",
+  "scenario_table": "tables/sensitivity_allocations.csv",
+  "conditional_parameter_quantiles": "tables/conditional_uncertainty_summary.csv",
+  "parameter_draws_source": "Q2-answer/outputs_q2_v1/models/bootstrap_parameters.npz paired by replicate with Q1-answer/outputs_q1_v2_1/models/fixed_hyperparameter_model_bootstrap300.npz",
+  "reference_resampling_source": "Q1-answer/outputs_q1_v2_1/tables/quality_reference_refit_resample20.csv",
+  "cost_functions": {
+    "exp": "1e7*exp(6Q)",
+    "power": "5e9*Q^4",
+    "log": "2e9*log1p(10Q)"
+  },
+  "support": {
+    "B1_N_B": [
+      0.070542,
+      11.965825
+    ],
+    "B1_D_B": [
+      0.134,
+      299.893
+    ],
+    "B6_N_B": [
+      0.07,
+      11.97
+    ],
+    "B6_D_B": [
+      10,
+      600
+    ],
+    "convex_hull_not_joint_observational_validation": true
+  },
+  "callable_implementation": {
+    "bridge": "src/q3/bridge.py:Bridge.predict_joint",
+    "budget_reduction": "src/q3/reduced.py:ReducedProblem.evaluate",
+    "outer_gradients": "Eval.grad_p and Eval.grad_s with Q0 and cost chain terms",
+    "numerical_optimizer": "src/q3/hull_solver.py:solve_multistart",
+    "finite_substitution": "evaluate each new named recipe and its hull witness; do not infer a causal effect"
+  },
+  "warnings": [
+    "conditional structural optimization only",
+    "N/D beyond B1 or B6 are extrapolation",
+    "Q1 convex hull does not establish joint N/D/Q/p observational validation",
+    "quality QA scale is not automatically equivalent to native B quality"
+  ],
+  "numerical_continuation_audit": {
+    "repair_diff": "tables/neighbor_repair_diff.csv",
+    "feasible_neighbor_after": "tables/neighbor_feasible_audit_after.csv",
+    "pre_repair_backup": "audit/pre_neighbor_repair"
+  },
+  "anchor_optima": [
+    {
+      "budget_FLOPs": 1e+19,
+      "N": 356529240.0651126,
+      "D": 2966238662.571898,
+      "Q0": 0.5281956779255803,
+      "Q": 0.8142972263968327,
+      "s": 0.6063987443212197,
+      "Loss": 2.9415948869307686,
+      "run_id": "main|exp|L2048|c19.00000",
+      "inside_B1_rectangle": true
+    },
+    {
+      "budget_FLOPs": 1e+22,
+      "N": 5627317333.799806,
+      "D": 250615171863.7549,
+      "Q0": 0.5003909022893259,
+      "Q": 1.0,
+      "s": 1.0,
+      "Loss": 2.064844391652286,
+      "run_id": "main|exp|L2048|c22.00000",
+      "inside_B1_rectangle": true
+    },
+    {
+      "budget_FLOPs": 1e+24,
+      "N": 40380217296.76645,
+      "D": 3807154584923.0254,
+      "Q0": 0.492461384275989,
+      "Q": 1.0,
+      "s": 1.0,
+      "Loss": 1.8720800416242056,
+      "run_id": "main|exp|L2048|c24.00000",
+      "inside_B1_rectangle": false
+    }
+  ],
+  "quality_bridge_identified": false,
+  "transport_lambda_identified": false,
+  "joint_observational_validation": false,
+  "human_validation": "pending",
+  "Q4_benchmark_prediction_included": false
+}

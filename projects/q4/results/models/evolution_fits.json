@@ -1,0 +1,132 @@
+{
+  "scale_only": {
+    "model": "scale_only",
+    "coefficients": [
+      -4.601906831905935,
+      2.2052681259594102
+    ],
+    "objective": 4.850426694162144,
+    "optimality": 3.0868394042260494e-08,
+    "bound_hit": false,
+    "starts": [
+      {
+        "x": [
+          -4.60190683361576,
+          2.2052681269748047
+        ],
+        "cost": 4.850426694162146,
+        "success": true,
+        "optimality": 5.6016878149933724e-09,
+        "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL"
+      },
+      {
+        "x": [
+          -4.601906831905935,
+          2.2052681259594102
+        ],
+        "cost": 4.850426694162144,
+        "success": true,
+        "optimality": 3.0868394042260494e-08,
+        "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      {
+        "x": [
+          -4.601906833513265,
+          2.205268126875671
+        ],
+        "cost": 4.850426694162144,
+        "success": true,
+        "optimality": 3.4572481266703647e-09,
+        "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL"
+      }
+    ]
+  },
+  "time_only": {
+    "model": "time_only",
+    "coefficients": [
+      -2.6896092891806913,
+      0.6027112465589386
+    ],
+    "objective": 10.239331817347523,
+    "optimality": 2.0720401332219307e-08,
+    "bound_hit": false,
+    "starts": [
+      {
+        "x": [
+          -2.6896092892954098,
+          0.6027112463382893
+        ],
+        "cost": 10.239331817347525,
+        "success": true,
+        "optimality": 4.113764190405433e-09,
+        "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL"
+      },
+      {
+        "x": [
+          -2.6896092891806913,
+          0.6027112465589386
+        ],
+        "cost": 10.239331817347523,
+        "success": true,
+        "optimality": 2.0720401332219307e-08,
+        "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      {
+        "x": [
+          -2.689609289289229,
+          0.6027112462455052
+        ],
+        "cost": 10.239331817347523,
+        "success": true,
+        "optimality": 5.582885369281865e-10,
+        "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL"
+      }
+    ]
+  },
+  "scale_time": {
+    "model": "scale_time",
+    "coefficients": [
+      -4.465348981624487,
+      1.9158653176639118,
+      0.2443997696148576
+    ],
+    "objective": 4.375548199806584,
+    "optimality": 3.2748694931555855e-07,
+    "bound_hit": false,
+    "starts": [
+      {
+        "x": [
+          -4.465348981624487,
+          1.9158653176639118,
+          0.2443997696148576
+        ],
+        "cost": 4.375548199806584,
+        "success": true,
+        "optimality": 3.2748694931555855e-07,
+        "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      {
+        "x": [
+          -4.465348973123178,
+          1.915865297809584,
+          0.24439977867538942
+        ],
+        "cost": 4.375548199806586,
+        "success": true,
+        "optimality": 2.6153024536984537e-07,
+        "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      {
+        "x": [
+          -4.4653489755790705,
+          1.9158653036152091,
+          0.2443997773516989
+        ],
+        "cost": 4.375548199806584,
+        "success": true,
+        "optimality": 2.3138508380149414e-08,
+        "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      }
+    ]
+  }
+}

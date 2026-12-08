@@ -1,0 +1,43 @@
+{
+  "version": "Q2-Q1-current-frozen-6.1-6.4",
+  "status": "derived_read_only_specification_from_frozen_6.1_6.2; no refit",
+  "equation": "L_star=E+H_kappa(Q_A^xi)/H_kappa(Q0(p)^xi) * [A*(N/1e9)^(-alpha)+B*(D/1e11)^(-beta)*M_lambda(p)]",
+  "H_kappa": "1+kappa*(1-q)",
+  "Q0": "sum_i p_i*q_i; q_i from Q1-current joint_unique base Q_mean mapping, neutral fill for unmapped main scenario",
+  "M_lambda": "exp(lambda*log(F_A(p)/F_A(p_ref))); F_A is 13-target mean of Q1-current baseline p-to-L response",
+  "units": {
+    "N": "raw parameter count",
+    "D": "raw token count",
+    "Q_A": "[0,1]",
+    "p": "closed 17-domain mass fraction",
+    "L": "source Loss"
+  },
+  "estimated_parameters": {
+    "E": 1.689797595073309,
+    "A": 0.35398030679271725,
+    "B": 0.3418002808992806,
+    "alpha": 0.33997659167419303,
+    "beta": 0.27987813936593087,
+    "quality_kappa": 0.4593818830346927
+  },
+  "main_structural_scenario": {
+    "xi": 1.0,
+    "transport_lambda": 1.0,
+    "unmapped_quality": "neutral"
+  },
+  "identified": {
+    "quality_bridge": false,
+    "transport_lambda": false,
+    "joint_observational_validation": false
+  },
+  "formal_q1_conflict_source_coverage": 0.8,
+  "sources": {
+    "frozen_baseline": "runs/q1_current_61_62/models/baseline_parameters.json",
+    "frozen_baseline_sha256": "5e88b38fb49e5250631a9f1c4b67f7ba754a91755ae9c1d8440598f3234b7c61",
+    "frozen_quality": "runs/q1_current_61_62/models/quality_parameters.json",
+    "frozen_quality_sha256": "93d6cc0933eb7e6a378da12adb9c633c055c1f3d0d14ba07e0ae1bc45d7587d4",
+    "q1_interface": "imports/Q1-current/models/q2_named_interface.json",
+    "q1_interface_sha256": "aab4929c7bde9fbe152ebad7975ef4285c666f039060d2bc81e3ddb3bffef57d",
+    "implementation": "src/q2/joint_model.py"
+  }
+}

@@ -1,0 +1,18 @@
+﻿mixture_domain,quality_domain,mapping_type,Q_point_assumed,Q_ci_low,Q_ci_high,status,note
+arxiv,arxiv,direct,0.662081177171335,0.6602697805345548,0.6639176881823655,mapping_assumed,配方域名与质量信号域名一致
+freelaw,(none),inferred,,,,unmapped_quality_NA,无同名质量域，需自行建立关联
+nih_exporter,(none),inferred,,,,unmapped_quality_NA,无同名质量域，需自行建立关联
+pubmed_central,(none),inferred,,,,unmapped_quality_NA,无同名质量域，需自行建立关联
+wikipedia_en,wikipedia,near_direct,0.4960774486008104,0.4939302751669065,0.4980452696328591,mapping_assumed,名称略有差异，语义对应
+dm_mathematics,(none),inferred,,,,unmapped_quality_NA,无同名质量域，需自行建立关联
+github,github,direct,0.351285674922941,0.3508733664535445,0.3517378517918632,mapping_assumed,配方域名与质量信号域名一致
+philpapers,(none),inferred,,,,unmapped_quality_NA,无同名质量域，需自行建立关联
+stackexchange,stackexchange,direct,0.5095385548908232,0.5073984621812194,0.5114530326831254,mapping_assumed,配方域名与质量信号域名一致
+enron_emails,(none),inferred,,,,unmapped_quality_NA,无同名质量域，需自行建立关联
+gutenberg_pg_19,book,near_direct,0.6140704928032483,0.5936402513338066,0.6338066486405717,mapping_assumed,书籍类文本，可参考 book 域质量信号
+pile_cc,commoncrawl,near_direct,0.6034727199514134,0.6010235758917571,0.6055933255715156,mapping_assumed,网页抓取类文本，可参考 commoncrawl 域质量信号
+ubuntu_irc,(none),inferred,,,,unmapped_quality_NA,无同名质量域，需自行建立关联
+europarl,(none),inferred,,,,unmapped_quality_NA,无同名质量域，需自行建立关联
+hackernews,(none),inferred,,,,unmapped_quality_NA,无同名质量域，需自行建立关联
+pubmed_abstracts,(none),inferred,,,,unmapped_quality_NA,无同名质量域，需自行建立关联
+uspto_backgrounds,(none),inferred,,,,unmapped_quality_NA,无同名质量域，需自行建立关联

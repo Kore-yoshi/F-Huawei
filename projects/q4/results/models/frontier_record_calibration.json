@@ -1,0 +1,16 @@
+{
+  "pretrained": {
+    "origin": "2025-03-13",
+    "w": 0.0,
+    "n_independent_mature_3m": 2,
+    "calibration_status": "frontier_calibration_insufficient",
+    "selected_origins": "2024-08-31|2024-11-30"
+  },
+  "chat_finetuned": {
+    "origin": "2025-03-13",
+    "w": 0.0,
+    "n_independent_mature_3m": 0,
+    "calibration_status": "frontier_calibration_insufficient",
+    "selected_origins": ""
+  }
+}

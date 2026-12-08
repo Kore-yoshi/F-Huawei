@@ -1,0 +1,31 @@
+{
+  "reference": "A1 only; seven domains equally weighted",
+  "domain_weights": "1/(7*n_domain)",
+  "length_log1p_decile_edges": [
+    4.127134385045092,
+    4.795790545596741,
+    5.25227342804663,
+    5.662960480135946,
+    6.082218910376446,
+    6.606650186198215,
+    7.569372815951119,
+    8.701670497239334,
+    10.685206650594601
+  ],
+  "n_length_bins": 10,
+  "group_order": [
+    "K",
+    "R",
+    "C",
+    "S",
+    "A"
+  ],
+  "epsilon": 0.01,
+  "quantity_reference_quantiles": [
+    0.05,
+    0.9
+  ],
+  "qurater_expertise_saturation": 3.0,
+  "qurater_conflict_penalty": 0.2,
+  "seed": 20260923
+}

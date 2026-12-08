@@ -1,0 +1,10 @@
+﻿scale,comparison,macro_spearman,macro_kendall,domain_spearman_mean,nature
+est_10b,estimated_vs_frozen_1m,-0.7109254992319509,-0.5176651305683564,0.5188039868817461,estimate stress test; not observed large-scale training
+est_10b,estimated_vs_same_recipe_A5,-0.739247311827957,-0.5401945724526369,0.5388693309286343,estimate stress test; not observed large-scale training
+est_10b,frozen_1m_vs_same_recipe_A5,0.9850230414746544,0.9078341013824883,0.9773979380834221,estimate stress test; not observed large-scale training
+est_70b,estimated_vs_frozen_1m,-0.7871063748079877,-0.590373783922171,0.42886651498188194,estimate stress test; not observed large-scale training
+est_70b,estimated_vs_same_recipe_A5,-0.813892089093702,-0.6149513568868407,0.4483743077484231,estimate stress test; not observed large-scale training
+est_70b,frozen_1m_vs_same_recipe_A5,0.9850230414746544,0.9078341013824883,0.9773979380834221,estimate stress test; not observed large-scale training
+test_1m,frozen_prediction_vs_scale_observed,0.9658603227283128,0.8439338235294118,0.9726791797982285,observed test scale
+test_60m,frozen_prediction_vs_scale_observed,0.9378619249256122,0.7912377450980393,0.9696839181646916,observed test scale
+test_1B,frozen_prediction_vs_scale_observed,0.784478021978022,0.6061507936507936,0.9172302056917441,observed test scale

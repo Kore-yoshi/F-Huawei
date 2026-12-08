@@ -1,0 +1,10 @@
+figure,source_csv,status
+optimal_N_D_Q,optimal_allocations.csv,computed
+cost_shares,optimal_allocations.csv,computed
+quality_regimes,optimal_allocations.csv,computed
+recipe_heatmap,optimal_allocations.csv|optimal_recipes_long.csv|near_optimal_sets.csv,computed
+context_loss_budget,optimal_allocations.csv,computed
+attention_critical,C7_context_scenarios.csv|attention_critical.csv,computed
+event_branches,event_refinement_log.csv|structural_events.csv,computed
+uncertainty_vs_scenario,conditional_uncertainty_summary.csv|structural_scenario_envelopes.csv,computed
+support_and_bounded,optimal_allocations.csv|bounded_support_control.csv,computed

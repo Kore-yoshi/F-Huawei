@@ -1,0 +1,8 @@
+# Preserve frozen input and release-manifest bytes across Windows/Linux.
+* -text
+*.parquet binary
+*.npz binary
+*.png binary
+*.pdf binary
+*.docx binary
+*.xz binary

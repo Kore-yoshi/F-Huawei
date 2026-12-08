@@ -1,0 +1,20 @@
+{
+  "continuation": "resume_existing_Q3_v1_outputs",
+  "paired_parameter_checkpoints_present_before_resume": 196,
+  "paired_parameter_checkpoints_after_resume": 300,
+  "reference_resample_checkpoints_after_resume": 20,
+  "uncertainty_command": "python -s Q3-answer/run_q3.py --stage uncertainty --seed 20260923",
+  "uncertainty_python_executable": "C:\\Users\\12979\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "uncertainty_python_version": "3.11.9",
+  "uncertainty_runtime_versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.0",
+    "scipy": "1.14.1",
+    "matplotlib": "3.10.1",
+    "pyarrow": "15.0.0"
+  },
+  "other_stages_python_executable": "C:\\ProgramData\\anaconda3\\python.exe",
+  "other_stages_python_version": "3.12.4",
+  "input_identity": "intermediate/uncertainty_checkpoint/input_identity.json",
+  "note": "Saved checkpoints 000-195 were reused; no Q1/Q2 models or original A/B data were retrained or reread."
+}

@@ -1,0 +1,35 @@
+{
+  "version": "Q4-v1.2-final-model",
+  "seed": 20260923,
+  "archive_origin": "2025-03-13",
+  "score_tasks": [
+    "IFEval",
+    "BBH",
+    "MATH Lvl 5",
+    "GPQA",
+    "MUSR",
+    "MMLU-PRO"
+  ],
+  "evolution_population": "reviewed_pretrained_45_15families",
+  "evolution_loss": "score_scale_pseudo_huber",
+  "evolution_delta": 4.0,
+  "compute_population": "reviewed_language_open_240",
+  "compute_quantile": 0.9,
+  "compute_alpha": 0.001,
+  "main_rhoC": 0.5,
+  "main_tau_years": 2.0,
+  "calibration_candidates": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "calibration_horizon_months": 3,
+  "calibration_min_independent_windows": 3,
+  "compute_conversion": 1.0,
+  "bootstrap_replicates": 500,
+  "reference_high_n": 7,
+  "empirical_high_minmax_extrapolation": false,
+  "prior_questions_read_only": true
+}

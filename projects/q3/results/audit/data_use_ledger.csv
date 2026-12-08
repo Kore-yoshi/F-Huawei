@@ -1,0 +1,6 @@
+source,path,role,read_raw,used_in_fit
+C7,inputs/C_efficiency_evolution/model_architecture_metadata.csv,observed architecture context metadata,True,False
+Q1,inputs/Q1-v2.1,frozen coefficients/quality/map/512 recipes,False,False
+Q2,inputs/Q2-v1.0,frozen parameters/bootstrap/interface,False,False
+A/B raw,not read,prohibited in Q3,False,False
+other C files,not read,Q4 out of scope,False,False

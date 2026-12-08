@@ -1,0 +1,19 @@
+{
+  "allowed_missing_links": [
+    {
+      "source": "projects/q2/imports/Q1-current/final_report.md",
+      "target": "../../docs/代码审查与重构记录.md",
+      "reason": "The Q1 report is an unchanged, SHA-256-verified freeze-time audit input embedded in Q2. The original engineering-history document is not part of the minimal release; current instructions are in projects/q2/README.md."
+    },
+    {
+      "source": "projects/q2/imports/Q1-current/final_report.md",
+      "target": "../../checks/验证记录.md",
+      "reason": "The unchanged frozen report points to the original Q1 checkout's historical validation notes. These notes are not required by the published model; current Q2 release checks are documented in projects/q2/docs/发布验证.md."
+    },
+    {
+      "source": "projects/q2/imports/Q1-current/final_report.md",
+      "target": "../../docs/复现顺序清单.md",
+      "reason": "This is a historical full-checkout reproduction link in an immutable Q1 audit snapshot. The release provides its own actual-path reproduction instructions in projects/q1/README.md and projects/q2/README.md."
+    }
+  ]
+}

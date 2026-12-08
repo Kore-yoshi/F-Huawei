@@ -1,0 +1,263 @@
+{
+  "mode": "raw",
+  "passed": true,
+  "paths": {
+    "workspace_root": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs",
+    "data_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\real_attachments\\C_efficiency_evolution",
+    "reference_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q4-reference",
+    "q1_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q1-answer\\outputs_q1_v2_1",
+    "q2_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q2-answer\\outputs_q2_v1",
+    "q3_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q3-answer\\outputs_q3_v1",
+    "output_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\runs\\model_alignment_final",
+    "cache_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\reference_outputs",
+    "seed": 20260923
+  },
+  "checks": [
+    {
+      "kind": "dependency",
+      "name": "numpy",
+      "ok": true,
+      "detail": "1.26.4"
+    },
+    {
+      "kind": "dependency",
+      "name": "pandas",
+      "ok": true,
+      "detail": "2.2.2"
+    },
+    {
+      "kind": "dependency",
+      "name": "scipy",
+      "ok": true,
+      "detail": "1.13.1"
+    },
+    {
+      "kind": "dependency",
+      "name": "scikit-learn",
+      "ok": true,
+      "detail": "1.4.2"
+    },
+    {
+      "kind": "dependency",
+      "name": "matplotlib",
+      "ok": true,
+      "detail": "3.8.4"
+    },
+    {
+      "kind": "raw_input",
+      "name": "算力约束下提升大语言模型能力的资源配置建模.docx",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\算力约束下提升大语言模型能力的资源配置建模.docx"
+    },
+    {
+      "kind": "raw_input",
+      "name": "数据说明.pdf",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\数据说明.pdf"
+    },
+    {
+      "kind": "raw_input",
+      "name": "F_Q4_Model_Spec_and_Codex.md",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\F_Q4_Model_Spec_and_Codex.md"
+    },
+    {
+      "kind": "raw_input",
+      "name": "F_Q4_Audit_and_Pilot.zip",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\F_Q4_Audit_and_Pilot.zip"
+    },
+    {
+      "kind": "raw_input",
+      "name": "release_manifest.json",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q4-reference\\release_manifest.json"
+    },
+    {
+      "kind": "raw_input",
+      "name": "approved_nd_crosswalk.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q4-reference\\audit\\approved_nd_crosswalk.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "c4_identity_and_eligibility.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q4-reference\\audit\\c4_identity_and_eligibility.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "input_manifest.json",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q4-reference\\audit\\input_manifest.json"
+    },
+    {
+      "kind": "raw_input",
+      "name": "current_problem_text.txt",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q4-reference\\audit\\current_problem_text.txt"
+    },
+    {
+      "kind": "raw_input",
+      "name": "F_Q4_Data_Audit.md",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q4-reference\\docs\\F_Q4_Data_Audit.md"
+    },
+    {
+      "kind": "raw_input",
+      "name": "compute_population_final.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q4-reference\\pilot\\compute_population_final.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "approved_evolution_training.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q4-reference\\pilot\\approved_evolution_training.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "q2_named_interface.json",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q1-answer\\outputs_q1_v2_1\\models\\q2_named_interface.json"
+    },
+    {
+      "kind": "raw_input",
+      "name": "quality_domains.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q1-answer\\outputs_q1_v2_1\\tables\\quality_domains.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "q3_named_interface.json",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q2-answer\\outputs_q2_v1\\models\\q3_named_interface.json"
+    },
+    {
+      "kind": "raw_input",
+      "name": "bootstrap_parameters.npz",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q2-answer\\outputs_q2_v1\\models\\bootstrap_parameters.npz"
+    },
+    {
+      "kind": "raw_input",
+      "name": "bootstrap_replicates.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q2-answer\\outputs_q2_v1\\tables\\bootstrap_replicates.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "q3_optima_interface.json",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q3-answer\\outputs_q3_v1\\q3_optima_interface.json"
+    },
+    {
+      "kind": "raw_input",
+      "name": "q3_optima_interface.json",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q3-answer\\outputs_q3_v1\\models\\q3_optima_interface.json"
+    },
+    {
+      "kind": "raw_input",
+      "name": "optimal_allocations.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q3-answer\\outputs_q3_v1\\tables\\optimal_allocations.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "optimal_recipes_long.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q3-answer\\outputs_q3_v1\\tables\\optimal_recipes_long.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "bounded_support_control.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q3-answer\\outputs_q3_v1\\tables\\bounded_support_control.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "parameter_bootstrap_optima.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q3-answer\\outputs_q3_v1\\tables\\parameter_bootstrap_optima.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "reference_resample_optima.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q3-answer\\outputs_q3_v1\\tables\\reference_resample_optima.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "structural_scenario_envelopes.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q3-answer\\outputs_q3_v1\\tables\\structural_scenario_envelopes.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "structural_events.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q3-answer\\outputs_q3_v1\\tables\\structural_events.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "leaderboard_cleaned.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\real_attachments\\C_efficiency_evolution\\leaderboard_cleaned.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "leaderboard_enhanced.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\real_attachments\\C_efficiency_evolution\\leaderboard_enhanced.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "leaderboard_extended_timeseries.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\real_attachments\\C_efficiency_evolution\\leaderboard_extended_timeseries.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "epoch_all_ai_models.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\real_attachments\\C_efficiency_evolution\\epoch_all_ai_models.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "loss_benchmark_bridge.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\real_attachments\\C_efficiency_evolution\\loss_benchmark_bridge.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "loss_benchmark_bridge_expanded.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\real_attachments\\C_efficiency_evolution\\loss_benchmark_bridge_expanded.csv"
+    },
+    {
+      "kind": "raw_input",
+      "name": "model_architecture_metadata.csv",
+      "ok": true,
+      "detail": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\real_attachments\\C_efficiency_evolution\\model_architecture_metadata.csv"
+    },
+    {
+      "kind": "raw_inventory",
+      "name": "C8 JSON count",
+      "ok": true,
+      "detail": "1958 / expected 1958"
+    },
+    {
+      "kind": "raw_inventory",
+      "name": "C10 README count",
+      "ok": true,
+      "detail": "7 / expected 7"
+    },
+    {
+      "kind": "external_program",
+      "name": "pdftotext",
+      "ok": true,
+      "detail": "C:\\texlive\\2025\\bin\\windows\\pdftotext.EXE"
+    }
+  ]
+}

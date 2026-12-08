@@ -1,0 +1,226 @@
+{
+  "passed": true,
+  "checks_passed": 22,
+  "checks_total": 22,
+  "scope": "saved_result_consistency_and_selected_refits_only",
+  "raw_data_reread": false,
+  "Q1_Q2_Q3_original_files_reverified": false,
+  "old_v1_archive_reverified": false,
+  "python": "3.12.4",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.4.2",
+    "matplotlib": "3.8.4"
+  },
+  "checks": [
+    {
+      "name": "C1 六任务分数与精确去重",
+      "status": "passed",
+      "detail": {
+        "raw": 4576,
+        "canonical": 4497,
+        "removed": 79
+      }
+    },
+    {
+      "name": "C3 与 C1 测度兼容性和历史隔离",
+      "status": "passed",
+      "detail": {
+        "leaderboard_overlap": 4573,
+        "historical_rows": 26,
+        "historical_task_cells": 156,
+        "task_incompatible": 113,
+        "task_unknown": 43
+      }
+    },
+    {
+      "name": "主样本身份、单位与隔离关系",
+      "status": "passed",
+      "detail": {
+        "training_models": 45,
+        "families": 15,
+        "upstream_Q2_scale_not_independently_recomputed": true
+      }
+    },
+    {
+      "name": "High 留一指标与常数对照",
+      "status": "passed",
+      "detail": {
+        "bridge_rmse": 0.537969685339889,
+        "constant_rmse": 0.42444846214318305
+      }
+    },
+    {
+      "name": "演进模型保存误差与留出日期",
+      "status": "passed",
+      "detail": {
+        "prediction_rows": 135,
+        "release_rows": 126
+      }
+    },
+    {
+      "name": "成熟纪录回测与无泄漏校准",
+      "status": "passed",
+      "detail": {
+        "total_windows": 114,
+        "evaluated": 16,
+        "calibrated_MAE": 1.305706780026986,
+        "persistence_MAE": 1.305706780026986
+      }
+    },
+    {
+      "name": "Shapley 守恒、份额和500次分位数",
+      "status": "passed",
+      "detail": {
+        "draws": 500,
+        "negative_scale": 22,
+        "negative_time": 12
+      }
+    },
+    {
+      "name": "抽样实例与上游编号对应关系",
+      "status": "passed",
+      "detail": {
+        "saved_plans_checked": true,
+        "upstream_original_draws_used_in_this_check": false,
+        "note": "仅核对保存的抽样计划与编号，不声称重放上游原始抽样"
+      }
+    },
+    {
+      "name": "开放范围、空许可和后训练类型并集",
+      "status": "passed",
+      "detail": {
+        "pretrained_open_main": 204,
+        "pretrained_open_strict": 150,
+        "pretrained_open_wide_unknown": 264,
+        "chat_finetuned_open_main": 1547,
+        "chat_finetuned_open_strict": 1083,
+        "chat_finetuned_open_wide_unknown": 2441
+      }
+    },
+    {
+      "name": "C4 参数字段来源与主输入保持",
+      "status": "passed",
+      "detail": {
+        "verified_rows": 45
+      }
+    },
+    {
+      "name": "月网格record与参数分位数",
+      "status": "passed",
+      "detail": {
+        "draws": 4000,
+        "interval_rows": 8
+      }
+    },
+    {
+      "name": "单因素传播与同尺度结构包络",
+      "status": "passed",
+      "detail": {
+        "six_task_scenarios": 33,
+        "forecast_rows": 264
+      }
+    },
+    {
+      "name": "五任务敏感性与六任务结果分离",
+      "status": "passed",
+      "detail": {
+        "anchors": 12,
+        "forecasts": 48,
+        "separate_from_six_task": true
+      }
+    },
+    {
+      "name": "目标日期、历史最高值和High支持范围",
+      "status": "passed",
+      "detail": {
+        "target_dates": [
+          "2026-03-13",
+          "2027-03-13",
+          "2027-09-25",
+          "2028-09-25"
+        ],
+        "Q3_outside_High": 3
+      }
+    },
+    {
+      "name": "Q3 同条件增分和经验支持边界",
+      "status": "passed",
+      "detail": {
+        "configurations": 1596,
+        "empirical_supported": 0,
+        "conditional_transfer_assumption_explicit": true
+      }
+    },
+    {
+      "name": "C8 从缓存叶任务重新聚合",
+      "status": "passed",
+      "detail": {
+        "leaf_rows": 63207,
+        "complete_groups": 5572,
+        "comparable_raw_groups": 5568,
+        "missing_raw_groups": 4,
+        "raw_JSON_not_reread": true
+      }
+    },
+    {
+      "name": "BBH24 模型类型和参数规模共同支持标准化",
+      "status": "passed",
+      "detail": {
+        "tasks": 24,
+        "supported": 24,
+        "common_type_size_strata": 3,
+        "coverage_2023": 0.4736842105263157,
+        "coverage_2024": 0.4736842105263157
+      }
+    },
+    {
+      "name": "三类不确定性的口径和支持约束",
+      "status": "passed",
+      "detail": {
+        "kinds": [
+          "conditional_grouped_parameter_interval_not_future_coverage",
+          "record_prediction_interval_unavailable",
+          "same_metric_single_factor_structural_envelope_not_CI"
+        ],
+        "future_coverage_guaranteed": false
+      }
+    },
+    {
+      "name": "缓存主样本上的演进主模型重拟合",
+      "status": "passed",
+      "detail": {
+        "max_coefficient_difference": 1.9854327959478724e-08,
+        "input": "cached_evolution_training45_x_t_S_only",
+        "upstream_reference_loss_recomputed": false
+      }
+    },
+    {
+      "name": "缓存High配对上的七个局部桥接重拟合",
+      "status": "passed",
+      "detail": {
+        "targets": 7,
+        "max_coefficient_difference": 4.163336342344337e-17
+      }
+    },
+    {
+      "name": "缓存240条算力样本上的趋势重拟合",
+      "status": "passed",
+      "detail": {
+        "n": 240,
+        "organizations": 108,
+        "aC": 3.706017632315277,
+        "gC": 0.9364108912990214
+      }
+    },
+    {
+      "name": "新接口双副本及引用路径",
+      "status": "passed",
+      "detail": {
+        "checked_paths": 24
+      }
+    }
+  ]
+}

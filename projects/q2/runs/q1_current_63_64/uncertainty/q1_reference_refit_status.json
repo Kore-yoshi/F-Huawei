@@ -1,0 +1,9 @@
+{
+  "status": "unavailable_current_Q1_export",
+  "reason": "Current Q1 reference-refit CSV has no per-domain Q_mean_* columns; cannot propagate Q0(p_ref) or unified loss",
+  "source_path": "D:\\F-Huawei-main\\projQ1\\code\\runs\\reproduction\\tables\\quality_reference_refit_resample20.csv",
+  "source_sha256": "723f3adb9f3f396155cf38d84e159619050564ca6e4e803a3edc895819b9536e",
+  "old_Q1_per_domain_values_used": false,
+  "current_Q1_reference_refit_replicates": 20,
+  "per_domain_Q_mean_columns": []
+}

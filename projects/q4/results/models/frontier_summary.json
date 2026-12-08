@@ -1,0 +1,16 @@
+{
+  "C4_population": 240,
+  "C4_organizations": 108,
+  "C4_gC": 0.9364108912990214,
+  "C4_C0": 4.069143517388465e+24,
+  "pretrained_record": 38.441143572535815,
+  "posttrained_record": 51.23132307602695,
+  "forecast_scenarios": 846,
+  "target_rows": 72,
+  "Q3_main_anchors_outside_High7": 3,
+  "hindcast_evaluated": 16,
+  "hindcast_total": 114,
+  "calibrated_w_pretrained": 0.0,
+  "posttrained_fit_status": "insufficient_independent_base_lineages",
+  "n_failed": 0
+}

@@ -1,0 +1,9 @@
+{
+  "status": "insufficient_independent_base_lineages",
+  "coefficients": null,
+  "n_verified_ND": 0,
+  "n_independent_base_lineages": 0,
+  "source": "approved_nd_verified.csv: literal pretrained N/D crosswalk",
+  "formal_record_policy": "hold_observed_record",
+  "parameter_transfer_used": false
+}

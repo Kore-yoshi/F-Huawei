@@ -1,0 +1,59 @@
+{
+  "version": "Q1-current",
+  "q1_constants": "D:\\F-Huawei-main\\projQ1\\code\\src\\q1\\constants.py",
+  "q1_constants_sha256": "f9e1ede9c5a9bc39bf39284cb4619798e2aa172f4393fe01bbf85b4aad15dc9e",
+  "input_domains": [
+    "arxiv",
+    "freelaw",
+    "nih_exporter",
+    "pubmed_central",
+    "wikipedia_en",
+    "dm_mathematics",
+    "github",
+    "philpapers",
+    "stackexchange",
+    "enron_emails",
+    "gutenberg_pg_19",
+    "pile_cc",
+    "ubuntu_irc",
+    "europarl",
+    "hackernews",
+    "pubmed_abstracts",
+    "uspto_backgrounds"
+  ],
+  "exports": [
+    {
+      "source": "D:\\F-Huawei-main\\projQ1\\code\\runs\\reproduction\\models\\frozen_main_model.json",
+      "source_bytes": 198949,
+      "source_sha256": "bbcff85a24a6a7b95fd50829fbc9875fff7060c0956c73bb0c6d3b2f2be46859",
+      "export": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\models\\q2_named_interface.json",
+      "export_bytes": 128560,
+      "export_sha256": "aab4929c7bde9fbe152ebad7975ef4285c666f039060d2bc81e3ddb3bffef57d"
+    },
+    {
+      "source": "D:\\F-Huawei-main\\projQ1\\code\\runs\\reproduction\\tables\\quality_domains.csv",
+      "source_bytes": 6693,
+      "source_sha256": "7fa0261d68437439d228f064aa5b3f4c4024073ee2e7b902b194cf30ff22465f",
+      "export": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\tables\\quality_domains.csv",
+      "export_bytes": 6693,
+      "export_sha256": "7fa0261d68437439d228f064aa5b3f4c4024073ee2e7b902b194cf30ff22465f"
+    },
+    {
+      "source": "D:\\F-Huawei-main\\projQ1\\code\\runs\\reproduction\\tables\\mapping_assumptions.csv",
+      "source_bytes": 2030,
+      "source_sha256": "b48699ebf2a2b2b60bfaadcef0e9337a3975d502663cf97495e15df86ecd8629",
+      "export": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\tables\\mapping_assumptions.csv",
+      "export_bytes": 2030,
+      "export_sha256": "b48699ebf2a2b2b60bfaadcef0e9337a3975d502663cf97495e15df86ecd8629"
+    },
+    {
+      "source": "D:\\F-Huawei-main\\projQ1\\code\\runs\\reproduction\\intermediate\\paired_train_1m.parquet",
+      "source_bytes": 141919,
+      "source_sha256": "ca8e2d88288c339384bf88daddbe0bac12e87e2b7b08ffec3df6025bf008cf2c",
+      "export": "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\intermediate\\paired_train_1m.parquet",
+      "export_bytes": 141919,
+      "export_sha256": "ca8e2d88288c339384bf88daddbe0bac12e87e2b7b08ffec3df6025bf008cf2c"
+    }
+  ],
+  "scope": "Four core artifacts for Q2 sections 6.1 and 6.2; no coefficient-bootstrap NPZ or per-domain reference-refit table was exported."
+}

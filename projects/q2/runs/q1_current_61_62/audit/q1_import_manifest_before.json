@@ -1,0 +1,22 @@
+[
+  {
+    "path": "imports/Q1-current/models/q2_named_interface.json",
+    "bytes": 128560,
+    "sha256": "aab4929c7bde9fbe152ebad7975ef4285c666f039060d2bc81e3ddb3bffef57d"
+  },
+  {
+    "path": "imports/Q1-current/tables/quality_domains.csv",
+    "bytes": 6693,
+    "sha256": "7fa0261d68437439d228f064aa5b3f4c4024073ee2e7b902b194cf30ff22465f"
+  },
+  {
+    "path": "imports/Q1-current/tables/mapping_assumptions.csv",
+    "bytes": 2030,
+    "sha256": "b48699ebf2a2b2b60bfaadcef0e9337a3975d502663cf97495e15df86ecd8629"
+  },
+  {
+    "path": "imports/Q1-current/intermediate/paired_train_1m.parquet",
+    "bytes": 141919,
+    "sha256": "ca8e2d88288c339384bf88daddbe0bac12e87e2b7b08ffec3df6025bf008cf2c"
+  }
+]

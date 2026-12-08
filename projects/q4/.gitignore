@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+inputs/real_attachments/C_efficiency_evolution/detailed_results/

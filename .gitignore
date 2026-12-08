@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.env
+*.log
+projects/q1/runs/
+projects/q3/runs/
+projects/q4/runs/
+projects/q2/runs/reproduced*/
+projects/q2/runs/release_check*/
+projects/q4/inputs/real_attachments/C_efficiency_evolution/detailed_results/
+projects/q1/real_attachments/A_data_value/*.xz
+projects/q1/real_attachments/A_data_value/slimpajama_quality_extended/

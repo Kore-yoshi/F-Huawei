@@ -1,0 +1,18 @@
+{
+  "corrected_C4_N_coefficients": [
+    -4.438056496081886,
+    1.895134924947268,
+    0.24675104474973275
+  ],
+  "old_wrong_C1_N_branch": "N_B*1e9",
+  "corrected_source": "C4_N_raw_original_parameters",
+  "main_N_unchanged": true,
+  "corrected_wide_counts": {
+    "pretrained": 264,
+    "chat_finetuned": 2441
+  },
+  "composite_chat_types": [
+    "chat",
+    "finetuned"
+  ]
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "path": "inputs/C_efficiency_evolution/model_architecture_metadata.csv",
+    "bytes": 2357,
+    "sha256": "ee24622cb3a6334f08d72c9ea373be26d5e5585bb266367c5f66d77499112ffc"
+  },
+  {
+    "path": "inputs/Q2-v1.0/models/q3_named_interface.json",
+    "bytes": 6364,
+    "sha256": "2de57a34f104ef5278dc9bc7ea3d42d90b67cab41f22f73c3502076088bcf866"
+  },
+  {
+    "path": "inputs/Q2-v1.0/models/bootstrap_parameters.npz",
+    "bytes": 24160,
+    "sha256": "a085c49c41131fb74f3ec791a7dd112a5db04e4ac25ba5f16e535e8f4d05478c"
+  },
+  {
+    "path": "inputs/Q2-v1.0/tables/bootstrap_replicates.csv",
+    "bytes": 82025,
+    "sha256": "9e93e9fa965bacc7bb408dea1eeae42240467020c1f1fc95a984dc22d36434c5"
+  },
+  {
+    "path": "inputs/Q2-v1.0/tables/bridge_mapping_scenarios.csv",
+    "bytes": 1145,
+    "sha256": "5682cf31061f24442d475fede5c9d417e2d668fd68d300f1a096f978b4875e6d"
+  },
+  {
+    "path": "inputs/Q2-v1.0/audit/q1_import_manifest.json",
+    "bytes": 1523,
+    "sha256": "4b18bcdc768911e98c5d5521eeac4ab8f432dbbce1856199f4fdcc09ab6d4509"
+  },
+  {
+    "path": "inputs/Q2-v1.0/models/baseline_parameters.json",
+    "bytes": 3070,
+    "sha256": "30353852af21ed39c705c3d90495b3d1fc380df11d5d5559ad3b0594f3323587"
+  },
+  {
+    "path": "inputs/Q2-v1.0/models/quality_parameters.json",
+    "bytes": 914,
+    "sha256": "b97381211dfea839b31077b19a479af1b136ff823b1183a4cf5ca34d6e27a499"
+  },
+  {
+    "path": "inputs/Q1-v2.1/models/q2_named_interface.json",
+    "bytes": 128392,
+    "sha256": "1d21a8ed0bdc2cdd33d4c21b562dd12b7018b230364760d343f6d6053a412eb2"
+  },
+  {
+    "path": "inputs/Q1-v2.1/models/fixed_hyperparameter_model_bootstrap300.npz",
+    "bytes": 5265655,
+    "sha256": "017dd8e49893aeb4880c1f242a310174338a2e43c61d8e43df8115958b415c88"
+  },
+  {
+    "path": "inputs/Q1-v2.1/tables/quality_domains.csv",
+    "bytes": 6685,
+    "sha256": "235e72fac782e0b339990aa807698c2823e1acad6181aea6126f149fe68c6840"
+  },
+  {
+    "path": "inputs/Q1-v2.1/tables/mapping_assumptions.csv",
+    "bytes": 2029,
+    "sha256": "5682e278c301eb4e24b0327c76482c5cafcfe45c32d748e534e54f2a87b74b32"
+  },
+  {
+    "path": "inputs/Q1-v2.1/tables/quality_reference_refit_resample20.csv",
+    "bytes": 21044,
+    "sha256": "4518df5320d1a71ac7e56943ea256c89f9845d2145ecabb845b3c39a989a3484"
+  },
+  {
+    "path": "inputs/Q1-v2.1/intermediate/paired_train_1m.parquet",
+    "bytes": 145390,
+    "sha256": "929bd250fbdbd2b1c1f1cdb41df418c642185a3d0766ba44b0e5157a7c7870aa"
+  },
+  {
+    "path": "inputs/documents/数据说明.pdf",
+    "bytes": 568801,
+    "sha256": "8d5626cce9c96edb8c0da562042293ab99a426403365b82ab63e474d36986a9e"
+  }
+]

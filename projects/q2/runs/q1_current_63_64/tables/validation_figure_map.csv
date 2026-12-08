@@ -1,0 +1,5 @@
+figure_stem,matching_table,evidence_level,caption
+B6_B7_quality_response,tables/B6_B7_quality_response.csv,B6 fitted semi-synthetic; B7 new semi-synthetic validation,"One ND cell, B7 excludes 360 rows identical to B6."
+B8_conflict,tables/B8_conflict_predictions.csv,"semi-synthetic conflict stress, not validation success",Calibrated and extrapolated are reported separately; original Q direction retained.
+external_residuals,tables/external_residuals.csv,B2 semi-synthetic stress; B3 interpolation; B4/B5 reported real,Prediction scatter and residual box plots separate evidence levels and Pythia from non-Pythia.
+B9_B10_estimate_consistency,tables/B9_B10_estimate_consistency.csv,estimated large-scale consistency only,"B10 is an estimate table, not independently observed large-model Loss."

@@ -1,0 +1,9 @@
+population,label,target_date,S0,point_record,band_low,band_high,n_mature_record_windows,status,uncertainty_kind
+pretrained,archive_12m,2026-03-13,38.441143572535815,38.441143572535815,,,0,insufficient_mature_record_windows,record_prediction_interval_unavailable
+chat_finetuned,archive_12m,2026-03-13,51.23132307602695,51.23132307602695,,,0,insufficient_mature_record_windows,record_prediction_interval_unavailable
+pretrained,archive_24m,2027-03-13,38.441143572535815,38.441143572535815,,,0,insufficient_mature_record_windows,record_prediction_interval_unavailable
+chat_finetuned,archive_24m,2027-03-13,51.23132307602695,51.23132307602695,,,0,insufficient_mature_record_windows,record_prediction_interval_unavailable
+pretrained,competition_origin_12m,2027-09-25,38.441143572535815,38.441143572535815,,,0,insufficient_mature_record_windows,record_prediction_interval_unavailable
+chat_finetuned,competition_origin_12m,2027-09-25,51.23132307602695,51.23132307602695,,,0,insufficient_mature_record_windows,record_prediction_interval_unavailable
+pretrained,competition_origin_24m,2028-09-25,38.441143572535815,38.441143572535815,,,0,insufficient_mature_record_windows,record_prediction_interval_unavailable
+chat_finetuned,competition_origin_24m,2028-09-25,51.23132307602695,51.23132307602695,,,0,insufficient_mature_record_windows,record_prediction_interval_unavailable

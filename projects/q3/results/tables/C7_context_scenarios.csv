@@ -1,0 +1,6 @@
+Lctx,n_C7_models,attn_over_train,attn_share_of_train_plus_attn,above_critical,source
+2048,18,0.06826666666666667,0.06390414378432352,False,C7_reported_configuration
+4096,8,0.13653333333333334,0.12013139371187236,False,C7_reported_configuration
+8192,7,0.2730666666666667,0.21449518223711775,False,C7_reported_configuration
+32768,11,1.0922666666666667,0.5220494519500383,True,C7_reported_configuration
+131072,1,4.369066666666667,0.8137478891427438,True,C7_reported_configuration

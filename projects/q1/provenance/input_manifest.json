@@ -1,0 +1,169 @@
+{
+  "scope": "Q1 A1–A18 actual input files",
+  "input_mode": "read-only files",
+  "files": [
+    {
+      "id": "A1",
+      "path": "real_attachments/A_data_value/slimpajama_quality_signal_sample.jsonl.xz",
+      "bytes": 103349792,
+      "sha256": "14a4eeec4c7d98efd78942ddd9c1329640527f2108e73227be449bc1a8dbe579",
+      "included": false,
+      "recorded_source": "https://huggingface.co/datasets/opendatalab/SlimPajama-Meta-rater",
+      "source_note": "Range-sampled quality-signal records from one file per domain."
+    },
+    {
+      "id": "A2",
+      "path": "real_attachments/A_data_value/slimpajama_quality_extended/arxiv_part-6777d8857c6e-000486.jsonl.xz",
+      "bytes": 3652724,
+      "sha256": "ae1e3399f84f605d994fc60b46984d742e14abb3355d8e7a91822eae1b99e16a",
+      "included": false,
+      "recorded_source": null,
+      "source_note": null
+    },
+    {
+      "id": "A3",
+      "path": "real_attachments/A_data_value/slimpajama_quality_extended/github_part-6777d8857c6e-000275.jsonl.xz",
+      "bytes": 37618172,
+      "sha256": "7af069c71c6027a10f2013cc14dd9d5d17855c264734f69c955544ff6cff7382",
+      "included": false,
+      "recorded_source": null,
+      "source_note": null
+    },
+    {
+      "id": "A4",
+      "path": "real_attachments/A_data_value/regmix_tables/train_mixture_1m.csv",
+      "bytes": 46412,
+      "sha256": "04a32ef4ab594376bf90e11404c033668f887c351d6a03ad3744824c7296a2d8",
+      "included": true,
+      "recorded_source": "https://raw.githubusercontent.com/sail-sg/regmix/main/data/train_mixture_1m.csv",
+      "source_note": null
+    },
+    {
+      "id": "A5",
+      "path": "real_attachments/A_data_value/regmix_tables/train_pile_loss_1m.csv",
+      "bytes": 121898,
+      "sha256": "49a959aa07ce5c20831d5abe3a7896ff0cd90a398bd407c8913fd5588be0465a",
+      "included": true,
+      "recorded_source": "https://raw.githubusercontent.com/sail-sg/regmix/main/data/train_pile_loss_1m.csv",
+      "source_note": null
+    },
+    {
+      "id": "A6",
+      "path": "real_attachments/A_data_value/regmix_tables/test_mixture_1m.csv",
+      "bytes": 23537,
+      "sha256": "197267b7d6f15367e2f46c881e564c35b0d34e51b1754bb09d07e650cf8e1ce8",
+      "included": true,
+      "recorded_source": "https://raw.githubusercontent.com/sail-sg/regmix/main/data/test_mixture_1m.csv",
+      "source_note": null
+    },
+    {
+      "id": "A7",
+      "path": "real_attachments/A_data_value/regmix_tables/test_pile_loss_1m.csv",
+      "bytes": 61175,
+      "sha256": "e027b1674f60140a65a87b5e4a59ab5f09dc33e8fd02c080682678074b160f53",
+      "included": true,
+      "recorded_source": "https://raw.githubusercontent.com/sail-sg/regmix/main/data/test_pile_loss_1m.csv",
+      "source_note": null
+    },
+    {
+      "id": "A8",
+      "path": "real_attachments/A_data_value/regmix_tables/test_mixture_60m.csv",
+      "bytes": 23537,
+      "sha256": "197267b7d6f15367e2f46c881e564c35b0d34e51b1754bb09d07e650cf8e1ce8",
+      "included": true,
+      "recorded_source": "https://raw.githubusercontent.com/sail-sg/regmix/main/data/test_mixture_60m.csv",
+      "source_note": null
+    },
+    {
+      "id": "A9",
+      "path": "real_attachments/A_data_value/regmix_tables/test_pile_loss_60m.csv",
+      "bytes": 61827,
+      "sha256": "8fe69d59ab7dd4fae4736459f4265ec93c7ed1ad1eca407346052560edc72b5b",
+      "included": true,
+      "recorded_source": "https://raw.githubusercontent.com/sail-sg/regmix/main/data/test_pile_loss_60m.csv",
+      "source_note": null
+    },
+    {
+      "id": "A10",
+      "path": "real_attachments/A_data_value/regmix_tables/test_mixture_1B.csv",
+      "bytes": 6393,
+      "sha256": "dd38052949c0a5f84165bdcb3ae3a331c7f07efd9bb83848bd579dfc4ce75a2c",
+      "included": true,
+      "recorded_source": "https://raw.githubusercontent.com/sail-sg/regmix/main/data/test_mixture_1B.csv",
+      "source_note": null
+    },
+    {
+      "id": "A11",
+      "path": "real_attachments/A_data_value/regmix_tables/test_pile_loss_1B.csv",
+      "bytes": 10639,
+      "sha256": "b2451e2b7fa15400688edc39e4d32f21ccbe0fb356e07d62a0e9ccddf247114f",
+      "included": true,
+      "recorded_source": "https://raw.githubusercontent.com/sail-sg/regmix/main/data/test_pile_loss_1B.csv",
+      "source_note": null
+    },
+    {
+      "id": "A12",
+      "path": "real_attachments/A_data_value/regmix_tables/est_mixture_10b.csv",
+      "bytes": 6113,
+      "sha256": "880c7ca1ebef470422e2b93d9bfcd0976db7db4e34ea57047518d95fe43327d1",
+      "included": true,
+      "recorded_source": null,
+      "source_note": null
+    },
+    {
+      "id": "A13",
+      "path": "real_attachments/A_data_value/regmix_tables/est_pile_loss_10b.csv",
+      "bytes": 6467,
+      "sha256": "226457581f3f59e15e44d8f72dee31fa7492c821699725fef47627d82cf34c0d",
+      "included": true,
+      "recorded_source": null,
+      "source_note": null
+    },
+    {
+      "id": "A14",
+      "path": "real_attachments/A_data_value/regmix_tables/est_mixture_70b.csv",
+      "bytes": 6113,
+      "sha256": "880c7ca1ebef470422e2b93d9bfcd0976db7db4e34ea57047518d95fe43327d1",
+      "included": true,
+      "recorded_source": null,
+      "source_note": null
+    },
+    {
+      "id": "A15",
+      "path": "real_attachments/A_data_value/regmix_tables/est_pile_loss_70b.csv",
+      "bytes": 6467,
+      "sha256": "d0883b2d1a44da9386a6d629a3623c724ee291cba1ac87b6d1079e5377307682",
+      "included": true,
+      "recorded_source": null,
+      "source_note": null
+    },
+    {
+      "id": "A16",
+      "path": "real_attachments/A_data_value/domain_mapping_guide.csv",
+      "bytes": 1296,
+      "sha256": "4a4479f41b9f46116e688cd0c13ccdad4e687192fc1a38c4add690771ebff480",
+      "included": true,
+      "recorded_source": null,
+      "source_note": null
+    },
+    {
+      "id": "A17",
+      "path": "real_attachments/A_data_value/regmix_domain_summary.csv",
+      "bytes": 1265,
+      "sha256": "7696e26dc0ee809285ab3ebc5ee7da187fbe7e756a6303ee5e231d93c9221317",
+      "included": true,
+      "recorded_source": "https://huggingface.co/datasets/sail/regmix-data",
+      "source_note": "Domain-level sampling summary for optional raw RegMix text."
+    },
+    {
+      "id": "A18",
+      "path": "real_attachments/A_data_value/regmix_domain_sample.jsonl.xz",
+      "bytes": 165293312,
+      "sha256": "4fa8eea3d39c7f789abd62a456c88c9d4e032c58a0fff4c27853b9f50e5d7b04",
+      "included": false,
+      "recorded_source": null,
+      "source_note": null
+    }
+  ],
+  "note": "SHA-256 checked against local A1–A18 on release preparation. Dataset homepage is provenance, not a promise of identical contest sample download."
+}

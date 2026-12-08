@@ -1,0 +1,547 @@
+{
+  "mode": "raw",
+  "paths": {
+    "workspace_root": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs",
+    "data_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\real_attachments\\C_efficiency_evolution",
+    "reference_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q4-reference",
+    "q1_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q1-answer\\outputs_q1_v2_1",
+    "q2_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q2-answer\\outputs_q2_v1",
+    "q3_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\inputs\\Q3-answer\\outputs_q3_v1",
+    "output_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\runs\\model_alignment_final",
+    "cache_dir": "<original-workspace>/F-Huawei-main\\projQ4\\Q4_clean\\reference_outputs",
+    "seed": 20260923
+  },
+  "stages": {
+    "audit": {
+      "status": "complete",
+      "started_unix": 1790461602.3868184,
+      "finished_unix": 1790461614.1695795,
+      "result": {
+        "document": {
+          "docx_chars": 6044,
+          "pdf_chars": 24013,
+          "q4_section_matches_reference": true,
+          "docx_sha256": "9d035cb0ee13842cbfce5f1f7ad2700050149a879e358d172a237cd73785b367",
+          "pdf_sha256": "8d5626cce9c96edb8c0da562042293ab99a426403365b82ab63e474d36986a9e"
+        },
+        "C1_rows": 4576,
+        "C1_canonical": 4497,
+        "C1_average_max_error": 1.4210854715202004e-14,
+        "C3_historical": 26,
+        "C3_measurement_compatibility": {
+          "rule": "Six-task use requires verified source/identity, score scale and evaluation protocol; historical aliases are comparison candidates only.",
+          "historical_protocol_verified": false,
+          "C3_leaderboard_rows": 4573,
+          "C3_leaderboard_measurement_status_counts": {
+            "compatible": 4573,
+            "incompatible": 0,
+            "unknown": 0
+          },
+          "C3_leaderboard_C1_measurement_compatible": 4573,
+          "C3_leaderboard_year_compatible": 4561,
+          "C3_leaderboard_year_unknown": 12,
+          "C3_historical_rows": 26,
+          "C3_historical_C1_candidate_rows": 20,
+          "C3_historical_candidate_coverage": 0.7692307692307693,
+          "C3_historical_record_status_counts": {
+            "compatible": 0,
+            "incompatible": 26,
+            "unknown": 0
+          },
+          "C3_historical_composite_status_counts": {
+            "compatible": 0,
+            "incompatible": 25,
+            "unknown": 1
+          },
+          "C3_historical_task_cells": 156,
+          "C3_historical_task_C1_candidate_cells": 120,
+          "C3_historical_task_candidate_coverage": 0.7692307692307693,
+          "C3_historical_task_status_counts": {
+            "compatible": 0,
+            "incompatible": 113,
+            "unknown": 43
+          },
+          "C3_historical_task_compatible_cells": 0,
+          "C3_historical_quarantined_rows": 26,
+          "C3_historical_quarantine_fraction": 1.0,
+          "C3_historical_years": [
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "C3_compatible_leaderboard_years": [
+            2024,
+            2025
+          ],
+          "years_lost_from_historical_extension": [
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ],
+          "lost_older_calendar_year_count": 5,
+          "output_tables": [
+            "audit/C3_C1_leaderboard_overlap.csv",
+            "audit/C3_C1_historical_task_comparison.csv",
+            "audit/C3_historical_compatibility.csv",
+            "audit/C3_historical_quarantine.csv"
+          ]
+        },
+        "C4_rows": 3523,
+        "C4_crosswalk_rows": 49,
+        "C4_main_model_rows": 45,
+        "C4_compute_population": 240,
+        "C_files_identity_checked": 1973,
+        "Q2_interface_sha256": "2de57a34f104ef5278dc9bc7ea3d42d90b67cab41f22f73c3502076088bcf866",
+        "Q3_interface_sha256": "db9004d7f8d469c1173e7977a42e3635d9e9ef4aa6b49bb5cd15a4fc11e6205f",
+        "Q1_human_validation": "pending"
+      },
+      "result_origin": "current_raw_pipeline"
+    },
+    "bridge": {
+      "status": "complete",
+      "started_unix": 1790461614.1894672,
+      "finished_unix": 1790461614.9501438,
+      "result": {
+        "loss_min": 2.0933,
+        "loss_max": 2.5978,
+        "score_min": 5.07026822083096,
+        "score_max": 6.059841492942702,
+        "empirical_family": "Pythia",
+        "empirical_model_type": "pretrained",
+        "loss_source": [
+          "Pythia training log (Attachment B, final checkpoint D=299.9B tokens)"
+        ],
+        "tokenizer_validation_scope": "same_Pythia_validation_source_only",
+        "empirical_macro_predictive_support": false,
+        "macro_LOO_RMSE": 0.537969685339889,
+        "constant_LOO_RMSE": 0.42444846214318305,
+        "high_n": 7,
+        "medium_n": 68,
+        "C5_is_subset_not_external_test": true
+      },
+      "result_origin": "current_raw_pipeline"
+    },
+    "evolution": {
+      "status": "complete",
+      "started_unix": 1790461614.962361,
+      "finished_unix": 1790461615.5707028,
+      "result": {
+        "n": 45,
+        "groups": 15,
+        "a": -4.465348981624487,
+        "b": 1.9158653176639118,
+        "gamma": 0.2443997696148576,
+        "LOFO_RMSE": 4.695322887686902,
+        "scale_points": 3.9612552351651544,
+        "non_scale_time_association_points": 2.024470721831726,
+        "observed_minus_modeled_residual": -1.8012745372343222
+      },
+      "result_origin": "current_raw_pipeline"
+    },
+    "tasks": {
+      "status": "complete",
+      "started_unix": 1790461615.5796995,
+      "finished_unix": 1790461627.4506705,
+      "result": {
+        "json_files": 1958,
+        "invalid_json": 4,
+        "valid_directories": 1860,
+        "distinct_models": 1852,
+        "duplicate_directory_rows": 16,
+        "complete_groups": {
+          "BBH": 1860,
+          "MATH": 1856,
+          "MUSR": 1856
+        },
+        "max_micro_group_error": 5.551115123125783e-17,
+        "BBH24_tasks": 24,
+        "BBH24_standardized_tasks": 24,
+        "BBH24_standardized_supported": 24,
+        "BBH24_common_type_size_strata": 3,
+        "BBH24_release_known": 126,
+        "BBH24_C8_model_count": 1852
+      },
+      "result_origin": "current_raw_pipeline"
+    },
+    "frontier": {
+      "status": "complete",
+      "started_unix": 1790461627.4596705,
+      "finished_unix": 1790461629.8940766,
+      "result": {
+        "C4_population": 240,
+        "C4_organizations": 108,
+        "C4_gC": 0.9364108912990214,
+        "C4_C0": 4.069143517388465e+24,
+        "pretrained_record": 38.441143572535815,
+        "posttrained_record": 51.23132307602695,
+        "forecast_scenarios": 846,
+        "target_rows": 72,
+        "Q3_main_anchors_outside_High7": 3,
+        "hindcast_evaluated": 16,
+        "hindcast_total": 114,
+        "calibrated_w_pretrained": 0.0,
+        "posttrained_fit_status": "insufficient_independent_base_lineages",
+        "n_failed": 0
+      },
+      "result_origin": "current_raw_pipeline"
+    },
+    "uncertainty": {
+      "status": "complete",
+      "started_unix": 1790461629.9030766,
+      "finished_unix": 1790461714.6755733,
+      "result": {
+        "n_requested": 500,
+        "n_success": 500,
+        "n_failed": 0,
+        "paired_Q2_Q3_replicates": true,
+        "paired_Q2_family_C4_contribution_forecast_draws": true,
+        "w_calibration_resamples_mature_3m_windows": true,
+        "grouped_family_and_organization": true,
+        "high_paired_resampling": true,
+        "fully_joint_observational_bootstrap": false,
+        "limitation": "w resamples fixed origin forecasts; cross-module organization-family covariance not identified"
+      },
+      "result_origin": "current_raw_pipeline"
+    },
+    "population-sensitivity": {
+      "status": "complete",
+      "started_unix": 1790461714.6855736,
+      "finished_unix": 1790461715.3360016,
+      "result": {
+        "corrected_C4_N_coefficients": [
+          -4.438056496081886,
+          1.895134924947268,
+          0.24675104474973275
+        ],
+        "old_wrong_C1_N_branch": "N_B*1e9",
+        "corrected_source": "C4_N_raw_original_parameters",
+        "main_N_unchanged": true,
+        "corrected_wide_counts": {
+          "pretrained": 264,
+          "chat_finetuned": 2441
+        },
+        "composite_chat_types": [
+          "chat",
+          "finetuned"
+        ],
+        "fixed_sensitivity_variants": 35,
+        "n_failed": 0
+      },
+      "result_origin": "current_raw_pipeline"
+    },
+    "historical-validation": {
+      "status": "complete",
+      "started_unix": 1790461715.3460038,
+      "finished_unix": 1790461715.3951058,
+      "result": {
+        "version": "Q4-v1.2",
+        "evaluated_windows": 16,
+        "all_windows": 114,
+        "mature_3m_windows": 2,
+        "origin_training": "visible_release_and_submission_C1_rows",
+        "compute_fit": "C4_release_at_or_before_origin",
+        "w_calibration": "earlier_mature_nonoverlapping_3m_record_windows",
+        "future_record_interval_available": false,
+        "individual_model_LOFO_not_record_error": true
+      },
+      "result_origin": "current_raw_pipeline"
+    },
+    "contribution-bootstrap": {
+      "status": "complete",
+      "started_unix": 1790461715.404102,
+      "finished_unix": 1790461728.457191,
+      "result": {
+        "requested": 500,
+        "successful": 500,
+        "failed": 0,
+        "upstream_draws_available": 300,
+        "sampling": "Q2 replicate sampled with replacement; paired family-block Q4 fit",
+        "small_denominator_count": 7,
+        "negative_scale_count": 22,
+        "negative_time_count": 12,
+        "fractions_outside_0_1": 21
+      },
+      "result_origin": "current_raw_pipeline"
+    },
+    "sensitivity-propagation": {
+      "status": "complete",
+      "started_unix": 1790462114.696874,
+      "finished_unix": 1790462119.4945536,
+      "result": {
+        "evolution_variants_propagated": 24,
+        "compute_variants_propagated": 8,
+        "same_metric_forecast_rows": 264,
+        "same_metric_contribution_rows": 33,
+        "five_task_forecast_rows": 48,
+        "failures": 0,
+        "monthly": {
+          "n_rows": 4000,
+          "failures": 0,
+          "nonzero_monthly_vs_endpoint": 0
+        }
+      },
+      "result_origin": "current_raw_pipeline"
+    },
+    "figures": {
+      "status": "complete",
+      "started_unix": 1790462322.4048088,
+      "finished_unix": 1790462327.3771722,
+      "result": {
+        "figures_regenerated_from_current_tables": true
+      },
+      "result_origin": "current_raw_pipeline"
+    },
+    "report": {
+      "status": "complete",
+      "started_unix": 1790462330.246014,
+      "finished_unix": 1790462330.38744,
+      "result": {
+        "final_report": "final_report.md",
+        "analysis_report": "现有结果分析报告.md",
+        "mode": "raw",
+        "final_characters": 4093,
+        "analysis_characters": 1757,
+        "data_cutoff": "2025-03-13",
+        "external_data_added": false
+      },
+      "result_origin": "current_raw_pipeline"
+    },
+    "verify": {
+      "status": "complete",
+      "started_unix": 1790462333.196646,
+      "finished_unix": 1790462337.1653566,
+      "result": {
+        "passed": true,
+        "checks_passed": 22,
+        "checks_total": 22,
+        "scope": "saved_result_consistency_and_selected_refits_only",
+        "raw_data_reread": false,
+        "Q1_Q2_Q3_original_files_reverified": false,
+        "old_v1_archive_reverified": false,
+        "python": "3.12.4",
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.2.2",
+          "scipy": "1.13.1",
+          "scikit-learn": "1.4.2",
+          "matplotlib": "3.8.4"
+        },
+        "checks": [
+          {
+            "name": "C1 六任务分数与精确去重",
+            "status": "passed",
+            "detail": {
+              "raw": 4576,
+              "canonical": 4497,
+              "removed": 79
+            }
+          },
+          {
+            "name": "C3 与 C1 测度兼容性和历史隔离",
+            "status": "passed",
+            "detail": {
+              "leaderboard_overlap": 4573,
+              "historical_rows": 26,
+              "historical_task_cells": 156,
+              "task_incompatible": 113,
+              "task_unknown": 43
+            }
+          },
+          {
+            "name": "主样本身份、单位与隔离关系",
+            "status": "passed",
+            "detail": {
+              "training_models": 45,
+              "families": 15,
+              "upstream_Q2_scale_not_independently_recomputed": true
+            }
+          },
+          {
+            "name": "High 留一指标与常数对照",
+            "status": "passed",
+            "detail": {
+              "bridge_rmse": 0.537969685339889,
+              "constant_rmse": 0.42444846214318305
+            }
+          },
+          {
+            "name": "演进模型保存误差与留出日期",
+            "status": "passed",
+            "detail": {
+              "prediction_rows": 135,
+              "release_rows": 126
+            }
+          },
+          {
+            "name": "成熟纪录回测与无泄漏校准",
+            "status": "passed",
+            "detail": {
+              "total_windows": 114,
+              "evaluated": 16,
+              "calibrated_MAE": 1.305706780026986,
+              "persistence_MAE": 1.305706780026986
+            }
+          },
+          {
+            "name": "Shapley 守恒、份额和500次分位数",
+            "status": "passed",
+            "detail": {
+              "draws": 500,
+              "negative_scale": 22,
+              "negative_time": 12
+            }
+          },
+          {
+            "name": "抽样实例与上游编号对应关系",
+            "status": "passed",
+            "detail": {
+              "saved_plans_checked": true,
+              "upstream_original_draws_used_in_this_check": false,
+              "note": "仅核对保存的抽样计划与编号，不声称重放上游原始抽样"
+            }
+          },
+          {
+            "name": "开放范围、空许可和后训练类型并集",
+            "status": "passed",
+            "detail": {
+              "pretrained_open_main": 204,
+              "pretrained_open_strict": 150,
+              "pretrained_open_wide_unknown": 264,
+              "chat_finetuned_open_main": 1547,
+              "chat_finetuned_open_strict": 1083,
+              "chat_finetuned_open_wide_unknown": 2441
+            }
+          },
+          {
+            "name": "C4 参数字段来源与主输入保持",
+            "status": "passed",
+            "detail": {
+              "verified_rows": 45
+            }
+          },
+          {
+            "name": "月网格record与参数分位数",
+            "status": "passed",
+            "detail": {
+              "draws": 4000,
+              "interval_rows": 8
+            }
+          },
+          {
+            "name": "单因素传播与同尺度结构包络",
+            "status": "passed",
+            "detail": {
+              "six_task_scenarios": 33,
+              "forecast_rows": 264
+            }
+          },
+          {
+            "name": "五任务敏感性与六任务结果分离",
+            "status": "passed",
+            "detail": {
+              "anchors": 12,
+              "forecasts": 48,
+              "separate_from_six_task": true
+            }
+          },
+          {
+            "name": "目标日期、历史最高值和High支持范围",
+            "status": "passed",
+            "detail": {
+              "target_dates": [
+                "2026-03-13",
+                "2027-03-13",
+                "2027-09-25",
+                "2028-09-25"
+              ],
+              "Q3_outside_High": 3
+            }
+          },
+          {
+            "name": "Q3 同条件增分和经验支持边界",
+            "status": "passed",
+            "detail": {
+              "configurations": 1596,
+              "empirical_supported": 0,
+              "conditional_transfer_assumption_explicit": true
+            }
+          },
+          {
+            "name": "C8 从缓存叶任务重新聚合",
+            "status": "passed",
+            "detail": {
+              "leaf_rows": 63207,
+              "complete_groups": 5572,
+              "comparable_raw_groups": 5568,
+              "missing_raw_groups": 4,
+              "raw_JSON_not_reread": true
+            }
+          },
+          {
+            "name": "BBH24 模型类型和参数规模共同支持标准化",
+            "status": "passed",
+            "detail": {
+              "tasks": 24,
+              "supported": 24,
+              "common_type_size_strata": 3,
+              "coverage_2023": 0.4736842105263157,
+              "coverage_2024": 0.4736842105263157
+            }
+          },
+          {
+            "name": "三类不确定性的口径和支持约束",
+            "status": "passed",
+            "detail": {
+              "kinds": [
+                "conditional_grouped_parameter_interval_not_future_coverage",
+                "record_prediction_interval_unavailable",
+                "same_metric_single_factor_structural_envelope_not_CI"
+              ],
+              "future_coverage_guaranteed": false
+            }
+          },
+          {
+            "name": "缓存主样本上的演进主模型重拟合",
+            "status": "passed",
+            "detail": {
+              "max_coefficient_difference": 1.9854327959478724e-08,
+              "input": "cached_evolution_training45_x_t_S_only",
+              "upstream_reference_loss_recomputed": false
+            }
+          },
+          {
+            "name": "缓存High配对上的七个局部桥接重拟合",
+            "status": "passed",
+            "detail": {
+              "targets": 7,
+              "max_coefficient_difference": 4.163336342344337e-17
+            }
+          },
+          {
+            "name": "缓存240条算力样本上的趋势重拟合",
+            "status": "passed",
+            "detail": {
+              "n": 240,
+              "organizations": 108,
+              "aC": 3.706017632315277,
+              "gC": 0.9364108912990214
+            }
+          },
+          {
+            "name": "新接口双副本及引用路径",
+            "status": "passed",
+            "detail": {
+              "checked_paths": 24
+            }
+          }
+        ]
+      },
+      "result_origin": "current_raw_pipeline"
+    }
+  }
+}

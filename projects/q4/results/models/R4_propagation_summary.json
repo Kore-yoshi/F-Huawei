@@ -1,0 +1,13 @@
+{
+  "evolution_variants_propagated": 24,
+  "compute_variants_propagated": 8,
+  "same_metric_forecast_rows": 264,
+  "same_metric_contribution_rows": 33,
+  "five_task_forecast_rows": 48,
+  "failures": 0,
+  "monthly": {
+    "n_rows": 4000,
+    "failures": 0,
+    "nonzero_monthly_vs_endpoint": 0
+  }
+}

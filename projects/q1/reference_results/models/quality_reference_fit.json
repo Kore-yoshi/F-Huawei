@@ -1,0 +1,1710 @@
+{
+  "clusters": {
+    "K": [
+      [
+        "fineweb_edu"
+      ],
+      [
+        "modernbert_reasoning"
+      ],
+      [
+        "modernbert_professionalism"
+      ],
+      [
+        "qurater"
+      ]
+    ],
+    "R": [
+      [
+        "fluency_en"
+      ],
+      [
+        "modernbert_readability"
+      ]
+    ],
+    "C": [
+      [
+        "modernbert_cleanliness"
+      ],
+      [
+        "ad_en"
+      ],
+      [
+        "rps_doc_frac_chars_top_2gram"
+      ],
+      [
+        "rps_doc_frac_chars_top_3gram"
+      ]
+    ],
+    "S": [
+      [
+        "rps_doc_word_count",
+        "rps_doc_num_sentences"
+      ],
+      [
+        "rps_doc_unigram_entropy"
+      ],
+      [
+        "rps_doc_frac_unique_words"
+      ],
+      [
+        "rps_doc_frac_no_alph_words"
+      ],
+      [
+        "rps_lines_uppercase_letter_fraction"
+      ],
+      [
+        "rps_lines_numerical_chars_fraction"
+      ],
+      [
+        "rps_lines_ending_with_terminal_punctution_mark"
+      ],
+      [
+        "rps_doc_mean_word_length"
+      ]
+    ],
+    "A": [
+      [
+        "dsir_books",
+        "dsir_wiki",
+        "dsir_math"
+      ]
+    ]
+  },
+  "weights": {
+    "fineweb_edu": 0.05,
+    "modernbert_reasoning": 0.05,
+    "modernbert_professionalism": 0.05,
+    "qurater": 0.05,
+    "fluency_en": 0.1,
+    "modernbert_readability": 0.1,
+    "modernbert_cleanliness": 0.05,
+    "ad_en": 0.05,
+    "rps_doc_frac_chars_top_2gram": 0.05,
+    "rps_doc_frac_chars_top_3gram": 0.05,
+    "rps_doc_word_count": 0.0125,
+    "rps_doc_num_sentences": 0.0125,
+    "rps_doc_unigram_entropy": 0.025,
+    "rps_doc_frac_unique_words": 0.025,
+    "rps_doc_frac_no_alph_words": 0.025,
+    "rps_lines_uppercase_letter_fraction": 0.025,
+    "rps_lines_numerical_chars_fraction": 0.025,
+    "rps_lines_ending_with_terminal_punctution_mark": 0.025,
+    "rps_doc_mean_word_length": 0.025,
+    "dsir_books": 0.06666666666666667,
+    "dsir_wiki": 0.06666666666666667,
+    "dsir_math": 0.06666666666666667
+  },
+  "weights_sum": 1.0,
+  "group_weights": {
+    "K": 0.2,
+    "R": 0.2,
+    "C": 0.2,
+    "S": 0.2,
+    "A": 0.2
+  },
+  "redundancy_correlation": "A1 valid-pair Spearman within each domain; mean of available domain correlations",
+  "redundancy_distance": "1 - max(mean Spearman rho, 0)",
+  "redundancy_linkage": "complete",
+  "redundancy_similarity_threshold": 0.85,
+  "a1_domain_medians": {
+    "arxiv:fineweb_edu": 0.4357429504394531,
+    "arxiv:fluency_en": 0.9946045911050543,
+    "arxiv:modernbert_cleanliness": 0.99949610745579,
+    "arxiv:modernbert_readability": 0.9520341403341964,
+    "arxiv:modernbert_reasoning": 0.9999891293761791,
+    "arxiv:modernbert_professionalism": 0.9999838821365403,
+    "arxiv:dsir_books": 0.3448381841750137,
+    "arxiv:dsir_wiki": 0.35854750109045896,
+    "arxiv:dsir_math": 0.43087531902310844,
+    "arxiv:qurater": 0.8588112458509121,
+    "arxiv:ad_en": 0.9988304897349445,
+    "arxiv:rps_doc_word_count": 0.702064261108307,
+    "arxiv:rps_doc_num_sentences": 0.6759756004384836,
+    "arxiv:rps_doc_unigram_entropy": 0.426444407586738,
+    "arxiv:rps_doc_frac_unique_words": 0.4943796535010353,
+    "arxiv:rps_doc_frac_no_alph_words": 1.0,
+    "arxiv:rps_doc_frac_chars_top_2gram": 0.68551656319222,
+    "arxiv:rps_doc_frac_chars_top_3gram": 0.604658180721497,
+    "arxiv:rps_lines_uppercase_letter_fraction": 1.0,
+    "arxiv:rps_lines_ending_with_terminal_punctution_mark": 1.0,
+    "arxiv:rps_lines_numerical_chars_fraction": 1.0,
+    "arxiv:rps_doc_mean_word_length": 1.0,
+    "book:fineweb_edu": 0.28270773887634276,
+    "book:fluency_en": 0.825237900842036,
+    "book:modernbert_cleanliness": 0.9496320634718171,
+    "book:modernbert_readability": 0.8985966489567676,
+    "book:modernbert_reasoning": 0.5857016883676017,
+    "book:modernbert_professionalism": 0.42459254571120464,
+    "book:dsir_books": 0.5942038420419462,
+    "book:dsir_wiki": 0.5413190016393971,
+    "book:dsir_math": 0.4758482702454922,
+    "book:qurater": 0.4738664371014866,
+    "book:ad_en": 0.986415607486941,
+    "book:rps_doc_word_count": 1.0,
+    "book:rps_doc_num_sentences": 1.0,
+    "book:rps_doc_unigram_entropy": 0.5824038013961299,
+    "book:rps_doc_frac_unique_words": 0.44121235366743483,
+    "book:rps_doc_frac_no_alph_words": 1.0,
+    "book:rps_doc_frac_chars_top_2gram": 0.8100846097901531,
+    "book:rps_doc_frac_chars_top_3gram": 0.7595240585365775,
+    "book:rps_lines_uppercase_letter_fraction": 1.0,
+    "book:rps_lines_ending_with_terminal_punctution_mark": 1.0,
+    "book:rps_lines_numerical_chars_fraction": 1.0,
+    "book:rps_doc_mean_word_length": 1.0,
+    "c4:fineweb_edu": 0.19702364206314088,
+    "c4:fluency_en": 0.9939847375745067,
+    "c4:modernbert_cleanliness": 0.8021612791392709,
+    "c4:modernbert_readability": 0.8247287086151383,
+    "c4:modernbert_reasoning": 0.20453909507951437,
+    "c4:modernbert_professionalism": 0.256776303772029,
+    "c4:dsir_books": 0.7673065192180477,
+    "c4:dsir_wiki": 0.7471424212453956,
+    "c4:dsir_math": 0.7508928726894044,
+    "c4:qurater": 0.509117595513549,
+    "c4:ad_en": 0.9435039425568464,
+    "c4:rps_doc_word_count": 0.2427034148626722,
+    "c4:rps_doc_num_sentences": 0.191253056162845,
+    "c4:rps_doc_unigram_entropy": 0.5778155453894911,
+    "c4:rps_doc_frac_unique_words": 0.6066939507220701,
+    "c4:rps_doc_frac_no_alph_words": 1.0,
+    "c4:rps_doc_frac_chars_top_2gram": 0.3545511114316417,
+    "c4:rps_doc_frac_chars_top_3gram": 0.3935158563875315,
+    "c4:rps_lines_uppercase_letter_fraction": 1.0,
+    "c4:rps_lines_ending_with_terminal_punctution_mark": 1.0,
+    "c4:rps_lines_numerical_chars_fraction": 1.0,
+    "c4:rps_doc_mean_word_length": 1.0,
+    "commoncrawl:fineweb_edu": 0.2450077772140503,
+    "commoncrawl:fluency_en": 0.9839708235153939,
+    "commoncrawl:modernbert_cleanliness": 0.8020953195062925,
+    "commoncrawl:modernbert_readability": 0.9328548719593962,
+    "commoncrawl:modernbert_reasoning": 0.2739745742899231,
+    "commoncrawl:modernbert_professionalism": 0.3879762406480245,
+    "commoncrawl:dsir_books": 0.7092838965522015,
+    "commoncrawl:dsir_wiki": 0.7267911574857004,
+    "commoncrawl:dsir_math": 0.6878610783972614,
+    "commoncrawl:qurater": 0.5733173195222494,
+    "commoncrawl:ad_en": 0.9744469443263342,
+    "commoncrawl:rps_doc_word_count": 0.40750794116150874,
+    "commoncrawl:rps_doc_num_sentences": 0.33113857897255766,
+    "commoncrawl:rps_doc_unigram_entropy": 0.6146950375717497,
+    "commoncrawl:rps_doc_frac_unique_words": 0.6512656016905654,
+    "commoncrawl:rps_doc_frac_no_alph_words": 1.0,
+    "commoncrawl:rps_doc_frac_chars_top_2gram": 0.47177024003812207,
+    "commoncrawl:rps_doc_frac_chars_top_3gram": 0.40042721899000044,
+    "commoncrawl:rps_lines_uppercase_letter_fraction": 1.0,
+    "commoncrawl:rps_lines_ending_with_terminal_punctution_mark": 1.0,
+    "commoncrawl:rps_lines_numerical_chars_fraction": 1.0,
+    "commoncrawl:rps_doc_mean_word_length": 1.0,
+    "github:fineweb_edu": 0.2271542429924011,
+    "github:fluency_en": 0.5602075414560852,
+    "github:modernbert_cleanliness": 0.39998786189614743,
+    "github:modernbert_readability": 0.5748753676551408,
+    "github:modernbert_reasoning": 0.20150099964199486,
+    "github:modernbert_professionalism": 0.8856575556381479,
+    "github:dsir_books": 0.13486659054575056,
+    "github:dsir_wiki": 0.13541501514653087,
+    "github:dsir_math": 0.13064080842607595,
+    "github:qurater": 0.35633784751190956,
+    "github:ad_en": 0.9948503925339249,
+    "github:rps_doc_word_count": 0.1615242904473928,
+    "github:rps_doc_num_sentences": 0.27353895590492916,
+    "github:rps_doc_unigram_entropy": 0.26728210041897216,
+    "github:rps_doc_frac_unique_words": 0.3264551382072919,
+    "github:rps_doc_frac_no_alph_words": 1.0,
+    "github:rps_doc_frac_chars_top_2gram": 0.4254085862268836,
+    "github:rps_doc_frac_chars_top_3gram": 0.5123978296737066,
+    "github:rps_lines_uppercase_letter_fraction": 1.0,
+    "github:rps_lines_ending_with_terminal_punctution_mark": 1.0,
+    "github:rps_lines_numerical_chars_fraction": 1.0,
+    "github:rps_doc_mean_word_length": 1.0,
+    "stackexchange:fineweb_edu": 0.294583797454834,
+    "stackexchange:fluency_en": 0.8941210679978508,
+    "stackexchange:modernbert_cleanliness": 0.8001937806226365,
+    "stackexchange:modernbert_readability": 0.7923228187666569,
+    "stackexchange:modernbert_reasoning": 0.43557847740228306,
+    "stackexchange:modernbert_professionalism": 0.7823439135937373,
+    "stackexchange:dsir_books": 0.3422475031672536,
+    "stackexchange:dsir_wiki": 0.328479808997689,
+    "stackexchange:dsir_math": 0.3740230611009867,
+    "stackexchange:qurater": 0.449654173000774,
+    "stackexchange:ad_en": 0.9981104613421601,
+    "stackexchange:rps_doc_word_count": 0.254544842346342,
+    "stackexchange:rps_doc_num_sentences": 0.2531533861081195,
+    "stackexchange:rps_doc_unigram_entropy": 0.441557475240956,
+    "stackexchange:rps_doc_frac_unique_words": 0.3623023796053824,
+    "stackexchange:rps_doc_frac_no_alph_words": 1.0,
+    "stackexchange:rps_doc_frac_chars_top_2gram": 0.3394967737964658,
+    "stackexchange:rps_doc_frac_chars_top_3gram": 0.26819968061647514,
+    "stackexchange:rps_lines_uppercase_letter_fraction": 1.0,
+    "stackexchange:rps_lines_ending_with_terminal_punctution_mark": 1.0,
+    "stackexchange:rps_lines_numerical_chars_fraction": 1.0,
+    "stackexchange:rps_doc_mean_word_length": 1.0,
+    "wikipedia:fineweb_edu": 0.22157760858535766,
+    "wikipedia:fluency_en": 0.7943849604299823,
+    "wikipedia:modernbert_cleanliness": 0.7968477346968861,
+    "wikipedia:modernbert_readability": 0.8283060377425688,
+    "wikipedia:modernbert_reasoning": 0.20201348391829416,
+    "wikipedia:modernbert_professionalism": 0.35456379948713473,
+    "wikipedia:dsir_books": 0.49538028927018973,
+    "wikipedia:dsir_wiki": 0.5204993713815541,
+    "wikipedia:dsir_math": 0.4883600485166226,
+    "wikipedia:qurater": 0.4194646170612388,
+    "wikipedia:ad_en": 0.9972691032869891,
+    "wikipedia:rps_doc_word_count": 0.2204549892498732,
+    "wikipedia:rps_doc_num_sentences": 0.1677196429251018,
+    "wikipedia:rps_doc_unigram_entropy": 0.5726931459615188,
+    "wikipedia:rps_doc_frac_unique_words": 0.5710697955486065,
+    "wikipedia:rps_doc_frac_no_alph_words": 1.0,
+    "wikipedia:rps_doc_frac_chars_top_2gram": 0.2809857981985408,
+    "wikipedia:rps_doc_frac_chars_top_3gram": 0.5123978296737066,
+    "wikipedia:rps_lines_uppercase_letter_fraction": 1.0,
+    "wikipedia:rps_lines_ending_with_terminal_punctution_mark": 1.0,
+    "wikipedia:rps_lines_numerical_chars_fraction": 1.0,
+    "wikipedia:rps_doc_mean_word_length": 1.0
+  },
+  "quantity_quantiles": {
+    "rps_doc_word_count": {
+      "P5": 36.0,
+      "P90": 43704.27333825018
+    },
+    "rps_doc_num_sentences": {
+      "P5": 3.0,
+      "P90": 2796.7877495026946
+    }
+  },
+  "qurater_expertise_saturation": 3.0,
+  "qurater_conflict_penalty": 0.2,
+  "length_edges": [
+    4.127134385045092,
+    4.795790545596741,
+    5.25227342804663,
+    5.662960480135946,
+    6.082218910376446,
+    6.606650186198215,
+    7.569372815951119,
+    8.701670497239334,
+    10.685206650594601
+  ],
+  "J_A1_domainbalanced_p95": 0.4964420186918027,
+  "D_A1_p99_by_domain": {
+    "arxiv": 6.593008710033465,
+    "book": 2.9548909508791477,
+    "c4": 3.6463844752427956,
+    "commoncrawl": 3.1949386222443743,
+    "github": 4.580942270948254,
+    "stackexchange": 3.0687884367877425,
+    "wikipedia": 4.195821078329321
+  },
+  "D_strata_reference": {
+    "fineweb_edu|qurater_educational_value|arxiv|0": {
+      "median_difference": -0.019976747107048998,
+      "MAD": 0.09903921024236251,
+      "n_reference": 1419
+    },
+    "fineweb_edu|qurater_educational_value|arxiv|1": {
+      "median_difference": -0.019976747107048998,
+      "MAD": 0.09903921024236251,
+      "n_reference": 1419
+    },
+    "fineweb_edu|qurater_educational_value|arxiv|2": {
+      "median_difference": -0.019976747107048998,
+      "MAD": 0.09903921024236251,
+      "n_reference": 1419
+    },
+    "fineweb_edu|qurater_educational_value|arxiv|3": {
+      "median_difference": -0.019976747107048998,
+      "MAD": 0.09903921024236251,
+      "n_reference": 1419
+    },
+    "fineweb_edu|qurater_educational_value|arxiv|4": {
+      "median_difference": -0.019976747107048998,
+      "MAD": 0.09903921024236251,
+      "n_reference": 1419
+    },
+    "fineweb_edu|qurater_educational_value|arxiv|5": {
+      "median_difference": -0.019976747107048998,
+      "MAD": 0.09903921024236251,
+      "n_reference": 1419
+    },
+    "fineweb_edu|qurater_educational_value|arxiv|6": {
+      "median_difference": 0.010314930951370094,
+      "MAD": 0.10193836566669676,
+      "n_reference": 82
+    },
+    "fineweb_edu|qurater_educational_value|arxiv|7": {
+      "median_difference": -0.0121416558511932,
+      "MAD": 0.09060421457200019,
+      "n_reference": 729
+    },
+    "fineweb_edu|qurater_educational_value|arxiv|8": {
+      "median_difference": -0.03844298312145655,
+      "MAD": 0.10488426366091252,
+      "n_reference": 582
+    },
+    "fineweb_edu|qurater_educational_value|arxiv|9": {
+      "median_difference": -0.019976747107048998,
+      "MAD": 0.09903921024236251,
+      "n_reference": 1419
+    },
+    "fineweb_edu|qurater_educational_value|book|0": {
+      "median_difference": 0.033359159271875716,
+      "MAD": 0.1683341277066558,
+      "n_reference": 171
+    },
+    "fineweb_edu|qurater_educational_value|book|1": {
+      "median_difference": 0.033359159271875716,
+      "MAD": 0.1683341277066558,
+      "n_reference": 171
+    },
+    "fineweb_edu|qurater_educational_value|book|2": {
+      "median_difference": 0.033359159271875716,
+      "MAD": 0.1683341277066558,
+      "n_reference": 171
+    },
+    "fineweb_edu|qurater_educational_value|book|3": {
+      "median_difference": 0.033359159271875716,
+      "MAD": 0.1683341277066558,
+      "n_reference": 171
+    },
+    "fineweb_edu|qurater_educational_value|book|4": {
+      "median_difference": 0.033359159271875716,
+      "MAD": 0.1683341277066558,
+      "n_reference": 171
+    },
+    "fineweb_edu|qurater_educational_value|book|5": {
+      "median_difference": 0.033359159271875716,
+      "MAD": 0.1683341277066558,
+      "n_reference": 171
+    },
+    "fineweb_edu|qurater_educational_value|book|6": {
+      "median_difference": 0.033359159271875716,
+      "MAD": 0.1683341277066558,
+      "n_reference": 171
+    },
+    "fineweb_edu|qurater_educational_value|book|7": {
+      "median_difference": 0.033359159271875716,
+      "MAD": 0.1683341277066558,
+      "n_reference": 171
+    },
+    "fineweb_edu|qurater_educational_value|book|8": {
+      "median_difference": 0.033359159271875716,
+      "MAD": 0.1683341277066558,
+      "n_reference": 171
+    },
+    "fineweb_edu|qurater_educational_value|book|9": {
+      "median_difference": -0.003128819686493034,
+      "MAD": 0.14536938605515065,
+      "n_reference": 119
+    },
+    "fineweb_edu|qurater_educational_value|c4|0": {
+      "median_difference": -0.1250069201925454,
+      "MAD": 0.12393469138400975,
+      "n_reference": 1035
+    },
+    "fineweb_edu|qurater_educational_value|c4|1": {
+      "median_difference": -0.11153249571539646,
+      "MAD": 0.14431304702335113,
+      "n_reference": 2069
+    },
+    "fineweb_edu|qurater_educational_value|c4|2": {
+      "median_difference": -0.08888549326840534,
+      "MAD": 0.1472685480415601,
+      "n_reference": 1600
+    },
+    "fineweb_edu|qurater_educational_value|c4|3": {
+      "median_difference": -0.06544489021760708,
+      "MAD": 0.14948787973841174,
+      "n_reference": 1444
+    },
+    "fineweb_edu|qurater_educational_value|c4|4": {
+      "median_difference": -0.052023445292318005,
+      "MAD": 0.15280900539410142,
+      "n_reference": 1350
+    },
+    "fineweb_edu|qurater_educational_value|c4|5": {
+      "median_difference": -0.05536157260175645,
+      "MAD": 0.14067901633654967,
+      "n_reference": 1331
+    },
+    "fineweb_edu|qurater_educational_value|c4|6": {
+      "median_difference": -0.07215798509615304,
+      "MAD": 0.15825601370812856,
+      "n_reference": 967
+    },
+    "fineweb_edu|qurater_educational_value|c4|7": {
+      "median_difference": -0.04663579659538883,
+      "MAD": 0.1443785141942503,
+      "n_reference": 182
+    },
+    "fineweb_edu|qurater_educational_value|c4|8": {
+      "median_difference": -0.08314338809155228,
+      "MAD": 0.14567823153899567,
+      "n_reference": 10000
+    },
+    "fineweb_edu|qurater_educational_value|c4|9": {
+      "median_difference": -0.08314338809155228,
+      "MAD": 0.14567823153899567,
+      "n_reference": 10000
+    },
+    "fineweb_edu|qurater_educational_value|commoncrawl|0": {
+      "median_difference": 0.006404480269345758,
+      "MAD": 0.14032371873474028,
+      "n_reference": 9640
+    },
+    "fineweb_edu|qurater_educational_value|commoncrawl|1": {
+      "median_difference": 0.01363795964079667,
+      "MAD": 0.12016609296298303,
+      "n_reference": 99
+    },
+    "fineweb_edu|qurater_educational_value|commoncrawl|2": {
+      "median_difference": 0.038239135326197236,
+      "MAD": 0.14107866669073393,
+      "n_reference": 354
+    },
+    "fineweb_edu|qurater_educational_value|commoncrawl|3": {
+      "median_difference": 0.0365708226231827,
+      "MAD": 0.13950364819481442,
+      "n_reference": 828
+    },
+    "fineweb_edu|qurater_educational_value|commoncrawl|4": {
+      "median_difference": 0.01937016470918263,
+      "MAD": 0.1410624678321335,
+      "n_reference": 1600
+    },
+    "fineweb_edu|qurater_educational_value|commoncrawl|5": {
+      "median_difference": -0.0027658224337359094,
+      "MAD": 0.1427286957513637,
+      "n_reference": 2493
+    },
+    "fineweb_edu|qurater_educational_value|commoncrawl|6": {
+      "median_difference": 0.0016871179498688105,
+      "MAD": 0.1348087613553462,
+      "n_reference": 3074
+    },
+    "fineweb_edu|qurater_educational_value|commoncrawl|7": {
+      "median_difference": -0.0066997112821356175,
+      "MAD": 0.14335102409967268,
+      "n_reference": 962
+    },
+    "fineweb_edu|qurater_educational_value|commoncrawl|8": {
+      "median_difference": 0.0007759785587634349,
+      "MAD": 0.15130874656064983,
+      "n_reference": 217
+    },
+    "fineweb_edu|qurater_educational_value|commoncrawl|9": {
+      "median_difference": 0.006404480269345758,
+      "MAD": 0.14032371873474028,
+      "n_reference": 9640
+    },
+    "fineweb_edu|qurater_educational_value|github|0": {
+      "median_difference": -0.11635934938872272,
+      "MAD": 0.1558251309872467,
+      "n_reference": 3321
+    },
+    "fineweb_edu|qurater_educational_value|github|1": {
+      "median_difference": 0.06379796058021871,
+      "MAD": 0.15011623786020414,
+      "n_reference": 1778
+    },
+    "fineweb_edu|qurater_educational_value|github|2": {
+      "median_difference": 0.07407783872472767,
+      "MAD": 0.15043829891450194,
+      "n_reference": 1294
+    },
+    "fineweb_edu|qurater_educational_value|github|3": {
+      "median_difference": 0.07736888742020664,
+      "MAD": 0.14134457045948126,
+      "n_reference": 982
+    },
+    "fineweb_edu|qurater_educational_value|github|4": {
+      "median_difference": 0.09495505434118207,
+      "MAD": 0.1445567637861368,
+      "n_reference": 879
+    },
+    "fineweb_edu|qurater_educational_value|github|5": {
+      "median_difference": 0.09165417558176636,
+      "MAD": 0.1459277637010796,
+      "n_reference": 765
+    },
+    "fineweb_edu|qurater_educational_value|github|6": {
+      "median_difference": 0.1112875959954287,
+      "MAD": 0.15118702154310526,
+      "n_reference": 733
+    },
+    "fineweb_edu|qurater_educational_value|github|7": {
+      "median_difference": 0.12799543308350741,
+      "MAD": 0.1692894199896997,
+      "n_reference": 196
+    },
+    "fineweb_edu|qurater_educational_value|github|8": {
+      "median_difference": 0.19279842436757566,
+      "MAD": 0.14804868314668257,
+      "n_reference": 51
+    },
+    "fineweb_edu|qurater_educational_value|github|9": {
+      "median_difference": 0.022408249634807947,
+      "MAD": 0.16840845022971496,
+      "n_reference": 10000
+    },
+    "fineweb_edu|qurater_educational_value|stackexchange|0": {
+      "median_difference": -0.18969361644561067,
+      "MAD": 0.16236707665114672,
+      "n_reference": 234
+    },
+    "fineweb_edu|qurater_educational_value|stackexchange|1": {
+      "median_difference": -0.11766982585071922,
+      "MAD": 0.17262966360726834,
+      "n_reference": 1477
+    },
+    "fineweb_edu|qurater_educational_value|stackexchange|2": {
+      "median_difference": -0.04082830209993149,
+      "MAD": 0.15872992588414647,
+      "n_reference": 2321
+    },
+    "fineweb_edu|qurater_educational_value|stackexchange|3": {
+      "median_difference": -0.016685708286200862,
+      "MAD": 0.15246411437841056,
+      "n_reference": 2425
+    },
+    "fineweb_edu|qurater_educational_value|stackexchange|4": {
+      "median_difference": -0.0017641104384688577,
+      "MAD": 0.15282723304667495,
+      "n_reference": 1950
+    },
+    "fineweb_edu|qurater_educational_value|stackexchange|5": {
+      "median_difference": 0.0050940763542344225,
+      "MAD": 0.14796265632082478,
+      "n_reference": 1154
+    },
+    "fineweb_edu|qurater_educational_value|stackexchange|6": {
+      "median_difference": -0.0025981356162287916,
+      "MAD": 0.1400465026478123,
+      "n_reference": 420
+    },
+    "fineweb_edu|qurater_educational_value|stackexchange|7": {
+      "median_difference": -0.03167008853476955,
+      "MAD": 0.16011686743442038,
+      "n_reference": 10000
+    },
+    "fineweb_edu|qurater_educational_value|stackexchange|8": {
+      "median_difference": -0.03167008853476955,
+      "MAD": 0.16011686743442038,
+      "n_reference": 10000
+    },
+    "fineweb_edu|qurater_educational_value|stackexchange|9": {
+      "median_difference": -0.03167008853476955,
+      "MAD": 0.16011686743442038,
+      "n_reference": 10000
+    },
+    "fineweb_edu|qurater_educational_value|wikipedia|0": {
+      "median_difference": 0.01236000744113444,
+      "MAD": 0.08564110125376179,
+      "n_reference": 2273
+    },
+    "fineweb_edu|qurater_educational_value|wikipedia|1": {
+      "median_difference": 0.13157289945571263,
+      "MAD": 0.14679287655369994,
+      "n_reference": 1653
+    },
+    "fineweb_edu|qurater_educational_value|wikipedia|2": {
+      "median_difference": 0.15931641707324617,
+      "MAD": 0.15640549682103388,
+      "n_reference": 1334
+    },
+    "fineweb_edu|qurater_educational_value|wikipedia|3": {
+      "median_difference": 0.13649951225423743,
+      "MAD": 0.16614894040179407,
+      "n_reference": 1254
+    },
+    "fineweb_edu|qurater_educational_value|wikipedia|4": {
+      "median_difference": 0.14300402107650279,
+      "MAD": 0.1513996204460213,
+      "n_reference": 1159
+    },
+    "fineweb_edu|qurater_educational_value|wikipedia|5": {
+      "median_difference": 0.12956593326173005,
+      "MAD": 0.16258250985702344,
+      "n_reference": 1115
+    },
+    "fineweb_edu|qurater_educational_value|wikipedia|6": {
+      "median_difference": 0.12291988350193103,
+      "MAD": 0.1565172032244959,
+      "n_reference": 945
+    },
+    "fineweb_edu|qurater_educational_value|wikipedia|7": {
+      "median_difference": 0.14987571696967972,
+      "MAD": 0.16864331104545172,
+      "n_reference": 233
+    },
+    "fineweb_edu|qurater_educational_value|wikipedia|8": {
+      "median_difference": 0.099998595473267,
+      "MAD": 0.14781087878577337,
+      "n_reference": 10000
+    },
+    "fineweb_edu|qurater_educational_value|wikipedia|9": {
+      "median_difference": 0.099998595473267,
+      "MAD": 0.14781087878577337,
+      "n_reference": 10000
+    },
+    "modernbert_professionalism|qurater_required_expertise|arxiv|0": {
+      "median_difference": -0.0004324054534611266,
+      "MAD": 0.023861933506018063,
+      "n_reference": 1419
+    },
+    "modernbert_professionalism|qurater_required_expertise|arxiv|1": {
+      "median_difference": -0.0004324054534611266,
+      "MAD": 0.023861933506018063,
+      "n_reference": 1419
+    },
+    "modernbert_professionalism|qurater_required_expertise|arxiv|2": {
+      "median_difference": -0.0004324054534611266,
+      "MAD": 0.023861933506018063,
+      "n_reference": 1419
+    },
+    "modernbert_professionalism|qurater_required_expertise|arxiv|3": {
+      "median_difference": -0.0004324054534611266,
+      "MAD": 0.023861933506018063,
+      "n_reference": 1419
+    },
+    "modernbert_professionalism|qurater_required_expertise|arxiv|4": {
+      "median_difference": -0.0004324054534611266,
+      "MAD": 0.023861933506018063,
+      "n_reference": 1419
+    },
+    "modernbert_professionalism|qurater_required_expertise|arxiv|5": {
+      "median_difference": -0.0004324054534611266,
+      "MAD": 0.023861933506018063,
+      "n_reference": 1419
+    },
+    "modernbert_professionalism|qurater_required_expertise|arxiv|6": {
+      "median_difference": -0.02083838607374472,
+      "MAD": 0.026346276259780477,
+      "n_reference": 82
+    },
+    "modernbert_professionalism|qurater_required_expertise|arxiv|7": {
+      "median_difference": -0.0007865942316369612,
+      "MAD": 0.023070647343736317,
+      "n_reference": 729
+    },
+    "modernbert_professionalism|qurater_required_expertise|arxiv|8": {
+      "median_difference": 0.0015775794058836001,
+      "MAD": 0.022630760514325665,
+      "n_reference": 582
+    },
+    "modernbert_professionalism|qurater_required_expertise|arxiv|9": {
+      "median_difference": -0.0004324054534611266,
+      "MAD": 0.023861933506018063,
+      "n_reference": 1419
+    },
+    "modernbert_professionalism|qurater_required_expertise|book|0": {
+      "median_difference": 0.07246700349854229,
+      "MAD": 0.13624488350118813,
+      "n_reference": 171
+    },
+    "modernbert_professionalism|qurater_required_expertise|book|1": {
+      "median_difference": 0.07246700349854229,
+      "MAD": 0.13624488350118813,
+      "n_reference": 171
+    },
+    "modernbert_professionalism|qurater_required_expertise|book|2": {
+      "median_difference": 0.07246700349854229,
+      "MAD": 0.13624488350118813,
+      "n_reference": 171
+    },
+    "modernbert_professionalism|qurater_required_expertise|book|3": {
+      "median_difference": 0.07246700349854229,
+      "MAD": 0.13624488350118813,
+      "n_reference": 171
+    },
+    "modernbert_professionalism|qurater_required_expertise|book|4": {
+      "median_difference": 0.07246700349854229,
+      "MAD": 0.13624488350118813,
+      "n_reference": 171
+    },
+    "modernbert_professionalism|qurater_required_expertise|book|5": {
+      "median_difference": 0.07246700349854229,
+      "MAD": 0.13624488350118813,
+      "n_reference": 171
+    },
+    "modernbert_professionalism|qurater_required_expertise|book|6": {
+      "median_difference": 0.07246700349854229,
+      "MAD": 0.13624488350118813,
+      "n_reference": 171
+    },
+    "modernbert_professionalism|qurater_required_expertise|book|7": {
+      "median_difference": 0.07246700349854229,
+      "MAD": 0.13624488350118813,
+      "n_reference": 171
+    },
+    "modernbert_professionalism|qurater_required_expertise|book|8": {
+      "median_difference": 0.07246700349854229,
+      "MAD": 0.13624488350118813,
+      "n_reference": 171
+    },
+    "modernbert_professionalism|qurater_required_expertise|book|9": {
+      "median_difference": 0.07959773993280428,
+      "MAD": 0.13362401175996308,
+      "n_reference": 119
+    },
+    "modernbert_professionalism|qurater_required_expertise|c4|0": {
+      "median_difference": -0.044722884226030574,
+      "MAD": 0.05329034922167853,
+      "n_reference": 1035
+    },
+    "modernbert_professionalism|qurater_required_expertise|c4|1": {
+      "median_difference": -0.08758664840486963,
+      "MAD": 0.090838340100869,
+      "n_reference": 2069
+    },
+    "modernbert_professionalism|qurater_required_expertise|c4|2": {
+      "median_difference": -0.11480632637611017,
+      "MAD": 0.11140489819398373,
+      "n_reference": 1600
+    },
+    "modernbert_professionalism|qurater_required_expertise|c4|3": {
+      "median_difference": -0.1361899280555337,
+      "MAD": 0.11917673216067577,
+      "n_reference": 1444
+    },
+    "modernbert_professionalism|qurater_required_expertise|c4|4": {
+      "median_difference": -0.1296289251964743,
+      "MAD": 0.11862935533831015,
+      "n_reference": 1350
+    },
+    "modernbert_professionalism|qurater_required_expertise|c4|5": {
+      "median_difference": -0.10404134003871435,
+      "MAD": 0.11447944085819528,
+      "n_reference": 1331
+    },
+    "modernbert_professionalism|qurater_required_expertise|c4|6": {
+      "median_difference": -0.029335530577753566,
+      "MAD": 0.1165018480516446,
+      "n_reference": 967
+    },
+    "modernbert_professionalism|qurater_required_expertise|c4|7": {
+      "median_difference": -0.015746043919430464,
+      "MAD": 0.12217939082108605,
+      "n_reference": 182
+    },
+    "modernbert_professionalism|qurater_required_expertise|c4|8": {
+      "median_difference": -0.09317662186792319,
+      "MAD": 0.10172747610416161,
+      "n_reference": 10000
+    },
+    "modernbert_professionalism|qurater_required_expertise|c4|9": {
+      "median_difference": -0.09317662186792319,
+      "MAD": 0.10172747610416161,
+      "n_reference": 10000
+    },
+    "modernbert_professionalism|qurater_required_expertise|commoncrawl|0": {
+      "median_difference": -0.05126305674363016,
+      "MAD": 0.10480049252119403,
+      "n_reference": 9636
+    },
+    "modernbert_professionalism|qurater_required_expertise|commoncrawl|1": {
+      "median_difference": -0.058116054005294106,
+      "MAD": 0.0670814265677376,
+      "n_reference": 99
+    },
+    "modernbert_professionalism|qurater_required_expertise|commoncrawl|2": {
+      "median_difference": -0.11342012902621851,
+      "MAD": 0.1041632376984054,
+      "n_reference": 354
+    },
+    "modernbert_professionalism|qurater_required_expertise|commoncrawl|3": {
+      "median_difference": -0.10247347874072041,
+      "MAD": 0.09415508356456918,
+      "n_reference": 828
+    },
+    "modernbert_professionalism|qurater_required_expertise|commoncrawl|4": {
+      "median_difference": -0.10019422263095201,
+      "MAD": 0.09712578445381995,
+      "n_reference": 1600
+    },
+    "modernbert_professionalism|qurater_required_expertise|commoncrawl|5": {
+      "median_difference": -0.07118830672191395,
+      "MAD": 0.10160933417892559,
+      "n_reference": 2493
+    },
+    "modernbert_professionalism|qurater_required_expertise|commoncrawl|6": {
+      "median_difference": -0.006306960910403336,
+      "MAD": 0.11343609609509428,
+      "n_reference": 3074
+    },
+    "modernbert_professionalism|qurater_required_expertise|commoncrawl|7": {
+      "median_difference": 0.01715780680741741,
+      "MAD": 0.11196985004571475,
+      "n_reference": 959
+    },
+    "modernbert_professionalism|qurater_required_expertise|commoncrawl|8": {
+      "median_difference": 0.024361459721130435,
+      "MAD": 0.12293973093749427,
+      "n_reference": 216
+    },
+    "modernbert_professionalism|qurater_required_expertise|commoncrawl|9": {
+      "median_difference": -0.05126305674363016,
+      "MAD": 0.10480049252119403,
+      "n_reference": 9636
+    },
+    "modernbert_professionalism|qurater_required_expertise|github|0": {
+      "median_difference": 0.03389186327132643,
+      "MAD": 0.10681342791120829,
+      "n_reference": 3321
+    },
+    "modernbert_professionalism|qurater_required_expertise|github|1": {
+      "median_difference": 0.053519345983259636,
+      "MAD": 0.08787593020752588,
+      "n_reference": 1778
+    },
+    "modernbert_professionalism|qurater_required_expertise|github|2": {
+      "median_difference": 0.062387037195267614,
+      "MAD": 0.07964957090124752,
+      "n_reference": 1294
+    },
+    "modernbert_professionalism|qurater_required_expertise|github|3": {
+      "median_difference": 0.10451057483407494,
+      "MAD": 0.09046881135825474,
+      "n_reference": 982
+    },
+    "modernbert_professionalism|qurater_required_expertise|github|4": {
+      "median_difference": 0.0949008888724091,
+      "MAD": 0.07704764880039294,
+      "n_reference": 879
+    },
+    "modernbert_professionalism|qurater_required_expertise|github|5": {
+      "median_difference": 0.12581759618639377,
+      "MAD": 0.09156405540768997,
+      "n_reference": 765
+    },
+    "modernbert_professionalism|qurater_required_expertise|github|6": {
+      "median_difference": 0.1391063947334208,
+      "MAD": 0.09625421441122883,
+      "n_reference": 733
+    },
+    "modernbert_professionalism|qurater_required_expertise|github|7": {
+      "median_difference": 0.12733914627881643,
+      "MAD": 0.0796772669579659,
+      "n_reference": 196
+    },
+    "modernbert_professionalism|qurater_required_expertise|github|8": {
+      "median_difference": 0.16461394144268737,
+      "MAD": 0.11034779403926986,
+      "n_reference": 51
+    },
+    "modernbert_professionalism|qurater_required_expertise|github|9": {
+      "median_difference": 0.07718241021067113,
+      "MAD": 0.09772219754626915,
+      "n_reference": 10000
+    },
+    "modernbert_professionalism|qurater_required_expertise|stackexchange|0": {
+      "median_difference": 0.03897507732784028,
+      "MAD": 0.11331522103112823,
+      "n_reference": 234
+    },
+    "modernbert_professionalism|qurater_required_expertise|stackexchange|1": {
+      "median_difference": 0.06716466511261387,
+      "MAD": 0.11252271222169269,
+      "n_reference": 1477
+    },
+    "modernbert_professionalism|qurater_required_expertise|stackexchange|2": {
+      "median_difference": 0.05391233546264029,
+      "MAD": 0.11072317093625816,
+      "n_reference": 2321
+    },
+    "modernbert_professionalism|qurater_required_expertise|stackexchange|3": {
+      "median_difference": 0.059101820919399084,
+      "MAD": 0.11334372534614068,
+      "n_reference": 2425
+    },
+    "modernbert_professionalism|qurater_required_expertise|stackexchange|4": {
+      "median_difference": 0.07291991503984147,
+      "MAD": 0.12092526163580625,
+      "n_reference": 1950
+    },
+    "modernbert_professionalism|qurater_required_expertise|stackexchange|5": {
+      "median_difference": 0.10450378915010572,
+      "MAD": 0.1152710432598783,
+      "n_reference": 1154
+    },
+    "modernbert_professionalism|qurater_required_expertise|stackexchange|6": {
+      "median_difference": 0.1155509207638517,
+      "MAD": 0.12332770890758166,
+      "n_reference": 420
+    },
+    "modernbert_professionalism|qurater_required_expertise|stackexchange|7": {
+      "median_difference": 0.0677346878983725,
+      "MAD": 0.11390239995709814,
+      "n_reference": 10000
+    },
+    "modernbert_professionalism|qurater_required_expertise|stackexchange|8": {
+      "median_difference": 0.0677346878983725,
+      "MAD": 0.11390239995709814,
+      "n_reference": 10000
+    },
+    "modernbert_professionalism|qurater_required_expertise|stackexchange|9": {
+      "median_difference": 0.0677346878983725,
+      "MAD": 0.11390239995709814,
+      "n_reference": 10000
+    },
+    "modernbert_professionalism|qurater_required_expertise|wikipedia|0": {
+      "median_difference": -0.0369686785777289,
+      "MAD": 0.06194293759610775,
+      "n_reference": 2273
+    },
+    "modernbert_professionalism|qurater_required_expertise|wikipedia|1": {
+      "median_difference": -0.06208024146684177,
+      "MAD": 0.07868421967322971,
+      "n_reference": 1653
+    },
+    "modernbert_professionalism|qurater_required_expertise|wikipedia|2": {
+      "median_difference": -0.10023456200985748,
+      "MAD": 0.09399492168913784,
+      "n_reference": 1334
+    },
+    "modernbert_professionalism|qurater_required_expertise|wikipedia|3": {
+      "median_difference": -0.1095081929849352,
+      "MAD": 0.10413273664273734,
+      "n_reference": 1254
+    },
+    "modernbert_professionalism|qurater_required_expertise|wikipedia|4": {
+      "median_difference": -0.11056744006797928,
+      "MAD": 0.10947655907034584,
+      "n_reference": 1159
+    },
+    "modernbert_professionalism|qurater_required_expertise|wikipedia|5": {
+      "median_difference": -0.0973405492726539,
+      "MAD": 0.10808388079841225,
+      "n_reference": 1115
+    },
+    "modernbert_professionalism|qurater_required_expertise|wikipedia|6": {
+      "median_difference": -0.09232994770950714,
+      "MAD": 0.1144889933394046,
+      "n_reference": 945
+    },
+    "modernbert_professionalism|qurater_required_expertise|wikipedia|7": {
+      "median_difference": -0.07046970393192978,
+      "MAD": 0.10721520132709522,
+      "n_reference": 232
+    },
+    "modernbert_professionalism|qurater_required_expertise|wikipedia|8": {
+      "median_difference": -0.07440641937377368,
+      "MAD": 0.09321516138978136,
+      "n_reference": 9999
+    },
+    "modernbert_professionalism|qurater_required_expertise|wikipedia|9": {
+      "median_difference": -0.07440641937377368,
+      "MAD": 0.09321516138978136,
+      "n_reference": 9999
+    },
+    "modernbert_readability|qurater_writing_style|arxiv|0": {
+      "median_difference": -0.04365855809946728,
+      "MAD": 0.09408534261546231,
+      "n_reference": 1419
+    },
+    "modernbert_readability|qurater_writing_style|arxiv|1": {
+      "median_difference": -0.04365855809946728,
+      "MAD": 0.09408534261546231,
+      "n_reference": 1419
+    },
+    "modernbert_readability|qurater_writing_style|arxiv|2": {
+      "median_difference": -0.04365855809946728,
+      "MAD": 0.09408534261546231,
+      "n_reference": 1419
+    },
+    "modernbert_readability|qurater_writing_style|arxiv|3": {
+      "median_difference": -0.04365855809946728,
+      "MAD": 0.09408534261546231,
+      "n_reference": 1419
+    },
+    "modernbert_readability|qurater_writing_style|arxiv|4": {
+      "median_difference": -0.04365855809946728,
+      "MAD": 0.09408534261546231,
+      "n_reference": 1419
+    },
+    "modernbert_readability|qurater_writing_style|arxiv|5": {
+      "median_difference": -0.04365855809946728,
+      "MAD": 0.09408534261546231,
+      "n_reference": 1419
+    },
+    "modernbert_readability|qurater_writing_style|arxiv|6": {
+      "median_difference": 0.13237824349184002,
+      "MAD": 0.11909777988993536,
+      "n_reference": 82
+    },
+    "modernbert_readability|qurater_writing_style|arxiv|7": {
+      "median_difference": -0.04933280289602748,
+      "MAD": 0.08678081563248596,
+      "n_reference": 729
+    },
+    "modernbert_readability|qurater_writing_style|arxiv|8": {
+      "median_difference": -0.053757608119337774,
+      "MAD": 0.09687535161826237,
+      "n_reference": 582
+    },
+    "modernbert_readability|qurater_writing_style|arxiv|9": {
+      "median_difference": -0.04365855809946728,
+      "MAD": 0.09408534261546231,
+      "n_reference": 1419
+    },
+    "modernbert_readability|qurater_writing_style|book|0": {
+      "median_difference": -0.13367664765631992,
+      "MAD": 0.15492725348333075,
+      "n_reference": 171
+    },
+    "modernbert_readability|qurater_writing_style|book|1": {
+      "median_difference": -0.13367664765631992,
+      "MAD": 0.15492725348333075,
+      "n_reference": 171
+    },
+    "modernbert_readability|qurater_writing_style|book|2": {
+      "median_difference": -0.13367664765631992,
+      "MAD": 0.15492725348333075,
+      "n_reference": 171
+    },
+    "modernbert_readability|qurater_writing_style|book|3": {
+      "median_difference": -0.13367664765631992,
+      "MAD": 0.15492725348333075,
+      "n_reference": 171
+    },
+    "modernbert_readability|qurater_writing_style|book|4": {
+      "median_difference": -0.13367664765631992,
+      "MAD": 0.15492725348333075,
+      "n_reference": 171
+    },
+    "modernbert_readability|qurater_writing_style|book|5": {
+      "median_difference": -0.13367664765631992,
+      "MAD": 0.15492725348333075,
+      "n_reference": 171
+    },
+    "modernbert_readability|qurater_writing_style|book|6": {
+      "median_difference": -0.13367664765631992,
+      "MAD": 0.15492725348333075,
+      "n_reference": 171
+    },
+    "modernbert_readability|qurater_writing_style|book|7": {
+      "median_difference": -0.13367664765631992,
+      "MAD": 0.15492725348333075,
+      "n_reference": 171
+    },
+    "modernbert_readability|qurater_writing_style|book|8": {
+      "median_difference": -0.13367664765631992,
+      "MAD": 0.15492725348333075,
+      "n_reference": 171
+    },
+    "modernbert_readability|qurater_writing_style|book|9": {
+      "median_difference": -0.13565751422514072,
+      "MAD": 0.15548428924076174,
+      "n_reference": 119
+    },
+    "modernbert_readability|qurater_writing_style|c4|0": {
+      "median_difference": -0.1392513878045146,
+      "MAD": 0.2136621756291842,
+      "n_reference": 1035
+    },
+    "modernbert_readability|qurater_writing_style|c4|1": {
+      "median_difference": -0.08813349238654185,
+      "MAD": 0.21837073375694976,
+      "n_reference": 2069
+    },
+    "modernbert_readability|qurater_writing_style|c4|2": {
+      "median_difference": -0.10214103884868025,
+      "MAD": 0.2166080357355627,
+      "n_reference": 1600
+    },
+    "modernbert_readability|qurater_writing_style|c4|3": {
+      "median_difference": -0.13536144220679983,
+      "MAD": 0.18751399325634077,
+      "n_reference": 1444
+    },
+    "modernbert_readability|qurater_writing_style|c4|4": {
+      "median_difference": -0.11982588606415245,
+      "MAD": 0.18934019105951078,
+      "n_reference": 1350
+    },
+    "modernbert_readability|qurater_writing_style|c4|5": {
+      "median_difference": -0.1210759148684557,
+      "MAD": 0.19333004806423282,
+      "n_reference": 1331
+    },
+    "modernbert_readability|qurater_writing_style|c4|6": {
+      "median_difference": -0.06400269680566051,
+      "MAD": 0.19659096501971074,
+      "n_reference": 967
+    },
+    "modernbert_readability|qurater_writing_style|c4|7": {
+      "median_difference": -0.08419295259517012,
+      "MAD": 0.19322042915836096,
+      "n_reference": 182
+    },
+    "modernbert_readability|qurater_writing_style|c4|8": {
+      "median_difference": -0.1082914545467017,
+      "MAD": 0.2027286953873571,
+      "n_reference": 10000
+    },
+    "modernbert_readability|qurater_writing_style|c4|9": {
+      "median_difference": -0.1082914545467017,
+      "MAD": 0.2027286953873571,
+      "n_reference": 10000
+    },
+    "modernbert_readability|qurater_writing_style|commoncrawl|0": {
+      "median_difference": 0.1032018615171168,
+      "MAD": 0.18075738053585474,
+      "n_reference": 9640
+    },
+    "modernbert_readability|qurater_writing_style|commoncrawl|1": {
+      "median_difference": 0.09907660280925445,
+      "MAD": 0.17282881967089514,
+      "n_reference": 99
+    },
+    "modernbert_readability|qurater_writing_style|commoncrawl|2": {
+      "median_difference": 0.0631183238688687,
+      "MAD": 0.18614932340147666,
+      "n_reference": 354
+    },
+    "modernbert_readability|qurater_writing_style|commoncrawl|3": {
+      "median_difference": 0.05378415479761703,
+      "MAD": 0.16943237287794696,
+      "n_reference": 828
+    },
+    "modernbert_readability|qurater_writing_style|commoncrawl|4": {
+      "median_difference": 0.08424110136999419,
+      "MAD": 0.19153485395146558,
+      "n_reference": 1600
+    },
+    "modernbert_readability|qurater_writing_style|commoncrawl|5": {
+      "median_difference": 0.09935091331216295,
+      "MAD": 0.17589261081828178,
+      "n_reference": 2493
+    },
+    "modernbert_readability|qurater_writing_style|commoncrawl|6": {
+      "median_difference": 0.1545272056892192,
+      "MAD": 0.17520537919285992,
+      "n_reference": 3074
+    },
+    "modernbert_readability|qurater_writing_style|commoncrawl|7": {
+      "median_difference": 0.07864475944381491,
+      "MAD": 0.1821656409632101,
+      "n_reference": 962
+    },
+    "modernbert_readability|qurater_writing_style|commoncrawl|8": {
+      "median_difference": -0.027633201902905302,
+      "MAD": 0.20150329951793364,
+      "n_reference": 217
+    },
+    "modernbert_readability|qurater_writing_style|commoncrawl|9": {
+      "median_difference": 0.1032018615171168,
+      "MAD": 0.18075738053585474,
+      "n_reference": 9640
+    },
+    "modernbert_readability|qurater_writing_style|github|0": {
+      "median_difference": -0.05180724326796571,
+      "MAD": 0.07783755048084373,
+      "n_reference": 3321
+    },
+    "modernbert_readability|qurater_writing_style|github|1": {
+      "median_difference": 0.00015193724302536155,
+      "MAD": 0.08214084193243197,
+      "n_reference": 1778
+    },
+    "modernbert_readability|qurater_writing_style|github|2": {
+      "median_difference": 0.0014286118132726747,
+      "MAD": 0.08632032716938963,
+      "n_reference": 1294
+    },
+    "modernbert_readability|qurater_writing_style|github|3": {
+      "median_difference": 0.005653071157679129,
+      "MAD": 0.08650030759135272,
+      "n_reference": 982
+    },
+    "modernbert_readability|qurater_writing_style|github|4": {
+      "median_difference": 0.02781948439566867,
+      "MAD": 0.10955975681422284,
+      "n_reference": 879
+    },
+    "modernbert_readability|qurater_writing_style|github|5": {
+      "median_difference": 0.01936787993499564,
+      "MAD": 0.10476185097245894,
+      "n_reference": 765
+    },
+    "modernbert_readability|qurater_writing_style|github|6": {
+      "median_difference": 0.009192041595727063,
+      "MAD": 0.11324960851817342,
+      "n_reference": 733
+    },
+    "modernbert_readability|qurater_writing_style|github|7": {
+      "median_difference": -0.03737312639430025,
+      "MAD": 0.06897280057506316,
+      "n_reference": 196
+    },
+    "modernbert_readability|qurater_writing_style|github|8": {
+      "median_difference": 0.017110603387097932,
+      "MAD": 0.08515052014472621,
+      "n_reference": 51
+    },
+    "modernbert_readability|qurater_writing_style|github|9": {
+      "median_difference": -0.013658391743341792,
+      "MAD": 0.08608513219066559,
+      "n_reference": 10000
+    },
+    "modernbert_readability|qurater_writing_style|stackexchange|0": {
+      "median_difference": -0.05879730339540477,
+      "MAD": 0.06717893116244326,
+      "n_reference": 234
+    },
+    "modernbert_readability|qurater_writing_style|stackexchange|1": {
+      "median_difference": -0.006110899771205517,
+      "MAD": 0.0948223564897181,
+      "n_reference": 1477
+    },
+    "modernbert_readability|qurater_writing_style|stackexchange|2": {
+      "median_difference": 0.04058118249860404,
+      "MAD": 0.09692210696221193,
+      "n_reference": 2321
+    },
+    "modernbert_readability|qurater_writing_style|stackexchange|3": {
+      "median_difference": 0.09488206252080861,
+      "MAD": 0.0990612545049896,
+      "n_reference": 2425
+    },
+    "modernbert_readability|qurater_writing_style|stackexchange|4": {
+      "median_difference": 0.13776239916769886,
+      "MAD": 0.10789210971157334,
+      "n_reference": 1950
+    },
+    "modernbert_readability|qurater_writing_style|stackexchange|5": {
+      "median_difference": 0.17978458184326085,
+      "MAD": 0.1132533913730139,
+      "n_reference": 1154
+    },
+    "modernbert_readability|qurater_writing_style|stackexchange|6": {
+      "median_difference": 0.17323185499389215,
+      "MAD": 0.13418748210262224,
+      "n_reference": 420
+    },
+    "modernbert_readability|qurater_writing_style|stackexchange|7": {
+      "median_difference": 0.08302049077233331,
+      "MAD": 0.11168184883899777,
+      "n_reference": 10000
+    },
+    "modernbert_readability|qurater_writing_style|stackexchange|8": {
+      "median_difference": 0.08302049077233331,
+      "MAD": 0.11168184883899777,
+      "n_reference": 10000
+    },
+    "modernbert_readability|qurater_writing_style|stackexchange|9": {
+      "median_difference": 0.08302049077233331,
+      "MAD": 0.11168184883899777,
+      "n_reference": 10000
+    },
+    "modernbert_readability|qurater_writing_style|wikipedia|0": {
+      "median_difference": 0.013121122424966214,
+      "MAD": 0.11662735561890064,
+      "n_reference": 2273
+    },
+    "modernbert_readability|qurater_writing_style|wikipedia|1": {
+      "median_difference": 0.07764998330265593,
+      "MAD": 0.13389623788512078,
+      "n_reference": 1653
+    },
+    "modernbert_readability|qurater_writing_style|wikipedia|2": {
+      "median_difference": 0.05941788213113369,
+      "MAD": 0.14289243971636056,
+      "n_reference": 1334
+    },
+    "modernbert_readability|qurater_writing_style|wikipedia|3": {
+      "median_difference": 0.059776124236755546,
+      "MAD": 0.12734003484393885,
+      "n_reference": 1254
+    },
+    "modernbert_readability|qurater_writing_style|wikipedia|4": {
+      "median_difference": 0.0643698634408505,
+      "MAD": 0.13765193414405452,
+      "n_reference": 1159
+    },
+    "modernbert_readability|qurater_writing_style|wikipedia|5": {
+      "median_difference": 0.10672335344501449,
+      "MAD": 0.14428069585078457,
+      "n_reference": 1115
+    },
+    "modernbert_readability|qurater_writing_style|wikipedia|6": {
+      "median_difference": 0.1146389917673648,
+      "MAD": 0.1392095206478161,
+      "n_reference": 945
+    },
+    "modernbert_readability|qurater_writing_style|wikipedia|7": {
+      "median_difference": 0.09080078186448864,
+      "MAD": 0.11749627774701332,
+      "n_reference": 233
+    },
+    "modernbert_readability|qurater_writing_style|wikipedia|8": {
+      "median_difference": 0.06156346040225365,
+      "MAD": 0.13618510938003126,
+      "n_reference": 10000
+    },
+    "modernbert_readability|qurater_writing_style|wikipedia|9": {
+      "median_difference": 0.06156346040225365,
+      "MAD": 0.13618510938003126,
+      "n_reference": 10000
+    },
+    "fluency_en|modernbert_readability|arxiv|0": {
+      "median_difference": -0.003506356085106632,
+      "MAD": 0.10931926976957917,
+      "n_reference": 1419
+    },
+    "fluency_en|modernbert_readability|arxiv|1": {
+      "median_difference": -0.003506356085106632,
+      "MAD": 0.10931926976957917,
+      "n_reference": 1419
+    },
+    "fluency_en|modernbert_readability|arxiv|2": {
+      "median_difference": -0.003506356085106632,
+      "MAD": 0.10931926976957917,
+      "n_reference": 1419
+    },
+    "fluency_en|modernbert_readability|arxiv|3": {
+      "median_difference": -0.003506356085106632,
+      "MAD": 0.10931926976957917,
+      "n_reference": 1419
+    },
+    "fluency_en|modernbert_readability|arxiv|4": {
+      "median_difference": -0.003506356085106632,
+      "MAD": 0.10931926976957917,
+      "n_reference": 1419
+    },
+    "fluency_en|modernbert_readability|arxiv|5": {
+      "median_difference": -0.003506356085106632,
+      "MAD": 0.10931926976957917,
+      "n_reference": 1419
+    },
+    "fluency_en|modernbert_readability|arxiv|6": {
+      "median_difference": -0.1366257507340945,
+      "MAD": 0.07896916345876592,
+      "n_reference": 82
+    },
+    "fluency_en|modernbert_readability|arxiv|7": {
+      "median_difference": 0.002575818951121467,
+      "MAD": 0.10543444967996646,
+      "n_reference": 729
+    },
+    "fluency_en|modernbert_readability|arxiv|8": {
+      "median_difference": 0.014327341624977175,
+      "MAD": 0.09908626988847297,
+      "n_reference": 582
+    },
+    "fluency_en|modernbert_readability|arxiv|9": {
+      "median_difference": -0.003506356085106632,
+      "MAD": 0.10931926976957917,
+      "n_reference": 1419
+    },
+    "fluency_en|modernbert_readability|book|0": {
+      "median_difference": -0.16923769526994292,
+      "MAD": 0.18509126902676654,
+      "n_reference": 171
+    },
+    "fluency_en|modernbert_readability|book|1": {
+      "median_difference": -0.16923769526994292,
+      "MAD": 0.18509126902676654,
+      "n_reference": 171
+    },
+    "fluency_en|modernbert_readability|book|2": {
+      "median_difference": -0.16923769526994292,
+      "MAD": 0.18509126902676654,
+      "n_reference": 171
+    },
+    "fluency_en|modernbert_readability|book|3": {
+      "median_difference": -0.16923769526994292,
+      "MAD": 0.18509126902676654,
+      "n_reference": 171
+    },
+    "fluency_en|modernbert_readability|book|4": {
+      "median_difference": -0.16923769526994292,
+      "MAD": 0.18509126902676654,
+      "n_reference": 171
+    },
+    "fluency_en|modernbert_readability|book|5": {
+      "median_difference": -0.16923769526994292,
+      "MAD": 0.18509126902676654,
+      "n_reference": 171
+    },
+    "fluency_en|modernbert_readability|book|6": {
+      "median_difference": -0.16923769526994292,
+      "MAD": 0.18509126902676654,
+      "n_reference": 171
+    },
+    "fluency_en|modernbert_readability|book|7": {
+      "median_difference": -0.16923769526994292,
+      "MAD": 0.18509126902676654,
+      "n_reference": 171
+    },
+    "fluency_en|modernbert_readability|book|8": {
+      "median_difference": -0.16923769526994292,
+      "MAD": 0.18509126902676654,
+      "n_reference": 171
+    },
+    "fluency_en|modernbert_readability|book|9": {
+      "median_difference": -0.16923769526994292,
+      "MAD": 0.1959524566268137,
+      "n_reference": 119
+    },
+    "fluency_en|modernbert_readability|c4|0": {
+      "median_difference": 0.2465280660123499,
+      "MAD": 0.21400878936807943,
+      "n_reference": 1035
+    },
+    "fluency_en|modernbert_readability|c4|1": {
+      "median_difference": 0.21750172523674816,
+      "MAD": 0.20919771888236555,
+      "n_reference": 2069
+    },
+    "fluency_en|modernbert_readability|c4|2": {
+      "median_difference": 0.25168893835663897,
+      "MAD": 0.19810964859528546,
+      "n_reference": 1600
+    },
+    "fluency_en|modernbert_readability|c4|3": {
+      "median_difference": 0.2649243190320689,
+      "MAD": 0.17958643430032817,
+      "n_reference": 1444
+    },
+    "fluency_en|modernbert_readability|c4|4": {
+      "median_difference": 0.19811707161724496,
+      "MAD": 0.16830993684068632,
+      "n_reference": 1350
+    },
+    "fluency_en|modernbert_readability|c4|5": {
+      "median_difference": 0.08105439038259177,
+      "MAD": 0.13599454829110424,
+      "n_reference": 1331
+    },
+    "fluency_en|modernbert_readability|c4|6": {
+      "median_difference": 0.011043958293468936,
+      "MAD": 0.1345030691900086,
+      "n_reference": 967
+    },
+    "fluency_en|modernbert_readability|c4|7": {
+      "median_difference": -0.004066508393776192,
+      "MAD": 0.14511733996703077,
+      "n_reference": 182
+    },
+    "fluency_en|modernbert_readability|c4|8": {
+      "median_difference": 0.18073538667371403,
+      "MAD": 0.18352363076899514,
+      "n_reference": 10000
+    },
+    "fluency_en|modernbert_readability|c4|9": {
+      "median_difference": 0.18073538667371403,
+      "MAD": 0.18352363076899514,
+      "n_reference": 10000
+    },
+    "fluency_en|modernbert_readability|commoncrawl|0": {
+      "median_difference": -0.041990580174883274,
+      "MAD": 0.1742387421208604,
+      "n_reference": 9640
+    },
+    "fluency_en|modernbert_readability|commoncrawl|1": {
+      "median_difference": 0.060245404167100225,
+      "MAD": 0.15425856795792803,
+      "n_reference": 99
+    },
+    "fluency_en|modernbert_readability|commoncrawl|2": {
+      "median_difference": 0.10608934412453697,
+      "MAD": 0.1620334532965652,
+      "n_reference": 354
+    },
+    "fluency_en|modernbert_readability|commoncrawl|3": {
+      "median_difference": 0.09967706500637094,
+      "MAD": 0.15300753851094154,
+      "n_reference": 828
+    },
+    "fluency_en|modernbert_readability|commoncrawl|4": {
+      "median_difference": 0.04032595005315853,
+      "MAD": 0.15884228067403605,
+      "n_reference": 1600
+    },
+    "fluency_en|modernbert_readability|commoncrawl|5": {
+      "median_difference": -0.018345533273587455,
+      "MAD": 0.1702722622872992,
+      "n_reference": 2493
+    },
+    "fluency_en|modernbert_readability|commoncrawl|6": {
+      "median_difference": -0.1464173097084952,
+      "MAD": 0.1594075696551665,
+      "n_reference": 3074
+    },
+    "fluency_en|modernbert_readability|commoncrawl|7": {
+      "median_difference": -0.13506262603222768,
+      "MAD": 0.16310602669924695,
+      "n_reference": 962
+    },
+    "fluency_en|modernbert_readability|commoncrawl|8": {
+      "median_difference": -0.03770868723260201,
+      "MAD": 0.17705875318897596,
+      "n_reference": 217
+    },
+    "fluency_en|modernbert_readability|commoncrawl|9": {
+      "median_difference": -0.041990580174883274,
+      "MAD": 0.1742387421208604,
+      "n_reference": 9640
+    },
+    "fluency_en|modernbert_readability|github|0": {
+      "median_difference": 0.05998282820880538,
+      "MAD": 0.0935831327963294,
+      "n_reference": 3321
+    },
+    "fluency_en|modernbert_readability|github|1": {
+      "median_difference": 0.04668985222373461,
+      "MAD": 0.10984673731799657,
+      "n_reference": 1778
+    },
+    "fluency_en|modernbert_readability|github|2": {
+      "median_difference": 0.10139159103894038,
+      "MAD": 0.15761707518846002,
+      "n_reference": 1294
+    },
+    "fluency_en|modernbert_readability|github|3": {
+      "median_difference": 0.08446908271586072,
+      "MAD": 0.16923708778896174,
+      "n_reference": 982
+    },
+    "fluency_en|modernbert_readability|github|4": {
+      "median_difference": 0.026527707061928307,
+      "MAD": 0.17816218715985618,
+      "n_reference": 879
+    },
+    "fluency_en|modernbert_readability|github|5": {
+      "median_difference": 0.016997511584863068,
+      "MAD": 0.1795218647052177,
+      "n_reference": 765
+    },
+    "fluency_en|modernbert_readability|github|6": {
+      "median_difference": 0.003519175473181174,
+      "MAD": 0.17198742973022108,
+      "n_reference": 733
+    },
+    "fluency_en|modernbert_readability|github|7": {
+      "median_difference": 0.07596605217503878,
+      "MAD": 0.11183921577414518,
+      "n_reference": 196
+    },
+    "fluency_en|modernbert_readability|github|8": {
+      "median_difference": -0.02629279191655315,
+      "MAD": 0.19631146128070753,
+      "n_reference": 51
+    },
+    "fluency_en|modernbert_readability|github|9": {
+      "median_difference": 0.05702172047806668,
+      "MAD": 0.1284969888426132,
+      "n_reference": 10000
+    },
+    "fluency_en|modernbert_readability|stackexchange|0": {
+      "median_difference": 0.30896350268898776,
+      "MAD": 0.19828726327913848,
+      "n_reference": 234
+    },
+    "fluency_en|modernbert_readability|stackexchange|1": {
+      "median_difference": 0.1968148706132637,
+      "MAD": 0.15468131485204512,
+      "n_reference": 1477
+    },
+    "fluency_en|modernbert_readability|stackexchange|2": {
+      "median_difference": 0.16280818482080153,
+      "MAD": 0.14282550758371163,
+      "n_reference": 2321
+    },
+    "fluency_en|modernbert_readability|stackexchange|3": {
+      "median_difference": 0.11128385750787911,
+      "MAD": 0.1483717180584485,
+      "n_reference": 2425
+    },
+    "fluency_en|modernbert_readability|stackexchange|4": {
+      "median_difference": 0.03361406651199755,
+      "MAD": 0.15439759450607887,
+      "n_reference": 1950
+    },
+    "fluency_en|modernbert_readability|stackexchange|5": {
+      "median_difference": 0.008205613094964093,
+      "MAD": 0.16200146269270027,
+      "n_reference": 1154
+    },
+    "fluency_en|modernbert_readability|stackexchange|6": {
+      "median_difference": -0.015878647727094575,
+      "MAD": 0.1553062292442404,
+      "n_reference": 420
+    },
+    "fluency_en|modernbert_readability|stackexchange|7": {
+      "median_difference": 0.11059664466519095,
+      "MAD": 0.15586141992136063,
+      "n_reference": 10000
+    },
+    "fluency_en|modernbert_readability|stackexchange|8": {
+      "median_difference": 0.11059664466519095,
+      "MAD": 0.15586141992136063,
+      "n_reference": 10000
+    },
+    "fluency_en|modernbert_readability|stackexchange|9": {
+      "median_difference": 0.11059664466519095,
+      "MAD": 0.15586141992136063,
+      "n_reference": 10000
+    },
+    "fluency_en|modernbert_readability|wikipedia|0": {
+      "median_difference": 0.13992114206606346,
+      "MAD": 0.1645275418826756,
+      "n_reference": 2273
+    },
+    "fluency_en|modernbert_readability|wikipedia|1": {
+      "median_difference": -0.029307076877856844,
+      "MAD": 0.12639680077677912,
+      "n_reference": 1653
+    },
+    "fluency_en|modernbert_readability|wikipedia|2": {
+      "median_difference": -0.07250848100963125,
+      "MAD": 0.12975160341529896,
+      "n_reference": 1334
+    },
+    "fluency_en|modernbert_readability|wikipedia|3": {
+      "median_difference": -0.13901500206346398,
+      "MAD": 0.13077524432350954,
+      "n_reference": 1254
+    },
+    "fluency_en|modernbert_readability|wikipedia|4": {
+      "median_difference": -0.14585090047557292,
+      "MAD": 0.15470001143818346,
+      "n_reference": 1159
+    },
+    "fluency_en|modernbert_readability|wikipedia|5": {
+      "median_difference": -0.16998147680030495,
+      "MAD": 0.1699107823093403,
+      "n_reference": 1115
+    },
+    "fluency_en|modernbert_readability|wikipedia|6": {
+      "median_difference": -0.1266770972592074,
+      "MAD": 0.13880284427223955,
+      "n_reference": 945
+    },
+    "fluency_en|modernbert_readability|wikipedia|7": {
+      "median_difference": -0.172741061955271,
+      "MAD": 0.17452470577359142,
+      "n_reference": 233
+    },
+    "fluency_en|modernbert_readability|wikipedia|8": {
+      "median_difference": -0.05366160465450556,
+      "MAD": 0.15692819496590066,
+      "n_reference": 10000
+    },
+    "fluency_en|modernbert_readability|wikipedia|9": {
+      "median_difference": -0.05366160465450556,
+      "MAD": 0.15692819496590066,
+      "n_reference": 10000
+    }
+  },
+  "fineweb_out_of_range_count": 2165,
+  "imputed_total_cells": 19,
+  "group_indicator_count": {
+    "K": 4,
+    "R": 2,
+    "C": 4,
+    "S": 9,
+    "A": 3
+  }
+}

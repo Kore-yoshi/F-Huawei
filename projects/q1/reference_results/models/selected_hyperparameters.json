@@ -1,0 +1,26 @@
+{
+  "best_minimum": {
+    "tau": 0.0003,
+    "lambda": 0.001,
+    "kappa": 1000.0,
+    "mean_mse": 0.07372702945263576,
+    "se_mse": 0.004310963727848208,
+    "mean_df": 79.47017154549658
+  },
+  "one_se_cutoff": 0.07803799318048397,
+  "chosen": {
+    "tau": 0.0003,
+    "lambda": 0.01,
+    "kappa": 100.0,
+    "mean_mse": 0.0740393688201737,
+    "se_mse": 0.004249220396116156,
+    "mean_df": 78.54116136288741
+  },
+  "grid_size": 80,
+  "seed": 20260923,
+  "folds": 5,
+  "n_training_recipes": 512,
+  "tuning_data": "A4/A5 only",
+  "holdout_and_estimated_rows_used_for_selection": 0,
+  "selection_metric": "mean 13-target fold MSE standardized by fold training target standard deviations"
+}

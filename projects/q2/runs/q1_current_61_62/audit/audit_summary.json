@@ -1,0 +1,58 @@
+{
+  "B1_unique_run_ids": true,
+  "B1_N_groups": 8,
+  "B1_checkpoint_rows_per_N": [
+    147
+  ],
+  "B1_N_range_B": [
+    0.070542,
+    11.965825
+  ],
+  "B1_D_range_B": [
+    0.134,
+    299.893
+  ],
+  "B1_C_over_6ND_median": 0.9999995935179582,
+  "B2_all_missing_columns": [
+    "gpu_days",
+    "step_time_ms",
+    "grad_norm_avg"
+  ],
+  "B2_duplicate_ND_rows": 28,
+  "B3_rows": 4000,
+  "B4_pythia_rows": 8,
+  "B5_max_N_B": 540.0,
+  "B7_new_rows": 90,
+  "B8_data_type_counts": {
+    "calibrated": 984,
+    "extrapolated": 720
+  },
+  "B8_loss_floor_rows": 362,
+  "B8_ND_group_size_counts": {
+    "12": 138,
+    "4": 12
+  },
+  "B8_ND_groups_missing_Q1": 12,
+  "B9_D0_names": [
+    "DLRM-2020",
+    "InstructGPT 175B",
+    "Med-PaLM 2",
+    "LMSI-Palm"
+  ],
+  "B9_accessibility_counts": {
+    "Open weights (unrestricted)": 37,
+    "Unreleased": 35,
+    "Open weights (restricted use)": 22,
+    "API access": 21,
+    "Hosted access (no API)": 8,
+    "Open weights (non-commercial)": 7,
+    "NA": 2
+  },
+  "B9_FLOPs_over_6ND_median_where_positive": 0.9999787238569392,
+  "B6_B8_same_coordinate_different_Loss": 160,
+  "B7_B8_same_coordinate_different_Loss": 224,
+  "B12_B1_all_steps_found": true,
+  "B11_error_all_missing": true,
+  "B12_loss_column": false,
+  "unexpected_issues": []
+}

@@ -1,0 +1,2 @@
+source,N_B,D_B,point_prediction,prediction_interval_low,prediction_interval_high,interval_type
+B1_same_source_empirical_residual,1,100,2.3855781827653066,2.38529194300071,2.385857225667688,same_source_observation_prediction_not_cross_family

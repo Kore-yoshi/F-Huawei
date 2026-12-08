@@ -1,0 +1,327 @@
+{
+  "sources": {
+    "A1": 51230,
+    "A2": 17523,
+    "A3": 203752
+  },
+  "source_rows": 272505,
+  "unique_documents": 261086,
+  "unique_by_domain": {
+    "github": 203752,
+    "arxiv": 17523,
+    "c4": 10000,
+    "wikipedia": 10000,
+    "stackexchange": 10000,
+    "commoncrawl": 9640,
+    "book": 171
+  },
+  "A1_by_domain": {
+    "c4": 10000,
+    "stackexchange": 10000,
+    "github": 10000,
+    "wikipedia": 10000,
+    "commoncrawl": 9640,
+    "arxiv": 1419,
+    "book": 171
+  },
+  "fields": {
+    "A1": {
+      "count": 27,
+      "fields": [
+        "_source_domain",
+        "_source_path",
+        "ad_en",
+        "content",
+        "dsir_books",
+        "dsir_math",
+        "dsir_wiki",
+        "fineweb_edu",
+        "fluency_en",
+        "id",
+        "modernbert_cleanliness",
+        "modernbert_professionalism",
+        "modernbert_readability",
+        "modernbert_reasoning",
+        "qurater",
+        "rps_doc_frac_chars_top_2gram",
+        "rps_doc_frac_chars_top_3gram",
+        "rps_doc_frac_no_alph_words",
+        "rps_doc_frac_unique_words",
+        "rps_doc_mean_word_length",
+        "rps_doc_num_sentences",
+        "rps_doc_unigram_entropy",
+        "rps_doc_word_count",
+        "rps_lines_ending_with_terminal_punctution_mark",
+        "rps_lines_numerical_chars_fraction",
+        "rps_lines_uppercase_letter_fraction",
+        "sub_path"
+      ]
+    },
+    "A2": {
+      "count": 24,
+      "fields": [
+        "ad_en",
+        "dsir_books",
+        "dsir_math",
+        "dsir_wiki",
+        "fineweb_edu",
+        "fluency_en",
+        "id",
+        "modernbert_cleanliness",
+        "modernbert_professionalism",
+        "modernbert_readability",
+        "modernbert_reasoning",
+        "qurater",
+        "rps_doc_frac_chars_top_2gram",
+        "rps_doc_frac_chars_top_3gram",
+        "rps_doc_frac_no_alph_words",
+        "rps_doc_frac_unique_words",
+        "rps_doc_mean_word_length",
+        "rps_doc_num_sentences",
+        "rps_doc_unigram_entropy",
+        "rps_doc_word_count",
+        "rps_lines_ending_with_terminal_punctution_mark",
+        "rps_lines_numerical_chars_fraction",
+        "rps_lines_uppercase_letter_fraction",
+        "sub_path"
+      ]
+    },
+    "A3": {
+      "count": 24,
+      "fields": [
+        "ad_en",
+        "dsir_books",
+        "dsir_math",
+        "dsir_wiki",
+        "fineweb_edu",
+        "fluency_en",
+        "id",
+        "modernbert_cleanliness",
+        "modernbert_professionalism",
+        "modernbert_readability",
+        "modernbert_reasoning",
+        "qurater",
+        "rps_doc_frac_chars_top_2gram",
+        "rps_doc_frac_chars_top_3gram",
+        "rps_doc_frac_no_alph_words",
+        "rps_doc_frac_unique_words",
+        "rps_doc_mean_word_length",
+        "rps_doc_num_sentences",
+        "rps_doc_unigram_entropy",
+        "rps_doc_word_count",
+        "rps_lines_ending_with_terminal_punctution_mark",
+        "rps_lines_numerical_chars_fraction",
+        "rps_lines_uppercase_letter_fraction",
+        "sub_path"
+      ]
+    }
+  },
+  "prefix_checks": {
+    "arxiv": {
+      "A1_domain_rows": 1419,
+      "extension_rows": 17523,
+      "prefix_n": 1419,
+      "ids_equal": true
+    },
+    "github": {
+      "A1_domain_rows": 10000,
+      "extension_rows": 203752,
+      "prefix_n": 10000,
+      "ids_equal": true
+    }
+  },
+  "overlap_documents": 11419,
+  "overlap_field_mismatches": 0,
+  "overlap_mismatch_examples": [],
+  "A18": {
+    "rows": 138034,
+    "fields": [
+      "_source_domain",
+      "_source_path",
+      "text"
+    ],
+    "domains": {
+      "arxiv": 1719,
+      "dm_mathematics": 1922,
+      "enron_emails": 1010,
+      "europarl": 157,
+      "freelaw": 5100,
+      "github": 15117,
+      "gutenberg_pg_19": 79,
+      "hackernews": 944,
+      "nih_exporter": 1884,
+      "philpapers": 67,
+      "pile_cc": 18191,
+      "pubmed_abstracts": 29895,
+      "pubmed_central": 2629,
+      "stackexchange": 30378,
+      "ubuntu_irc": 16,
+      "uspto_backgrounds": 11415,
+      "wikipedia_en": 17511
+    },
+    "missing_text": 0,
+    "avg_text_chars_by_domain": {
+      "arxiv": 47031.444444444445,
+      "dm_mathematics": 8194.0,
+      "enron_emails": 1618.6326732673267,
+      "europarl": 51662.86624203822,
+      "freelaw": 15762.001960784313,
+      "github": 5178.677647681418,
+      "gutenberg_pg_19": 381179.59493670886,
+      "hackernews": 5180.604872881356,
+      "nih_exporter": 2081.3524416135883,
+      "philpapers": 73524.07462686567,
+      "pile_cc": 4523.030344675939,
+      "pubmed_abstracts": 1330.4512460277638,
+      "pubmed_central": 31267.949030049447,
+      "stackexchange": 2171.39604318915,
+      "ubuntu_irc": 225242.75,
+      "uspto_backgrounds": 4139.515549715287,
+      "wikipedia_en": 2964.616298326766
+    },
+    "ascii_letter_fraction_by_domain": {
+      "arxiv": 0.6620274953002925,
+      "dm_mathematics": 0.38534007650581614,
+      "enron_emails": 0.681919527482859,
+      "europarl": 0.7447759666727078,
+      "freelaw": 0.7355826702117192,
+      "github": 0.586688410850104,
+      "gutenberg_pg_19": 0.7643599873915707,
+      "hackernews": 0.7665800836766696,
+      "nih_exporter": 0.826630314479908,
+      "philpapers": 0.7790113625083306,
+      "pile_cc": 0.7850048332828847,
+      "pubmed_abstracts": 0.8098410915315192,
+      "pubmed_central": 0.6767118304711295,
+      "stackexchange": 0.6760859540113515,
+      "ubuntu_irc": 0.7451968487332,
+      "uspto_backgrounds": 0.8010324094541312,
+      "wikipedia_en": 0.7796370131516729
+    },
+    "cjk_fraction_by_domain": {
+      "arxiv": 3.0798896281352394e-06,
+      "dm_mathematics": 0.0,
+      "enron_emails": 0.0,
+      "europarl": 0.0,
+      "freelaw": 0.0,
+      "github": 0.0037760102148440967,
+      "gutenberg_pg_19": 0.0,
+      "hackernews": 4.0895689205848655e-07,
+      "nih_exporter": 0.0,
+      "philpapers": 4.465995806429938e-06,
+      "pile_cc": 5.732971740046861e-05,
+      "pubmed_abstracts": 0.0,
+      "pubmed_central": 2.8684931644829745e-05,
+      "stackexchange": 0.00010458946104803612,
+      "ubuntu_irc": 0.0,
+      "uspto_backgrounds": 0.0,
+      "wikipedia_en": 7.448944391925351e-05
+    },
+    "code_marker_record_fraction_by_domain": {
+      "arxiv": 0.7702152414194299,
+      "dm_mathematics": 0.0,
+      "enron_emails": 0.013861386138613862,
+      "europarl": 0.012738853503184714,
+      "freelaw": 0.08254901960784314,
+      "github": 0.3246014420850698,
+      "gutenberg_pg_19": 0.26582278481012656,
+      "hackernews": 0.0836864406779661,
+      "nih_exporter": 0.22505307855626328,
+      "philpapers": 0.417910447761194,
+      "pile_cc": 0.02990489802649662,
+      "pubmed_abstracts": 0.07800635557785583,
+      "pubmed_central": 0.4591099277291746,
+      "stackexchange": 0.2542300348936731,
+      "ubuntu_irc": 0.3125,
+      "uspto_backgrounds": 0.11852825229960579,
+      "wikipedia_en": 0.01473359602535549
+    }
+  },
+  "A16": {
+    "rows": 17,
+    "columns": [
+      "mixture_domain",
+      "quality_domain",
+      "mapping_type",
+      "note"
+    ],
+    "mapping_types": {
+      "inferred": 11,
+      "direct": 3,
+      "near_direct": 3
+    },
+    "unmapped_literal_none": 11
+  },
+  "A17": {
+    "rows": 17,
+    "columns": [
+      "domain",
+      "source_path",
+      "sample_rows",
+      "sample_bytes_requested",
+      "avg_text_chars"
+    ]
+  },
+  "all_six_nan_checks": {
+    "modernbert_cleanliness": {
+      "all_six_nan": 0,
+      "any_nonfinite": 0
+    },
+    "modernbert_readability": {
+      "all_six_nan": 0,
+      "any_nonfinite": 0
+    },
+    "modernbert_reasoning": {
+      "all_six_nan": 13,
+      "any_nonfinite": 13
+    },
+    "modernbert_professionalism": {
+      "all_six_nan": 6,
+      "any_nonfinite": 6
+    }
+  },
+  "mixture_raw_sum_checks": [
+    {
+      "pair": "train_1m",
+      "n": 512,
+      "raw_sum_min": 0.9960000000000001,
+      "raw_sum_max": 1.0030000000000001,
+      "rows_outside_0.996_1.003_tol": 0
+    },
+    {
+      "pair": "test_1m",
+      "n": 256,
+      "raw_sum_min": 0.9970000000000001,
+      "raw_sum_max": 1.0030000000000001,
+      "rows_outside_0.996_1.003_tol": 0
+    },
+    {
+      "pair": "test_60m",
+      "n": 256,
+      "raw_sum_min": 0.9970000000000001,
+      "raw_sum_max": 1.0030000000000001,
+      "rows_outside_0.996_1.003_tol": 0
+    },
+    {
+      "pair": "test_1B",
+      "n": 64,
+      "raw_sum_min": 0.998,
+      "raw_sum_max": 1.002,
+      "rows_outside_0.996_1.003_tol": 0
+    },
+    {
+      "pair": "est_10b",
+      "n": 63,
+      "raw_sum_min": 0.998,
+      "raw_sum_max": 1.0020000000000002,
+      "rows_outside_0.996_1.003_tol": 0
+    },
+    {
+      "pair": "est_70b",
+      "n": 63,
+      "raw_sum_min": 0.998,
+      "raw_sum_max": 1.0020000000000002,
+      "rows_outside_0.996_1.003_tol": 0
+    }
+  ]
+}

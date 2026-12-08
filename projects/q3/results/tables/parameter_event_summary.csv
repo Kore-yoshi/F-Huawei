@@ -1,0 +1,2 @@
+kind,event,n_replicates,n_observed,n_not_observed,n_failed,log10C_q025,log10C_median,log10C_q975,interpretation
+paired_parameter,quality_upper_onset_local_window,300,295,5,0,19.715625,19.809375000000003,19.903125000000003,conditional_local_event_bracket_only_missing_events_retained

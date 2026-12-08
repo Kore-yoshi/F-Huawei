@@ -1,0 +1,413 @@
+{
+  "source_root": "F-Huawei-main/projQ1/code",
+  "files": [
+    {
+      "path": "src/q1/audit.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/audit.py",
+      "sha256": "a8355f65a5490d4d77cc36551b042ba73143dbfbca5523a03a2a1c33bc549ce6",
+      "bytes": 18460
+    },
+    {
+      "path": "src/q1/cli.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/cli.py",
+      "sha256": "3a6fc9079e90b5a65d9ee00d77e7b407ed5febd11c3e6d5212b508f5b58dfeaf",
+      "bytes": 7777
+    },
+    {
+      "path": "src/q1/constants.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/constants.py",
+      "sha256": "f9e1ede9c5a9bc39bf39284cb4619798e2aa172f4393fe01bbf85b4aad15dc9e",
+      "bytes": 2781
+    },
+    {
+      "path": "src/q1/figures.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/figures.py",
+      "sha256": "b0c75512a7cf317e76585c933158e1e7cfdb018f6e33d7c9d4777a8bff653744",
+      "bytes": 14211
+    },
+    {
+      "path": "src/q1/io_utils.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/io_utils.py",
+      "sha256": "071dda79b2f99ce223730a5c6de545f20dab562f98ff651615fd0de8d47d6baf",
+      "bytes": 4083
+    },
+    {
+      "path": "src/q1/mapping.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/mapping.py",
+      "sha256": "287fc4dba629f61ebe9f186f224dd315a4ba56265f74c785102bd48d82e6c299",
+      "bytes": 5804
+    },
+    {
+      "path": "src/q1/metadata.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/metadata.py",
+      "sha256": "517e627702c176b92e2ec39c49bf55275093a039125a37d0a4294de0db192346",
+      "bytes": 3191
+    },
+    {
+      "path": "src/q1/mixture_core.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/mixture_core.py",
+      "sha256": "529a8505e23a7c5a251e955a4f7e0958314413ca3d7f0efbb06760da47b1c200",
+      "bytes": 3488
+    },
+    {
+      "path": "src/q1/mixture_effects.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/mixture_effects.py",
+      "sha256": "282769b450e5ed46768a5e861bfae852ef5da49b622d2e69b5c558c2ca4efd9d",
+      "bytes": 9106
+    },
+    {
+      "path": "src/q1/mixture_training.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/mixture_training.py",
+      "sha256": "8f6f1669fb9c71c06cfb883f44c7817745323ae2e987d8ba8921e72c538a04c4",
+      "bytes": 12928
+    },
+    {
+      "path": "src/q1/mixture_validation.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/mixture_validation.py",
+      "sha256": "f22137e2b102480e76a3174a6e35a3163ad567569a952090b0727110e185a5ee",
+      "bytes": 12206
+    },
+    {
+      "path": "src/q1/pipeline.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/pipeline.py",
+      "sha256": "0d52cc05c6ba9ea1e59355df5ecd5377f8cb8097ff544851e3624cb73854c01d",
+      "bytes": 316
+    },
+    {
+      "path": "src/q1/preflight.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/preflight.py",
+      "sha256": "229e9437c58892591f95f383ae0ec5933dccbf3439be4be0b9ee01911fe0d757",
+      "bytes": 4490
+    },
+    {
+      "path": "src/q1/quality_conflict.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/quality_conflict.py",
+      "sha256": "2114b1e618c22a43b66465a1050355d291fd4607276268a38a47075fa0122b90",
+      "bytes": 26692
+    },
+    {
+      "path": "src/q1/quality_reference.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/quality_reference.py",
+      "sha256": "53e9fdc2bb60b652b82b357686998a6872026c2457365517eac55f218c36d328",
+      "bytes": 4476
+    },
+    {
+      "path": "src/q1/quality_scoring.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/quality_scoring.py",
+      "sha256": "c51f31f6a15543ca3c800a9f0b8518b99685df6da551817c8c39b3fb699d3471",
+      "bytes": 18970
+    },
+    {
+      "path": "src/q1/quality_validation.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/quality_validation.py",
+      "sha256": "acdf632a826ce5171853715a7d1052b8049932c9eb24d9d5d72f8fe3f15debb7",
+      "bytes": 25388
+    },
+    {
+      "path": "src/q1/reports.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/reports.py",
+      "sha256": "bf5d2bbb4738286464116f368a41bbe73abf79dcd387451caee2bc1a62aae02b",
+      "bytes": 38446
+    },
+    {
+      "path": "src/q1/review_viewer.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/review_viewer.py",
+      "sha256": "a155e6778e6ab5a6b271ba42106f10d30534b0e5c8f23443b1cd258bbd2806c3",
+      "bytes": 4285
+    },
+    {
+      "path": "src/q1/runtime.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/runtime.py",
+      "sha256": "6e5de90bbd4f0fde9f130965ae430d947f6fa1554110022c85cfc82524b6a7ab",
+      "bytes": 1503
+    },
+    {
+      "path": "src/q1/__init__.py",
+      "source": "F-Huawei-main/projQ1/code/src/q1/__init__.py",
+      "sha256": "e2aa1a4ae255f8b66b788c954f04b1c6188db3e7c758954128bc6e914aca3e04",
+      "bytes": 143
+    },
+    {
+      "path": "scripts/00_check_inputs.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/00_check_inputs.py",
+      "sha256": "92ddc68b8b8dab7157e0e0e88d412db94908a7f06ea6998710ea2b64fa6932cf",
+      "bytes": 205
+    },
+    {
+      "path": "scripts/01_audit_data.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/01_audit_data.py",
+      "sha256": "fb62bf9bf3d8af61809c3437267b14c606aeb4eae1652c367499aba552d2d2a7",
+      "bytes": 180
+    },
+    {
+      "path": "scripts/02_score_quality.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/02_score_quality.py",
+      "sha256": "15ea4eeebd8fa8dbef43d63408d696eceeedd19de0f7a5eb6e79f99d527c8bdd",
+      "bytes": 184
+    },
+    {
+      "path": "scripts/03_fit_mixture.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/03_fit_mixture.py",
+      "sha256": "6dbef60d4ac4ea085741672be6fd2bae393bef7b748eda33752154cdad497ef9",
+      "bytes": 180
+    },
+    {
+      "path": "scripts/04_check_quality.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/04_check_quality.py",
+      "sha256": "777df178c53d695685343ccb2934e5c33f34d4ad8e5b157157a5b86ec2968ea6",
+      "bytes": 198
+    },
+    {
+      "path": "scripts/05_map_quality.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/05_map_quality.py",
+      "sha256": "03055809f0bfc3f64ac00af959068af6cb1eb58764c1f413bff855e8bd3e9b3b",
+      "bytes": 184
+    },
+    {
+      "path": "scripts/06_check_mixture.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/06_check_mixture.py",
+      "sha256": "881a84cd96b35c062cf01689c85e304a1514746af0ceec5eeff89667b1a2e37f",
+      "bytes": 194
+    },
+    {
+      "path": "scripts/07_make_figures.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/07_make_figures.py",
+      "sha256": "140bd9495aa99329f24f27f2f1cc380d27bfb813706c5d69823a986fb84d22f9",
+      "bytes": 184
+    },
+    {
+      "path": "scripts/08_write_reports.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/08_write_reports.py",
+      "sha256": "b919fa19e93a7849d07b74bcaa04b27d787d750a18992b3442dbaa067b9b9cc0",
+      "bytes": 182
+    },
+    {
+      "path": "scripts/09_resolve_quality_conflicts.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/09_resolve_quality_conflicts.py",
+      "sha256": "cea8d0f35e4c508b62cf4d057d12aecaefc8ea341b2a2854c593b4c37e4a761a",
+      "bytes": 192
+    },
+    {
+      "path": "scripts/check_saved_results.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/check_saved_results.py",
+      "sha256": "fda9960b467c539d69dcc29e7897e71f06c7b592aa333f61fc385277b2389d8d",
+      "bytes": 2044
+    },
+    {
+      "path": "scripts/run_all.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/run_all.py",
+      "sha256": "cffb15b757f24d6487b0bafb416ae956f5a6a7a99476fc4db07b9431aefc8b06",
+      "bytes": 176
+    },
+    {
+      "path": "scripts/verify_quality_conflict.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/verify_quality_conflict.py",
+      "sha256": "fb17220da1af14f4e00eb1a638bff7ef02504f28490e592344bd16ef51719a9e",
+      "bytes": 28893
+    },
+    {
+      "path": "scripts/_bootstrap.py",
+      "source": "F-Huawei-main/projQ1/code/scripts/_bootstrap.py",
+      "sha256": "41e13a60924568180d2e77984a73db0d0729b948bfcdefd2b3f51e033e7bf40e",
+      "bytes": 539
+    },
+    {
+      "path": "real_attachments/A_data_value/domain_mapping_guide.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/domain_mapping_guide.csv",
+      "sha256": "4a4479f41b9f46116e688cd0c13ccdad4e687192fc1a38c4add690771ebff480",
+      "bytes": 1296
+    },
+    {
+      "path": "real_attachments/A_data_value/regmix_domain_summary.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/regmix_domain_summary.csv",
+      "sha256": "7696e26dc0ee809285ab3ebc5ee7da187fbe7e756a6303ee5e231d93c9221317",
+      "bytes": 1265
+    },
+    {
+      "path": "real_attachments/A_data_value/regmix_tables/est_mixture_10b.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/regmix_tables/est_mixture_10b.csv",
+      "sha256": "880c7ca1ebef470422e2b93d9bfcd0976db7db4e34ea57047518d95fe43327d1",
+      "bytes": 6113
+    },
+    {
+      "path": "real_attachments/A_data_value/regmix_tables/est_mixture_70b.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/regmix_tables/est_mixture_70b.csv",
+      "sha256": "880c7ca1ebef470422e2b93d9bfcd0976db7db4e34ea57047518d95fe43327d1",
+      "bytes": 6113
+    },
+    {
+      "path": "real_attachments/A_data_value/regmix_tables/est_pile_loss_10b.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/regmix_tables/est_pile_loss_10b.csv",
+      "sha256": "226457581f3f59e15e44d8f72dee31fa7492c821699725fef47627d82cf34c0d",
+      "bytes": 6467
+    },
+    {
+      "path": "real_attachments/A_data_value/regmix_tables/est_pile_loss_70b.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/regmix_tables/est_pile_loss_70b.csv",
+      "sha256": "d0883b2d1a44da9386a6d629a3623c724ee291cba1ac87b6d1079e5377307682",
+      "bytes": 6467
+    },
+    {
+      "path": "real_attachments/A_data_value/regmix_tables/test_mixture_1B.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/regmix_tables/test_mixture_1B.csv",
+      "sha256": "dd38052949c0a5f84165bdcb3ae3a331c7f07efd9bb83848bd579dfc4ce75a2c",
+      "bytes": 6393
+    },
+    {
+      "path": "real_attachments/A_data_value/regmix_tables/test_mixture_1m.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/regmix_tables/test_mixture_1m.csv",
+      "sha256": "197267b7d6f15367e2f46c881e564c35b0d34e51b1754bb09d07e650cf8e1ce8",
+      "bytes": 23537
+    },
+    {
+      "path": "real_attachments/A_data_value/regmix_tables/test_mixture_60m.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/regmix_tables/test_mixture_60m.csv",
+      "sha256": "197267b7d6f15367e2f46c881e564c35b0d34e51b1754bb09d07e650cf8e1ce8",
+      "bytes": 23537
+    },
+    {
+      "path": "real_attachments/A_data_value/regmix_tables/test_pile_loss_1B.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/regmix_tables/test_pile_loss_1B.csv",
+      "sha256": "b2451e2b7fa15400688edc39e4d32f21ccbe0fb356e07d62a0e9ccddf247114f",
+      "bytes": 10639
+    },
+    {
+      "path": "real_attachments/A_data_value/regmix_tables/test_pile_loss_1m.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/regmix_tables/test_pile_loss_1m.csv",
+      "sha256": "e027b1674f60140a65a87b5e4a59ab5f09dc33e8fd02c080682678074b160f53",
+      "bytes": 61175
+    },
+    {
+      "path": "real_attachments/A_data_value/regmix_tables/test_pile_loss_60m.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/regmix_tables/test_pile_loss_60m.csv",
+      "sha256": "8fe69d59ab7dd4fae4736459f4265ec93c7ed1ad1eca407346052560edc72b5b",
+      "bytes": 61827
+    },
+    {
+      "path": "real_attachments/A_data_value/regmix_tables/train_mixture_1m.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/regmix_tables/train_mixture_1m.csv",
+      "sha256": "04a32ef4ab594376bf90e11404c033668f887c351d6a03ad3744824c7296a2d8",
+      "bytes": 46412
+    },
+    {
+      "path": "real_attachments/A_data_value/regmix_tables/train_pile_loss_1m.csv",
+      "source": "F-Huawei-main/projQ1/code/A_data_value/regmix_tables/train_pile_loss_1m.csv",
+      "sha256": "49a959aa07ce5c20831d5abe3a7896ff0cd90a398bd407c8913fd5588be0465a",
+      "bytes": 121898
+    },
+    {
+      "path": "reference_results/models/frozen_main_model.json",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/models/frozen_main_model.json",
+      "sha256": "bbcff85a24a6a7b95fd50829fbc9875fff7060c0956c73bb0c6d3b2f2be46859",
+      "bytes": 198949
+    },
+    {
+      "path": "reference_results/models/selected_hyperparameters.json",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/models/selected_hyperparameters.json",
+      "sha256": "714a957e69e14d90cbe6ed0cc218db2c55a71acdc71156b8f13ad7a4e513863e",
+      "bytes": 715
+    },
+    {
+      "path": "reference_results/models/quality_reference_fit.json",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/models/quality_reference_fit.json",
+      "sha256": "73d59d714749749d530407c7cef5a40066c598731dc5c7fd6400eb1744ce5665",
+      "bytes": 62917
+    },
+    {
+      "path": "reference_results/models/quality_reference_config.json",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/models/quality_reference_config.json",
+      "sha256": "5aa244abbea358b703a4a5880c5a234bd590da77177d65e5877ec54298ed169f",
+      "bytes": 635
+    },
+    {
+      "path": "reference_results/models/quality_conflict_reference.json",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/models/quality_conflict_reference.json",
+      "sha256": "439a8223f27cb3249fd532778005d6b1f2ecf8bbab13dc3b53ed4f82c70cf348",
+      "bytes": 94947
+    },
+    {
+      "path": "reference_results/tables/quality_domains.csv",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/tables/quality_domains.csv",
+      "sha256": "7fa0261d68437439d228f064aa5b3f4c4024073ee2e7b902b194cf30ff22465f",
+      "bytes": 6693
+    },
+    {
+      "path": "reference_results/tables/quality_conflict_domains.csv",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/tables/quality_conflict_domains.csv",
+      "sha256": "d0372278e6101118724a4c95d951a13a7820045cd940991fe001fd3d990c9845",
+      "bytes": 1234
+    },
+    {
+      "path": "reference_results/tables/quality_conflict_classes.csv",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/tables/quality_conflict_classes.csv",
+      "sha256": "7991301435725d226c8cfce3d9a2bcdf3ae004e7578f97fe0ec1fcaf98bdc51d",
+      "bytes": 580
+    },
+    {
+      "path": "reference_results/tables/quality_indicator_weights.csv",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/tables/quality_indicator_weights.csv",
+      "sha256": "553c889c635f3d837f4f21ae7d6f891c8f61284510606aa9d68fca5ec43c24b6",
+      "bytes": 790
+    },
+    {
+      "path": "reference_results/tables/mapping_assumptions.csv",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/tables/mapping_assumptions.csv",
+      "sha256": "b48699ebf2a2b2b60bfaadcef0e9337a3975d502663cf97495e15df86ecd8629",
+      "bytes": 2030
+    },
+    {
+      "path": "reference_results/tables/mapping_coverage.csv",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/tables/mapping_coverage.csv",
+      "sha256": "900a55c7f250af1650306336c2cf1f8b3df3d2077e6626d3a6dc4c3a1a09025b",
+      "bytes": 1570
+    },
+    {
+      "path": "reference_results/tables/frozen_model_metrics.csv",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/tables/frozen_model_metrics.csv",
+      "sha256": "9fa8ae81d4cad57af5eb6029f3c86ee302956b1958959d251e76cfd0924e9b31",
+      "bytes": 9168
+    },
+    {
+      "path": "reference_results/tables/cross_scale_and_estimate_consistency.csv",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/tables/cross_scale_and_estimate_consistency.csv",
+      "sha256": "a04ae857fe253d80616864d6f0e7da89ee7a855bd73de5f21d221b3494a7222c",
+      "bytes": 1340
+    },
+    {
+      "path": "reference_results/tables/main_cv_grid.csv",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/tables/main_cv_grid.csv",
+      "sha256": "759ad865c40e9429e6fd0bcb2d2be936f0a88f6af0081a1381dc7c08330f69ed",
+      "bytes": 44547
+    },
+    {
+      "path": "reference_results/tables/quality_conflict_sensitivity.csv",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/tables/quality_conflict_sensitivity.csv",
+      "sha256": "fc9f8fe865968ccdc519d3b7743bee2e1b8a61fc02b5c8e3d6301b53811e10b8",
+      "bytes": 1925
+    },
+    {
+      "path": "reference_results/tables/quality_sensitivity.csv",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/tables/quality_sensitivity.csv",
+      "sha256": "0fab3bf5500ab3766937c53eb7b160a2ab14445459367143dbc02aecd014b123",
+      "bytes": 15092
+    },
+    {
+      "path": "reference_results/tables/quality_prior_three_model_metrics.csv",
+      "source": "F-Huawei-main/projQ1/code/runs/quality_corrected_mixture/tables/three_model_metrics.csv",
+      "sha256": "bae8eb4c7eba5d6b60ab3cb6e078a7b11a83de55aec9e6ca1f82529cc5da5b88",
+      "bytes": 32668
+    },
+    {
+      "path": "provenance/historical_checks/quality_conflict_verification.json",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/audit/quality_conflict_verification.json",
+      "sha256": "2b4a856941bfc152b579f84ce932a2cbcb26add8dc08d7d9d92a31e1b98e720a",
+      "bytes": 831
+    },
+    {
+      "path": "provenance/historical_checks/identity_report.json",
+      "source": "F-Huawei-main/projQ1/code/runs/reproduction/audit/identity_report.json",
+      "sha256": "9b6908f5b5f55ac241f27ab9576d495cde76619c886a9d33f7a0d3f22cdccc62",
+      "bytes": 8708
+    }
+  ]
+}

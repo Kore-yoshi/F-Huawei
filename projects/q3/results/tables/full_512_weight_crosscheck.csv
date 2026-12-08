@@ -1,0 +1,2 @@
+budget,status,sqp_success,sqp_message,iterations,full_weight_Loss,active_set_Loss,difference,full_weight_outer_gap,n_nonzero,note
+1e+22,feasible,True,Optimization terminated successfully,1,2.064844391652286,2.064844391652286,0.0,1.9894688452204434e-08,14,diagnostic_only_no_global_optimality_certificate

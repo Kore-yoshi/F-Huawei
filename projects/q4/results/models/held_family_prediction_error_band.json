@@ -1,0 +1,7 @@
+{
+  "kind": "held_family_single_model_diagnostic_not_record_interval",
+  "n": 45,
+  "residual_p025": -10.172216188711076,
+  "residual_p975": 7.964702064318336,
+  "calibrated_for_12_24_month_future": false
+}

@@ -1,0 +1,26 @@
+{
+  "specification_sha256": "a0a3176380d50e43499e144d263222eaa24b7a5f5be5fef5e96eb231ce107b41",
+  "q1_current_interface_sha256": "aab4929c7bde9fbe152ebad7975ef4285c666f039060d2bc81e3ddb3bffef57d",
+  "q1_current_source_model_sha256": "bbcff85a24a6a7b95fd50829fbc9875fff7060c0956c73bb0c6d3b2f2be46859",
+  "q1_archived_coefficient_draw_sha256": "63443c766e205c8c5a9e9fc0bccb7aab7bb012c652fcca7bc67e3574a1df1ad7",
+  "q1_draw_equivalence": "verified_current_equivalent",
+  "q1_draw_equivalence_matching_replicates": 300,
+  "q1_reference_refit_per_domain_available": false,
+  "frozen_input_sha256": {
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\models\\baseline_parameters.json": "5e88b38fb49e5250631a9f1c4b67f7ba754a91755ae9c1d8440598f3234b7c61",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\models\\quality_parameters.json": "93d6cc0933eb7e6a378da12adb9c633c055c1f3d0d14ba07e0ae1bc45d7587d4",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\intermediate\\B1_clean.parquet": "7fbbea7e4b0d66323bf5015087223af2a6846f6dc3b0742c2b3678a2055ca025",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\intermediate\\B6_fit.parquet": "22cdc498e7562fe2aed95a61501dc0296406d696581f6f159c6a3c1a0e929f65",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\tables\\bridge_scenario_grid.csv": "086ff78f7744cbd5187470317bc65cb31c091e212b8d6a5193ea43fe3b873cc5",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\runs\\q1_current_61_62\\audit\\q1_import_manifest.json": "78ae6b1c31a9585ad56ce0299fcdac22eb93586fd34b8cbd89c23dd84b44a97f",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\models\\q2_named_interface.json": "aab4929c7bde9fbe152ebad7975ef4285c666f039060d2bc81e3ddb3bffef57d",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\tables\\quality_domains.csv": "7fa0261d68437439d228f064aa5b3f4c4024073ee2e7b902b194cf30ff22465f",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\tables\\mapping_assumptions.csv": "b48699ebf2a2b2b60bfaadcef0e9337a3975d502663cf97495e15df86ecd8629",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-current\\intermediate\\paired_train_1m.parquet": "ca8e2d88288c339384bf88daddbe0bac12e87e2b7b08ffec3df6025bf008cf2c",
+    "D:\\F-Huawei-main\\projQ2\\Q2_refactored_full\\Q2-refactored\\imports\\Q1-v2.1\\models\\fixed_hyperparameter_model_bootstrap300.npz": "63443c766e205c8c5a9e9fc0bccb7aab7bb012c652fcca7bc67e3574a1df1ad7"
+  },
+  "requested_bootstrap_replicates": 300,
+  "seed": 20260923,
+  "statistical_interval": "conditional_cluster_parameter_bootstrap_interval",
+  "structural_range": "unidentified_scenario_envelope_not_CI"
+}

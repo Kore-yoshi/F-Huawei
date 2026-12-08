@@ -1,0 +1,7 @@
+delta,path,n_pairs,n_feasible,n_all_corners_in_hull
+0.005,fixed_Q_A,120,120,120
+0.005,natural_Q_A_equals_Q0,120,120,120
+0.01,fixed_Q_A,120,120,120
+0.01,natural_Q_A_equals_Q0,120,120,120
+0.02,fixed_Q_A,120,120,105
+0.02,natural_Q_A_equals_Q0,120,120,105

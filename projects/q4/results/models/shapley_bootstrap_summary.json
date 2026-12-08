@@ -1,0 +1,11 @@
+{
+  "requested": 500,
+  "successful": 500,
+  "failed": 0,
+  "upstream_draws_available": 300,
+  "sampling": "Q2 replicate sampled with replacement; paired family-block Q4 fit",
+  "small_denominator_count": 7,
+  "negative_scale_count": 22,
+  "negative_time_count": 12,
+  "fractions_outside_0_1": 21
+}

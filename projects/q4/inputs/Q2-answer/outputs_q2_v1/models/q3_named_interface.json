@@ -1,0 +1,217 @@
+{
+  "version": "Q2-v1.0",
+  "formula": "E + H_kappa(Q_A^xi)/H_kappa(Q0_z(p)^xi) * [A*(N/1e9)^(-alpha) + B*(D/1e11)^(-beta)*exp(transport_lambda*log(F_A(p)/F_A(pref)))]",
+  "N_unit": "original parameter count",
+  "D_unit": "original token count",
+  "N_scale": 1000000000.0,
+  "D_scale": 100000000000.0,
+  "parameters": {
+    "E": 1.6897975950732524,
+    "A": 0.35398030679273607,
+    "B": 0.34180028089932174,
+    "alpha": 0.3399765916741789,
+    "beta": 0.27987813936591316,
+    "quality_kappa": 0.459381883023532
+  },
+  "scenario_main": {
+    "xi": 1.0,
+    "transport_lambda": 1.0,
+    "mapping": "neutral"
+  },
+  "scenario_parameters_estimated": {
+    "xi": false,
+    "transport_lambda": false,
+    "unknown_quality": false
+  },
+  "joint_observational_validation": false,
+  "quality_bridge_identified": false,
+  "transport_lambda_identified": false,
+  "parameter_conditional_intervals": {
+    "E": {
+      "low": 1.6896904484738673,
+      "high": 1.6899425092962506,
+      "type": "conditional_cluster_parameter_bootstrap"
+    },
+    "A": {
+      "low": 0.3538506009137407,
+      "high": 0.3540986468732828,
+      "type": "conditional_cluster_parameter_bootstrap"
+    },
+    "B": {
+      "low": 0.3416761146333877,
+      "high": 0.3418990644200084,
+      "type": "conditional_cluster_parameter_bootstrap"
+    },
+    "alpha": {
+      "low": 0.3398319129439334,
+      "high": 0.3401077921782958,
+      "type": "conditional_cluster_parameter_bootstrap"
+    },
+    "beta": {
+      "low": 0.2798297339254976,
+      "high": 0.2799354374885489,
+      "type": "conditional_cluster_parameter_bootstrap"
+    },
+    "quality_kappa": {
+      "low": 0.4363877406272892,
+      "high": 0.4868481603929875,
+      "type": "conditional_cluster_parameter_bootstrap"
+    }
+  },
+  "quality_function": "H_kappa(q)=1+quality_kappa*(1-q)",
+  "Q1_model": {
+    "input_domains": [
+      "arxiv",
+      "freelaw",
+      "nih_exporter",
+      "pubmed_central",
+      "wikipedia_en",
+      "dm_mathematics",
+      "github",
+      "philpapers",
+      "stackexchange",
+      "enron_emails",
+      "gutenberg_pg_19",
+      "pile_cc",
+      "ubuntu_irc",
+      "europarl",
+      "hackernews",
+      "pubmed_abstracts",
+      "uspto_backgrounds"
+    ],
+    "targets": [
+      "arxiv",
+      "freelaw",
+      "pubmed_central",
+      "wikipedia_en",
+      "dm_mathematics",
+      "github",
+      "stackexchange",
+      "gutenberg_pg_19",
+      "pile_cc",
+      "ubuntu_irc",
+      "hackernews",
+      "pubmed_abstracts",
+      "uspto_backgrounds"
+    ],
+    "pref": [
+      0.11302252583269279,
+      0.0968248321520278,
+      0.00588968021709595,
+      0.11375419105058357,
+      0.07507775607983627,
+      0.0254628540970504,
+      0.11070066007050916,
+      0.005487697351193036,
+      0.09943242344413017,
+      0.002211033043406226,
+      0.04691494424753537,
+      0.11948759779188561,
+      0.019599998284005892,
+      0.012737064754031531,
+      0.011650822378108678,
+      0.06618116611257162,
+      0.07556475309333588
+    ],
+    "F_A_pref": 4.528952751228919,
+    "interface_sha256": "71cf814032cab3621367d6b7d1440d8d367e53f19c8f9b27b95c7deaaf81b0bc",
+    "coefficients_source": "Q1-answer/outputs_q1_v2_1/models/q2_named_interface.json",
+    "bootstrap_source": "Q1-answer/outputs_q1_v2_1/models/fixed_hyperparameter_model_bootstrap300.npz",
+    "Q1_ridge_lambda": 0.01,
+    "Q1_interaction_kappa": 100.0,
+    "Q1_tau": 0.0003,
+    "quality_version": "Q1-v2.1",
+    "human_validation": "pending"
+  },
+  "quality_mapping": {
+    "known_assumed_count": 6,
+    "unknown_count": 11,
+    "unknown_original_value": "NA",
+    "neutral_assumption": 0.5541862004245176,
+    "mapping_table": "tables/bridge_mapping_scenarios.csv",
+    "scenario_names": [
+      "neutral",
+      "unknown_zero",
+      "unknown_one",
+      "unknown_domain_min",
+      "unknown_domain_max",
+      "bias_direct_minus_05",
+      "bias_direct_plus_05",
+      "bias_near_minus_05",
+      "bias_near_plus_05",
+      "bias_near_minus_10",
+      "bias_near_plus_10"
+    ]
+  },
+  "transport_scenarios": {
+    "xi": [
+      0.5,
+      1,
+      2
+    ],
+    "transport_lambda": [
+      0,
+      0.5,
+      1
+    ],
+    "reversal_pressure_lambda": -1,
+    "estimated": false
+  },
+  "prediction_apis": {
+    "predict_reference": "predict_reference(N_original,D_original)",
+    "predict_native_quality": "predict_native_quality(N_original,D_original,Q_B)",
+    "predict_joint": "predict_joint(N_original,D_original,Q_A,recipe_by_name,scenario_explicit)"
+  },
+  "derivative_api": "marginals(N,D,Q_A,recipe,scenario); recipe_gradient(N,D,Q_A,recipe,scenario,natural=False)",
+  "finite_effect_api": "equivalent_N(N,D,Q_A,delta,recipe,scenario); exact simplex i<-j and four-corner effects in tables",
+  "implementation": "Q2-answer/q2_model.py",
+  "support": {
+    "B1_N_params_B_range": [
+      0.070542,
+      11.965825
+    ],
+    "B1_D_tokens_B_range": [
+      0.134,
+      299.893
+    ],
+    "B6_N_params_B_range": [
+      0.07,
+      11.97
+    ],
+    "B6_D_tokens_B_range": [
+      10.0,
+      600.0
+    ],
+    "B6_Q_B_range": [
+      0.1,
+      1.0
+    ],
+    "Q1_recipe_training_hull": "512 A4 rows; endpoint check required",
+    "warnings": [
+      "Cross-family Loss levels differ",
+      "1M Q1 response not automatically transportable",
+      "Q_A not automatically Q_B",
+      "B8 quality direction conflict quarantined",
+      "B10 estimated not observed"
+    ]
+  },
+  "domains": {
+    "N": "N>0",
+    "D": "D>0",
+    "Q_A": "0<=Q_A<=1, marginal at Q_A>0",
+    "Q_B": "0<=Q_B<=1",
+    "recipe": "17 nonnegative shares sum to one",
+    "F_A": "F_A(p)>0 and F_A(pref)>0"
+  },
+  "conditional_parameter_bootstrap": "models/bootstrap_parameters.npz",
+  "input_hashes": {
+    "B_and_docs": "audit/input_manifest.json",
+    "Q1": "audit/q1_import_manifest.json"
+  },
+  "output_hashes": {
+    "baseline_parameters": "30353852af21ed39c705c3d90495b3d1fc380df11d5d5559ad3b0594f3323587",
+    "quality_parameters": "b97381211dfea839b31077b19a479af1b136ff823b1183a4cf5ca34d6e27a499",
+    "Q1_bootstrap_import": "017dd8e49893aeb4880c1f242a310174338a2e43c61d8e43df8115958b415c88"
+  },
+  "human_validation": "pending"
+}

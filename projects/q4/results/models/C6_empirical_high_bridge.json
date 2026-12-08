@@ -1,0 +1,48 @@
+{
+  "loss_min": 2.0933,
+  "loss_max": 2.5978,
+  "score_min": 5.07026822083096,
+  "score_max": 6.059841492942702,
+  "empirical_family": "Pythia",
+  "empirical_model_type": "pretrained",
+  "loss_source": [
+    "Pythia training log (Attachment B, final checkpoint D=299.9B tokens)"
+  ],
+  "tokenizer_validation_scope": "same_Pythia_validation_source_only",
+  "empirical_macro_predictive_support": false,
+  "macro_LOO_RMSE": 0.537969685339889,
+  "constant_LOO_RMSE": 0.42444846214318305,
+  "high_n": 7,
+  "medium_n": 68,
+  "C5_is_subset_not_external_test": true,
+  "coefficients": {
+    "LB_Average": {
+      "a": -2.8185941460369475,
+      "b": 0.16387576899022552
+    },
+    "LB_IFEval": {
+      "a": -1.2705449944749467,
+      "b": 0.6015489519552362
+    },
+    "LB_BBH": {
+      "a": -3.319994652605174,
+      "b": 2.0412726330188766
+    },
+    "LB_MATH": {
+      "a": -4.418124939701958,
+      "b": 1.2134453564525507
+    },
+    "LB_GPQA": {
+      "a": -4.799336622629272,
+      "b": 1.4978658910413824e-19
+    },
+    "LB_MUSR": {
+      "a": -3.151806381336626,
+      "b": 1.3351801440675156e-19
+    },
+    "LB_MMLU_PRO": {
+      "a": -4.241265359554589,
+      "b": 0.09321505287915355
+    }
+  }
+}

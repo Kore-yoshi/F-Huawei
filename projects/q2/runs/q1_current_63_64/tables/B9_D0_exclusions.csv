@@ -1,0 +1,5 @@
+model_name,N_params_B,D_tokens_B,FLOPs,publication_date,organization,accessibility,country,exclusion_reason
+DLRM-2020,100.0,0.0,4e+18,2019-05-31,Facebook AI,Unreleased,United States of America,D_zero_invalid_for_power_law
+InstructGPT 175B,175.0,0.0,3.192e+23,2022-01-27,OpenAI,API access,United States of America,D_zero_invalid_for_power_law
+Med-PaLM 2,340.0,0.0,,2023-05-16,"Google Research,DeepMind",Unreleased,"United States of America,United Kingdom of Great Britain and Northern Ireland",D_zero_invalid_for_power_law
+LMSI-Palm,540.0,0.0,,2022-10-20,"Google,University of Illinois Urbana-Champaign (UIUC)",Unreleased,"United States of America,United States of America",D_zero_invalid_for_power_law
